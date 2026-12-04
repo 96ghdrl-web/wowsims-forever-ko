@@ -36,6 +36,26 @@
  enchantPanel.append(recipe);
  const recipeOutside=anchor(16252,'Formula: Enchant Weapon - Crusader');
  recipeOutside.dataset.testid='selector-modal-list-item-link';
+ const searchPane=(label,rows)=>{
+   const pane=fixture('div',{id:`test-${label.toLowerCase()}`,'data-testid':'selector-modal-tab-pane'});
+   const input=document.createElement('input');
+   input.dataset.testid='selector-modal-search';
+   input.__reactFiber$fixture={return:{memoizedProps:{tab:{label,itemData:rows}}}};
+   pane.append(input);
+   return {pane,input};
+ };
+ const row=(id,item)=>({id,item,searchText:item.name});
+ const gearSearchRow=row(227021,{id:227021,name:'Face of The Five Thunders'});
+ const enchantKit=row(9991,{effectId:9991,itemId:252488,spellId:0,name:'Forceful Rugged Armor Kit'});
+ const enchantSpell=row(1900,{effectId:1900,itemId:0,spellId:20007,name:'Enchant Weapon - Crusader'});
+ const unknownEnchant=row(9992,{effectId:9992,itemId:252488,spellId:0,name:'Unverified Armor Kit'});
+ const itemsSearch=searchPane('Items',[gearSearchRow]);
+ const enchantsSearch=searchPane('Enchants',[enchantKit,enchantSpell,unknownEnchant]);
+ const searchIn=(tab,query)=>{
+   for(const {pane} of [itemsSearch,enchantsSearch])pane.toggleAttribute('data-active',pane===tab.pane);
+   tab.input.value=query;
+   tab.input.dispatchEvent(new Event('input',{bubbles:true}));
+ };
  const tooltipParams=el=>new URLSearchParams(el.getAttribute('data-wowhead'));
  const consumeSettings=fixture('section',{'data-block':'consumes-settings'});
  const consumeMenu=fixture('ul',{'data-testid':'icon-enum-picker-menu',role:'menu'});
@@ -161,6 +181,11 @@
  check('공유 효과 ID에서 장화 전용 이름 선택',text(bootEnchant)==='장화 마법부여 - 상급 민첩성 · 민첩성 +7');
  check('탭과 설정 번역, 컨트롤 연결 보존',text(menu)==='장비'&&menu.getAttribute('aria-controls')==='unchanged-panel-id'&&text(settings)==='입력 지연'&&settings.htmlFor==='sample-search');
  check('검색 안내만 번역하고 검색값은 보존',nativeSearch.placeholder==='검색'&&nativeSearch.value==='Gear');
+ searchIn(enchantsSearch,'튼튼한');
+ check('마법부여 한국어 부분 검색과 영어 이름 유지',enchantKit.searchText==='Forceful Rugged Armor Kit 강인한 튼튼한 방어구 키트'&&enchantsSearch.input.value==='튼튼한');
+ check('주문으로 연결된 마법부여 검색과 미검증 이름 유지',enchantSpell.searchText==='Enchant Weapon - Crusader 무기 마법부여 - 성전사'&&unknownEnchant.searchText===unknownEnchant.item.name);
+ searchIn(itemsSearch,'우레의');
+ check('탭 전환 시 이전 검색 목록 복구 및 장비 검색 유지',enchantKit.searchText===enchantKit.item.name&&gearSearchRow.searchText.includes('우레의 안면'));
  check('직업 메뉴 18개 이름과 링크 확인',specFixtures.every(({link,href,title,ko})=>text(title)===ko&&link.getAttribute('href')===href));
  check('메뉴 역할만 번역하고 결과 표 DPS는 유지',text(dpsMetric)==='DPS'&&text(plannerStatus)==='1단계 · 장비 계획');
  check('결과 표의 실제 보이는 주문 이름',text(metricName)==='폭풍의 일격');

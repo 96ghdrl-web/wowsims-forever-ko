@@ -192,7 +192,7 @@
   const spellEffect = new RegExp(`^Increases (damage and healing|healing|damage) done(?: by (?:(magical|arcane|fire|frost|holy|nature|shadow) )?spells(?: and effects)?)? by (up to )?(${tooltipAmount})\\.?$`,'i');
   const periodicRecovery = new RegExp(`^Restores? (${tooltipAmount}) (mana|health) (?:per|every) (\\d+(?:[.,]\\d+)?) sec(?:onds)?\\.?$`,'i');
   const flatStatBonus = new RegExp(`^(${tooltipAmount}) ([A-Za-z][A-Za-z '()-]+)\\.?$`);
-  const gearSearchSelector = '[data-testid="selector-modal-tab-pane"][id$="-items"][data-active] input[data-testid="selector-modal-search"]';
+  const gearSearchSelector = '[data-testid="selector-modal-tab-pane"]:is([id$="-items"],[id$="-enchants"])[data-active] input[data-testid="selector-modal-search"]';
   const pageDocument = typeof unsafeWindow === 'object' ? unsafeWindow.document : document;
   let searchIndex, tooltipAnchor;
   let visitedTexts, visitedElements;
@@ -496,17 +496,19 @@
       schedule();
     }
   }
-  function searchRows(input){
+  function searchTab(input){
     if(!input)return;
     const handle=Object.getOwnPropertyNames(input).find(key=>key.startsWith('__reactFiber$'));
-    // Only the current Items tab's transient view models have all three fields.
+    const pane=input.closest('[data-testid="selector-modal-tab-pane"]');
+    const label=pane?.id.endsWith('-enchants')?'Enchants':'Items';
     for(let fiber=handle&&input[handle];fiber;fiber=fiber.return){
       const tab=fiber.memoizedProps?.tab;
-      if(tab?.label==='Items'&&Array.isArray(tab.itemData))return tab.itemData;
+      if(tab?.label===label&&Array.isArray(tab.itemData))return tab;
     }
   }
   function syncGearSearch(){
-    const rows=searchRows(pageDocument.querySelector(gearSearchSelector));
+    const tab=searchTab(pageDocument.querySelector(gearSearchSelector));
+    const rows=tab?.itemData;
     if(rows===searchIndex?.rows)return;
     for(const [row,original,localized] of searchIndex?.changes||[]){
       if(row.searchText===localized)row.searchText=original;
@@ -515,9 +517,14 @@
     if(!searchIndex)return;
     for(const row of rows){
       const original=row?.searchText;
-      if(typeof original!=='string'||row.id!==row.item?.id||typeof row.item.name!=='string')continue;
-      const name=normalize(row.item.name);
-      const alias=byKey.get(`item:${row.id}`)?.find(entry=>normalize(entry.en)===name)?.ko;
+      const item=row?.item;
+      if(typeof original!=='string'||typeof item?.name!=='string')continue;
+      // Use the same Wowhead identity as the displayed row. Enchant row IDs are effect IDs.
+      const key=tab.label==='Enchants'
+        ? row.id===item.effectId&&(item.itemId?`item:${item.itemId}`:item.spellId&&`spell:${item.spellId}`)
+        : row.id===item.id&&`item:${row.id}`;
+      const name=normalize(item.name);
+      const alias=key&&byKey.get(key)?.find(entry=>normalize(entry.en)===name)?.ko;
       if(!alias||!Object.getOwnPropertyDescriptor(row,'searchText')?.writable)continue;
       const localized=`${original} ${alias}`;
       row.searchText=localized;
