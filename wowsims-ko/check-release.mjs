@@ -61,7 +61,7 @@ export function checkRelease({ candidate, current, latest, knownTags, changelog 
   const section = sections.find(entry => entry.split('\n', 1)[0].trim() === tag);
   const notes = section?.slice(tag.length).trim();
   if (!notes) throw new Error(`Missing changelog notes for ${tag}`);
-  return { tag, notes };
+  return { tag, notes: `${tag} 업데이트 내역\n\n${notes}` };
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {

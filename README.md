@@ -10,7 +10,7 @@ Tampermonkey에서 설치할 수 있습니다. 공식 WoWSims Forever 페이지�
 
 ## 개발
 
-모든 작업은 GitHub의 최신 `main`에서 시작합니다. 사용자가 설치하는 파일은 저장소 루트의 `wowsims-forever-ko.user.js`입니다. 번역 데이터와 검증 근거는 `research/`, 스크립트 템플릿과 직접 관리하는 번역 및 테스트는 `wowsims-ko/`에 있습니다. `research/v2/*.csv.gz`는 빌드에서 사용하는 Forever DB2 원본 CSV를 그대로 압축한 파일입니다. 데이터 출처는 `wowsims-ko/verified-names.json`에 기록합니다.
+작업 전 GitHub의 최신 `main`과 배포본을 확인합니다. 공통 절차는 [개발 및 운영 규칙](AGENTS.md)을 따릅니다. 사용자가 설치하는 파일은 저장소 루트의 `wowsims-forever-ko.user.js`입니다. 번역 데이터와 검증 근거는 `research/`, 스크립트 템플릿과 직접 관리하는 번역 및 테스트는 `wowsims-ko/`에 있습니다. `research/v2/*.csv.gz`는 빌드에서 사용하는 Forever DB2 원본 CSV를 그대로 압축한 파일입니다. 데이터 출처는 `wowsims-ko/verified-names.json`에 기록합니다.
 
 1. 번역이나 동작을 바꿀 때는 템플릿과 번역 원본을 수정합니다. 배포용 스크립트의 헤더에서 `@version`을 올리고, `CHANGELOG.md`에 `## vX.Y.Z` 항목을 추가합니다.
 2. 저장소 루트에서 아래 명령을 실행합니다. Node.js 24를 사용합니다. 브라우저 테스트는 끝에 적힌 주소를 열어 결과를 확인합니다.
@@ -27,3 +27,9 @@ Tampermonkey에서 설치할 수 있습니다. 공식 WoWSims Forever 페이지�
    브라우저 테스트 주소는 `http://127.0.0.1:8765/forever/shaman/enhancement/?unit=1`입니다. 장비 검색, 한국어 화면과 툴팁, 동일 설정의 시뮬레이션 결과를 웹과 로컬에서도 확인합니다.
 
 3. 변경 내역과 검증 결과를 보고하고, 배포 승인을 받은 뒤에만 GitHub의 `main`에 반영합니다. 패치 파일을 변경한 커밋이 `main`에 반영되면 GitHub Actions가 검증을 시작하고, 통과하면 태그와 릴리스를 만들고 스크립트를 첨부한 후 Latest로 게시합니다.
+
+### 직접 배포하기
+
+1. GitHub의 최신 `main`과 Releases에서 배포 버전을 확인합니다. 새 버전은 스크립트 헤더의 `@version`에 적습니다. 번역이나 기능을 바꾸었다면 원본을 수정하고 위 빌드 명령을 실행합니다.
+2. `CHANGELOG.md`에 `## vX.Y.Z` 항목을 추가하고, 실제 변경을 `- 변경 내용` 형식으로 한 줄씩 작성합니다. 릴리스 제목과 본문 첫 줄은 GitHub Actions가 붙입니다.
+3. 스크립트와 변경 내역을 함께 `main`에 반영합니다. Actions가 성공하면 Releases에서 새 버전과 첨부 파일을 확인하고, 이 문서 상단의 설치 링크를 열어 확인합니다.

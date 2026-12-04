@@ -28,7 +28,10 @@ const fixture = (currentVersion, nextVersion) => {
 test('validates a higher version and extracts only its notes', () => {
   const data = fixture('2.9.9', '2.9.10');
   data.changelog += '\n## v2.9.9\n\n- Older notes.\n';
-  assert.deepEqual(checkRelease(data), { tag: 'v2.9.10', notes: '- Release notes.' });
+  assert.deepEqual(checkRelease(data), {
+    tag: 'v2.9.10',
+    notes: 'v2.9.10 업데이트 내역\n\n- Release notes.',
+  });
 });
 
 test('blocks a duplicate release, even when not latest', () => {
