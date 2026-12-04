@@ -22,6 +22,8 @@ const noticeEffects = JSON.parse(fs.readFileSync('research/v26/notice-effects.js
 const talentData = JSON.parse(fs.readFileSync('research/talents/verified.json', 'utf8'));
 const localizationData = JSON.parse(fs.readFileSync('research/v29/verified.json', 'utf8'));
 const damageAudit = JSON.parse(fs.readFileSync('research/v29/damage-audit.json', 'utf8'));
+const gearLocalization = JSON.parse(fs.readFileSync('research/item-localization-v295.json', 'utf8'));
+const gearAudit = JSON.parse(fs.readFileSync('research/item-localization-audit-v295.json', 'utf8'));
 const pickerScope = fs.readFileSync('research/v2/phase1-picker.txt','utf8')
  .split(/\r?\n/).filter(line=>line&&!line.startsWith('#')).map(line=>line.split('|')[1]);
 const pickerItems = new Set(pickerScope.filter(s=>!s.startsWith('=')).flatMap(s=>s.split(',').map(Number)));
@@ -31,7 +33,7 @@ const effects = { en:data('enchants','en'), ko:data('enchants','ko') };
 const points = enchantPoints();
 const entries = new Map();
 const ambiguous = new Set();
-const version = '2.9.0';
+const version = metadata.match(/^\/\/ @version[ \t]+([^\n]+)$/m)?.[1]?.trim();
 
 function add(record, prefer = false) {
  if (!record.en || !isKo(record.ko)) return;
@@ -69,6 +71,15 @@ for(const record of consumables.names) add(record);
 for(const item of db.items){
  const record = fromDb('items',item.id,item.name);
  if (record) add({...record,key:`item:${item.id}`,en:item.name,category:'item'},true);
+}
+const expandableGear = db.items.filter(item=>item.quality===2||item.quality===3);
+const expandableById = new Map(expandableGear.map(item=>[item.id,item]));
+for(const [id,en,ko,origin] of gearLocalization.names){
+ const item=expandableById.get(id);
+ const source=gearLocalization.sources[origin];
+ if(!item||clean(item.name)!==clean(en)||!source)throw new Error(`Invalid gear localization record ${id}`);
+ add({key:`item:${id}`,en,ko,source:source.replace('{id}',id),sourceId:id,category:'expanded-gear',method:origin},
+   origin==='postmaster');
 }
 
 const verifiedNames = (key, en) => entries.get(`${key}|${clean(en)}`);
@@ -267,7 +278,7 @@ const counts = {
  epicNewNames:epics.records.length+requestedEpicNames.filter(({id,en})=>verifiedNames(`item:${id}`,en)?.category==='epic-item-override').length,
  epicLocalizedTooltips:epics.tooltips.length,
  rareItems:rareTooltips.count,
- rareLocalizedTooltips:rareTooltips.available.length,
+ rareKoreanTooltipRoutes:rareTooltips.available.length,
  sharedEnchantEffects:tooltipEffectAliases.size,
  itemNoticeMessages:Object.keys(noticeKo).length,
  itemNoticeSpellEffects:[...spellNoticeText.values()].filter(values=>values.size===1).length,
@@ -281,7 +292,7 @@ const counts = {
 const manifest = {
  version, clientBuild:'1.60.1.71139', sourceCommit:base.sourceCommit,
  checkedAt:'2026-12-04', counts,
- policy:'Match the Forever ID and English identity. Use Korean client DB2, Wowhead Forever, or Forever Assist records collected in game. No Classic/Retail fallback.',
+ policy:'Match the Forever ID and English identity. Prefer Korean Forever client DB2 and corroborated Forever sources. The gear expansion uses Classic DB2 only for names with matching ID and English identity, never for stats or effects.',
  entries:rows,
  enchantTooltipSources:pickerTooltips.records,
  consumableTooltipSources:consumables.tooltips,
@@ -295,6 +306,8 @@ const manifest = {
  unverifiedEpicNames:epics.missing.filter(([id,en])=>!verifiedNames(`item:${id}`,en)),
  unverifiedEpicTooltips:epics.missingTooltips,
  rareTooltipSources:rareTooltips.available,
+ expandedGearSource:'research/item-localization-v295.json',
+ expandedGearAudit:{path:'research/item-localization-audit-v295.json',counts:gearAudit.counts},
  unverifiedRareTooltips:rareTooltips.missing,
  itemNoticeEffectSources:translatedNoticeEffects,
  talentTooltipSources:talentData.tooltips,
@@ -314,10 +327,12 @@ const typeLines = Array.from({length:Math.ceil(packedTypes.length/16)},(_,i)=>
  `    ${packedTypes.slice(i*16,i*16+16).map(([id,type])=>`${id}:${type}`).join(',')}`);
 const output = template.replace('/*__METADATA__*/',()=>metadata)
  .replace('/*__VERIFIED_DATA__*/',()=>`[\n${packedNames}\n  ]`)
+ .replace('/*__RANDOM_AFFIXES__*/',()=>JSON.stringify(gearLocalization.options.map(([id,en,ko])=>[id,en,ko])))
+ .replace('/*__GEAR_TOOLTIP_NAMES__*/',()=>JSON.stringify(gearLocalization.tooltipNameCorrections.map(({id,previous,current})=>[`item:${id}`,previous,current])))
  .replace('/*__GITHUB_RELEASES__*/',()=>readText('wowsims-ko/github-releases.js'))
  .replace('/*__ENCHANT_TOOLTIPS__*/',()=>JSON.stringify(Object.fromEntries(pickerTooltips.records.map(r=>[r.key,r.target])),null,2))
  .replace('/*__CONSUMABLE_TOOLTIPS__*/',()=>JSON.stringify(consumables.tooltips.map(r=>r.key)))
- .replace('/*__GEAR_TOOLTIPS__*/',()=>JSON.stringify([...epics.tooltips,...rareTooltips.available].map(r=>r.id)))
+ .replace('/*__GEAR_TOOLTIPS__*/',()=>JSON.stringify([...new Set([...epics.tooltips.map(r=>r.id),...expandableGear.map(item=>item.id)])]))
  .replace('/*__TOOLTIP_EFFECTS__*/',()=>JSON.stringify(tooltipEffects))
  .replace('/*__TALENT_TOOLTIP_RANKS__*/',()=>JSON.stringify(Object.fromEntries(talentRanks)))
  .replace('/*__LOOT_SOURCE_NAMES__*/',()=>JSON.stringify(lootNames.map(({kind,id,en,ko})=>[kind,id,en,ko])))

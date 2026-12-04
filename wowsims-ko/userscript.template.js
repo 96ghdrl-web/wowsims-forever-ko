@@ -9,6 +9,13 @@
 (() => {
   'use strict';
   if(window.top!==window.self)return;
+  const officialReleases='https://github.com/wowsims/forever/releases';
+  const officialReleasePath=new URL(officialReleases).pathname;
+  const officialLatest=`${officialReleases}/latest`;
+  const windowsAsset='wowsimforever_windows_amd64.zip';
+  const officialWindowsDownload=`${officialLatest}/download/${windowsAsset}`;
+  const officialVersion=value=>typeof value==='string'&&/^v?\d+\.\d+\.\d+(?:[-+][\w.-]+)?$/.test(value)
+    ? `v${value.replace(/^v/,'')}` : '';
   function isForeverReleasePath(path){
     return /^\/wowsims\/forever\/releases(?:\/(?:latest|tag\/[\w.-]+))?\/?$/.test(path);
   }
@@ -46,6 +53,8 @@
   const enchantTooltips = /*__ENCHANT_TOOLTIPS__*/;
   const consumableTooltips = new Set(/*__CONSUMABLE_TOOLTIPS__*/);
   const localizedGearTooltips = new Set(/*__GEAR_TOOLTIPS__*/);
+  const randomAffixes = new Map(/*__RANDOM_AFFIXES__*/.map(([id,en,ko])=>[id,{en,ko}]));
+  const gearTooltipNames = new Map(/*__GEAR_TOOLTIP_NAMES__*/.map(([key,previous,current])=>[key,{previous,current}]));
   const verifiedEffects = /*__TOOLTIP_EFFECTS__*/;
   const talentTooltipRanks = /*__TALENT_TOOLTIP_RANKS__*/;
   const talentTooltipOverrides = new Map(Object.entries(/*__TALENT_TOOLTIP_OVERRIDES__*/));
@@ -192,7 +201,7 @@
   const spellEffect = new RegExp(`^Increases (damage and healing|healing|damage) done(?: by (?:(magical|arcane|fire|frost|holy|nature|shadow) )?spells(?: and effects)?)? by (up to )?(${tooltipAmount})\\.?$`,'i');
   const periodicRecovery = new RegExp(`^Restores? (${tooltipAmount}) (mana|health) (?:per|every) (\\d+(?:[.,]\\d+)?) sec(?:onds)?\\.?$`,'i');
   const flatStatBonus = new RegExp(`^(${tooltipAmount}) ([A-Za-z][A-Za-z '()-]+)\\.?$`);
-  const gearSearchSelector = '[data-testid="selector-modal-tab-pane"]:is([id$="-items"],[id$="-enchants"])[data-active] input[data-testid="selector-modal-search"]';
+  const gearSearchSelector = '[data-testid="selector-modal-tab-pane"]:is([id$="-items"],[id$="-enchants"],[id$="-randomsuffix"])[data-active] input[data-testid="selector-modal-search"]';
   const pageDocument = typeof unsafeWindow === 'object' ? unsafeWindow.document : document;
   let searchIndex, tooltipAnchor;
   let visitedTexts, visitedElements;
@@ -351,6 +360,20 @@
     if (next!==original) {states.set(name,{original,applied:next});changedElements.add(el);}
     else {states.delete(name);if(!states.size)changedElements.delete(el);}
   }
+  function itemEntries(key,el) {
+    const base=byKey.get(key);
+    if(!el||!key?.startsWith('item:'))return base;
+    const href=el.getAttribute('href')||'';
+    const dataset=el.getAttribute('data-wowhead')||'';
+    const bonus=href.match(/[?&]bonus=(\d+)(?:&|$)/)?.[1]||dataset.match(/(?:^|&)bonus=(\d+)(?:&|$)/)?.[1];
+    const affix=randomAffixes.get(Number(bonus));
+    if(!affix)return base;
+    const variants=(base||[]).flatMap(({en,ko})=>[
+      {en:`${en} ${affix.en}`,ko:`${ko} ${affix.ko}`},
+      {en:`[${en}] ${affix.ko}`,ko:`${ko} ${affix.ko}`},
+    ]);
+    return [...variants,affix,...(base||[])];
+  }
   function processEntity(el) {
     if(el.closest(wowheadTooltipSelector))return;
     const source=el.getAttribute('href')?.match(/^https?:\/\/(?:www\.|ko\.)?wowhead\.com\/forever\/(?:[a-z]{2}\/)?(npc|zone|quest|faction)=(\d+)(?:[/?#]|$)/);
@@ -363,7 +386,7 @@
       ...(byKey.get(`equipped-type:${key}:${itemType}`)||[]),
       ...(byKey.get(`equipped:${key}`)||[]),
       ...(byKey.get(key)||[]),
-    ] : byKey.get(key);
+    ] : itemEntries(key,el);
     let matched;
     const visit=node=>{
       const prior=textStates.get(node);
@@ -500,7 +523,7 @@
     if(!input)return;
     const handle=Object.getOwnPropertyNames(input).find(key=>key.startsWith('__reactFiber$'));
     const pane=input.closest('[data-testid="selector-modal-tab-pane"]');
-    const label=pane?.id.endsWith('-enchants')?'Enchants':'Items';
+    const label=pane?.id.endsWith('-enchants')?'Enchants':pane?.id.endsWith('-randomsuffix')?'Random Suffix':'Items';
     for(let fiber=handle&&input[handle];fiber;fiber=fiber.return){
       const tab=fiber.memoizedProps?.tab;
       if(tab?.label===label&&Array.isArray(tab.itemData))return tab;
@@ -520,13 +543,26 @@
       const item=row?.item;
       if(typeof original!=='string'||typeof item?.name!=='string')continue;
       // Use the same Wowhead identity as the displayed row. Enchant row IDs are effect IDs.
-      const key=tab.label==='Enchants'
-        ? row.id===item.effectId&&(item.itemId?`item:${item.itemId}`:item.spellId&&`spell:${item.spellId}`)
-        : row.id===item.id&&`item:${row.id}`;
       const name=normalize(item.name);
-      const alias=key&&byKey.get(key)?.find(entry=>normalize(entry.en)===name)?.ko;
-      if(!alias||!Object.getOwnPropertyDescriptor(row,'searchText')?.writable)continue;
-      const localized=`${original} ${alias}`;
+      const aliases=[];
+      if(tab.label==='Random Suffix'){
+        const affix=randomAffixes.get(row.id);
+        if(row.id===item.id&&affix&&normalize(affix.en)===name)aliases.push(affix.ko);
+      }else{
+        const key=tab.label==='Enchants'
+          ? row.id===item.effectId&&(item.itemId?`item:${item.itemId}`:item.spellId&&`spell:${item.spellId}`)
+          : row.id===item.id&&`item:${row.id}`;
+        const alias=key&&byKey.get(key)?.find(entry=>normalize(entry.en)===name)?.ko;
+        if(alias)aliases.push(alias);
+        if(tab.label==='Items'&&row.id===item.id&&item.randomSuffixOptions?.length){
+          for(const id of item.randomSuffixOptions){
+            const affix=randomAffixes.get(id);
+            if(affix)aliases.push(affix.ko,affix.en);
+          }
+        }
+      }
+      if(!aliases.length||!Object.getOwnPropertyDescriptor(row,'searchText')?.writable)continue;
+      const localized=`${original} ${[...new Set(aliases)].join(' ')}`;
       row.searchText=localized;
       searchIndex.changes.push([row,original,localized]);
     }
@@ -547,8 +583,10 @@
       if(correction&&(body===correction.en||body===correction.oldKo))return raw.replace(raw.trim(),correction.ko);
     }
     if(parent.matches('b.whtt-name')||(parent.matches('b')&&parent.previousSibling?.nodeType===Node.COMMENT_NODE&&parent.previousSibling.data==='nstart')){
-      const entries=byKey.get(tooltipAnchor?.isConnected?identity(tooltipAnchor):null);
+      const entries=tooltipAnchor?.isConnected&&itemEntries(identity(tooltipAnchor),tooltipAnchor);
       const original=body.replace(/^\[([^\[\]]+)\]$/,'$1');
+      const rename=gearTooltipNames.get(tooltipKey);
+      if(rename?.previous===original)return raw.replace(raw.trim(),rename.current);
       const display=translate(original,entries);
       return display===original?raw:raw.replace(raw.trim(),display);
     }
@@ -872,6 +910,7 @@
     .bar{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px}
     .version{margin:4px 3px;text-align:right;color:#b8c5d7;font-size:11px}
     .version a{color:#bedcff;text-decoration:underline;text-underline-offset:2px}
+    .official-version{margin-top:0}
     .update-row{display:flex;justify-content:flex-end;padding:4px 2px 1px;border-top:1px solid #344154}
     .update-link{padding:3px 7px;border-radius:5px;background:#203652;color:#e1efff;font-size:12px;text-align:center;text-decoration:none}
     .update-link:hover{background:#2c496d}
@@ -904,6 +943,14 @@
   releaseNotes.rel='noopener noreferrer';
   releaseNotes.textContent='업데이트 내역';
   versionLine.append(version ? `한글패치 v${version} · ` : '한글패치 · ',releaseNotes);
+  const officialLine=document.createElement('p');officialLine.className='version official-version';
+  const runningVersion=document.createElement('span');
+  const officialLink=document.createElement('a');
+  officialLink.href=officialLatest;
+  officialLink.target='_blank';
+  officialLink.rel='noopener noreferrer';
+  officialLink.textContent='WoWSims 공식 최신 릴리스';
+  officialLine.append(runningVersion,officialLink);
   const updateRow=document.createElement('div');updateRow.className='update-row';
   const updateLink=document.createElement('a');
   updateLink.className='update-link';
@@ -912,16 +959,28 @@
   updateLink.rel='noopener noreferrer';
   updateLink.textContent='최신 버전으로 업데이트';
   updateRow.append(updateLink);
-  controls.append(bar,versionLine,updateRow);
+  controls.append(bar,versionLine,officialLine,updateRow);
   shadow.append(controls);
+  // The local host serves its own version. GitHub provides release information
+  // when the user opens the official latest release link.
+  if(loopback){
+    fetch('/version',{redirect:'error',signal:AbortSignal.timeout(4000)})
+      .then(response=>response.ok?response.json():null)
+      .then(info=>{
+        const current=officialVersion(info?.version);
+        if(current)runningVersion.textContent=`실행 중 ${current} · `;
+      })
+      .catch(()=>{});
+  }
   // Measure the collapsed controls so the mobile strip fits wrapped buttons too.
   new ResizeObserver(() => {
     const height=Math.ceil(controls.getBoundingClientRect().height);
     document.body.style.setProperty('--wowsims-ko-controls-space',`${height+16}px`);
   }).observe(controls);
   function updateControls(){toggle.textContent=enabled?'한국어 명칭 켜짐':'한국어 명칭 꺼짐';toggle.setAttribute('aria-pressed',String(enabled));both.textContent=bilingual?'한·영 함께':'한국어만';both.setAttribute('aria-pressed',String(bilingual));}
-  const dictionary=[...new Map(DATA.filter(([key])=>!key.startsWith('equipped')).map(([,en,ko])=>[en+'|'+ko,{en,ko,search:normalize(en+' '+ko)}])).values()].sort((a,b)=>a.ko.localeCompare(b.ko,'ko'));
+  let dictionary;
   function renderList(){
+    dictionary??=[...new Map(DATA.filter(([key])=>!key.startsWith('equipped')).map(([,en,ko])=>[en+'|'+ko,{en,ko,search:normalize(en+' '+ko)}])).values()].sort((a,b)=>a.ko.localeCompare(b.ko,'ko'));
     const query=normalize(input.value);const hits=dictionary.filter(r=>r.search.includes(query));
     message.textContent=`${hits.length}개 명칭${hits.length>40?' · 처음 40개 표시':''}`;list.replaceChildren();
     for(const r of hits.slice(0,40)){

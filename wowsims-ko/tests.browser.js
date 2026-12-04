@@ -11,11 +11,14 @@
  const versionLine=controls.querySelector('.version');
  const releasesLink=versionLine.querySelector('a');
  const updateLink=controls.querySelector('.update-link');
+ const officialLine=controls.querySelector('.official-version');
  check('버전 정보가 없는 테스트 환경의 업데이트 링크',versionLine.textContent==='한글패치 · 업데이트 내역'&&
    releasesLink.href==='https://github.com/96ghdrl-web/wowsims-forever-ko/releases'&&releasesLink.target==='_blank');
  check('버전 표시줄이 버튼 아래에 배치됨',buttons()[0].getBoundingClientRect().bottom<=versionLine.getBoundingClientRect().top);
  check('고정 설치 링크가 버전 표시줄 아래에 배치됨',versionLine.getBoundingClientRect().bottom<=updateLink.getBoundingClientRect().top&&
    updateLink.href==='https://github.com/96ghdrl-web/wowsims-forever-ko/releases/latest/download/wowsims-forever-ko.user.js'&&updateLink.target==='_blank');
+ check('공식 최신 릴리스 링크와 확인되지 않은 실행 버전 생략',officialLine.textContent==='WoWSims 공식 최신 릴리스'&&
+   officialLine.querySelector('a').href==='https://github.com/wowsims/forever/releases/latest');
  const known=anchor(227021,'Face of The Five Thunders');
  const originalNode=known.firstChild;
  let clicked=0;known.addEventListener('click',e=>{e.preventDefault();clicked++;});
@@ -45,7 +48,7 @@
  const recipeOutside=anchor(16252,'Formula: Enchant Weapon - Crusader');
  recipeOutside.dataset.testid='selector-modal-list-item-link';
  const searchPane=(label,rows)=>{
-   const pane=fixture('div',{id:`test-${label.toLowerCase()}`,'data-testid':'selector-modal-tab-pane'});
+   const pane=fixture('div',{id:`test-${label.toLowerCase().replaceAll(' ','')}`,'data-testid':'selector-modal-tab-pane'});
    const input=document.createElement('input');
    input.dataset.testid='selector-modal-search';
    input.__reactFiber$fixture={return:{memoizedProps:{tab:{label,itemData:rows}}}};
@@ -54,13 +57,21 @@
  };
  const row=(id,item)=>({id,item,searchText:item.name});
  const gearSearchRow=row(227021,{id:227021,name:'Face of The Five Thunders'});
+ const greenSearchRow=row(10182,{id:10182,name:"Swashbuckler's Breastplate",randomSuffixOptions:[12718,12727]});
  const enchantKit=row(9991,{effectId:9991,itemId:252488,spellId:0,name:'Forceful Rugged Armor Kit'});
  const enchantSpell=row(1900,{effectId:1900,itemId:0,spellId:20007,name:'Enchant Weapon - Crusader'});
  const unknownEnchant=row(9992,{effectId:9992,itemId:252488,spellId:0,name:'Unverified Armor Kit'});
- const itemsSearch=searchPane('Items',[gearSearchRow]);
+ const itemsSearch=searchPane('Items',[gearSearchRow,greenSearchRow]);
  const enchantsSearch=searchPane('Enchants',[enchantKit,enchantSpell,unknownEnchant]);
+ const optionRow=row(12718,{id:12718,name:'of the Eagle'});
+ const suffixSearch=searchPane('Random Suffix',[optionRow]);
+ const green=anchor(10182,"Swashbuckler's Breastplate");
+ const postmaster=anchor(13388,"The Postmaster's Tunic");
+ const suffix=fixture('a',{href:'https://wowhead.com/forever/item=10182?bonus=12718','data-testid':'selector-modal-list-item-link'},'of the Eagle');
+ const greenEquipped=fixture('a',{href:'https://wowhead.com/forever/item=10182?bonus=12718','data-testid':'item-picker-name-container'},"Swashbuckler's Breastplate");
+ greenEquipped.append(' of the Eagle');
  const searchIn=(tab,query)=>{
-   for(const {pane} of [itemsSearch,enchantsSearch])pane.toggleAttribute('data-active',pane===tab.pane);
+   for(const {pane} of [itemsSearch,enchantsSearch,suffixSearch])pane.toggleAttribute('data-active',pane===tab.pane);
    tab.input.value=query;
    tab.input.dispatchEvent(new Event('input',{bubbles:true}));
  };
@@ -194,11 +205,25 @@
  check('주문으로 연결된 마법부여 검색과 미검증 이름 유지',enchantSpell.searchText==='Enchant Weapon - Crusader 무기 마법부여 - 성전사'&&unknownEnchant.searchText===unknownEnchant.item.name);
  searchIn(itemsSearch,'우레의');
  check('탭 전환 시 이전 검색 목록 복구 및 장비 검색 유지',enchantKit.searchText===enchantKit.item.name&&gearSearchRow.searchText.includes('우레의 안면'));
+ check('희귀·고급 신규 이름과 고급 한국어 툴팁',text(green)==='칼잡이 흉갑'&&text(postmaster)==='우체국장의 튜닉'&&tooltipParams(green).get('domain')==='ko.forever');
+ check('기본 장비 검색에 실제 가능한 한국어와 영어 옵션 포함',greenSearchRow.searchText.includes('칼잡이 흉갑')&&greenSearchRow.searchText.includes('독수리의')&&greenSearchRow.searchText.includes('of the Eagle'));
+ searchIn(suffixSearch,'독수리의');
+ check('옵션 탭 한·영 검색과 표시 및 실제 옵션 ID 보존',optionRow.searchText==='of the Eagle 독수리의'&&text(suffix)==='독수리의'&&tooltipParams(suffix).get('bonus')==='12718');
+ check('장착된 옵션의 이름과 tooltip 옵션 파라미터 보존',text(greenEquipped)==='칼잡이 흉갑 독수리의'&&tooltipParams(greenEquipped).get('bonus')==='12718');
  check('직업 메뉴 18개 이름과 링크 확인',specFixtures.every(({link,href,title,ko})=>text(title)===ko&&link.getAttribute('href')===href));
  check('메뉴 역할만 번역하고 결과 표 DPS는 유지',text(dpsMetric)==='DPS'&&text(plannerStatus)==='1단계 · 장비 계획');
  check('결과 표의 실제 보이는 주문 이름',text(metricName)==='폭풍의 일격');
  check('획득처 던전·NPC와 원래 링크 유지',text(loot)==='검은바위 첨탑 (던전)뾰족바위일족 전투대장'&&loot.href.endsWith('npc=9218'));
  check('버프 이름, 도움말과 결과 주문의 한국어 도메인',text(fortitude).includes('신의 권능: 인내')&&tooltipParams(fortitude).get('domain')==='ko.forever'&&tooltipParams(metricIcon).get('domain')==='ko.forever'&&text(buffTip)==='강화 효과 제공자: 다른 파티원 또는 공격대원.');
+ const maelstrom=anchor(272432,'Totem of the Maelstrom');
+ const maelstromTip=fixture('div',{class:'wowhead-tooltip'});
+ const maelstromTitle=document.createElement('b');
+ maelstromTitle.className='whtt-name';
+ maelstromTitle.textContent='폭풍의 토템';
+ maelstromTip.append(maelstromTitle);
+ maelstrom.dispatchEvent(new MouseEvent('pointerover',{bubbles:true}));
+ await flush();
+ check('희귀 장비 툴팁에 남은 이전 이름 정정',text(maelstromTitle)==='혼돈의 소용돌이 토템');
  gearCorrection.dispatchEvent(new PointerEvent('pointerover',{bubbles:true}));await flush();
  check('검은바위 학살자의 피해량 보정',text(damageTip).includes('50~150')&&text(damageTip).includes('13의 추가 피해'));
  recipeOutside.dispatchEvent(new PointerEvent('pointerover',{bubbles:true}));await flush();

@@ -21,9 +21,16 @@ http.createServer(async(req,res)=>{
    const location=new URL(url.searchParams.get('page')||'/forever/shaman/enhancement/',origin);
    res.end(`(function(location){\n${script}\n})(new URL(${JSON.stringify(location.href)}));`);return;
   }
-  if(url.pathname==='/wowsims/forever/releases/tag/v1.0.24'&&url.searchParams.has('fixture')){
-   const assets=fs.readFileSync('research/release-ui/assets.html','utf8');
-   const page='<main><h1>Releases</h1><div class="markdown-body"><h2>What\'s Changed</h2><ul><li>[Shaman] Elemental\'s default elixirs add Elixir of Fire Power by <a href="/user">@user</a> in <a href="/pull/1381">#1381</a></li></ul></div><details open><summary>Assets <span>16</span></summary><button id="show-all">Show all 16 assets</button><div id="assets"></div></details></main>';
+  const releasePage=url.pathname.match(/^\/wowsims\/forever\/releases(?:\/tag\/(v\d+\.\d+\.\d+))?$/);
+  if(releasePage&&url.searchParams.has('fixture')){
+   const sample='v1.0.24';
+   const testTag=url.searchParams.get('tag');
+   const tag=releasePage[1]||(/^v\d+\.\d+\.\d+$/.test(testTag||'')?testTag:sample);
+   const assets=fs.readFileSync('research/release-ui/assets.html','utf8').replaceAll(sample,tag);
+   const badge=url.searchParams.get('fixture')==='historical'?'':'<a href="/wowsims/forever/releases/latest"><span class="Label--success">Latest</span></a>';
+   const heading=releasePage[1]?'<div data-hpc>':`<section data-release-anchor="release-${tag}">`;
+   const tail=releasePage[1]?'</div>':'</section>';
+   const page=`<main><h1>Releases</h1>${heading}<h2>${tag}</h2>${badge}<div class="markdown-body"><h2>What's Changed</h2><ul><li>[Shaman] Elemental's default elixirs add Elixir of Fire Power by <a href="/user">@user</a> in <a href="/pull/1381">#1381</a></li></ul></div><details open><summary>Assets <span>16</span></summary><button id="show-all">Show all 16 assets</button><div id="assets"></div></details>${tail}</main>`;
    const openAssets=`document.querySelector('#show-all').onclick=()=>{document.querySelector('#assets').innerHTML=${JSON.stringify(assets).replace(/</g,'\\u003c')};};`;
    res.setHeader('Content-Type','text/html; charset=utf-8');
    res.end(`<!doctype html><meta charset="utf-8"><title>릴리스 테스트</title>${page}<script>${openAssets}</script><script src="/__ko.user.js?release=1&amp;page=${encodeURIComponent(url.pathname)}"></script>`);

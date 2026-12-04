@@ -1,9 +1,8 @@
 function localizeForeverReleases() {
-  const project='/wowsims/forever/releases';
-  const version='v1.0.24';
-  const file='wowsimforever_windows_amd64.zip';
-  const target=`${project}/download/${version}/${file}`;
   const bannerId='wowsims-ko-windows-download';
+  if(document.getElementById(bannerId))return;
+  const latestPath=`${officialReleasePath}/latest`;
+  const downloadPrefix=`${officialReleasePath}/download/`;
   const labels=new Map(Object.entries({
     Releases:'릴리스', Tags:'태그', Assets:'다운로드 파일', Latest:'최신 버전',
     'Pre-release':'시험 버전', 'On this page':'이 페이지의 버전', 'Collapse sidebar':'사이드바 접기',
@@ -78,6 +77,12 @@ function localizeForeverReleases() {
     if(!isForeverReleasePath(location.pathname))return;
     const main=document.querySelector('main,[role="main"]');
     if(main){
+      const badge=main.querySelector(`a:is([href="${latestPath}"],[href="${officialLatest}"]) .Label--success`);
+      const latestCard=badge?.closest('section[data-release-anchor], [data-hpc]');
+      const latestTag=latestCard&&officialVersion(
+        latestCard.getAttribute('data-release-anchor')?.replace(/^release-/,'') ||
+        (location.pathname.startsWith(`${officialReleasePath}/tag/`) ? location.pathname.split('/')[5] : '')
+      );
       const walker=document.createTreeWalker(main,NodeFilter.SHOW_TEXT);
       for(let node=walker.nextNode();node;node=walker.nextNode()){
         const parent=node.parentElement;
@@ -94,31 +99,35 @@ function localizeForeverReleases() {
           }
         }
       }
-      for(const link of main.querySelectorAll('a[href]')){
-        const href=link.getAttribute('href');
-        if(href!==target&&href!=='https://github.com'+target)continue;
+      for(const link of main.querySelectorAll(`a[href^="${downloadPrefix}"],a[href^="https://github.com${downloadPrefix}"]`)){
+        const path=new URL(link.getAttribute('href'),officialReleases).pathname;
+        const [tag,asset]=path.slice(downloadPrefix.length).split('/');
+        if(asset!==windowsAsset||!officialVersion(tag))continue;
         const row=link.closest('li');
         if(!row)continue;
         row.classList.add('wowsims-ko-windows-file');
         if(!row.querySelector('.wowsims-ko-file-mark')){
           const label=document.createElement('span');
           label.className='wowsims-ko-file-mark';
-          label.textContent='설치 안내의 Windows 파일';
+          label.textContent='Windows 64비트 로컬판';
           link.after(label);
         }
       }
-      if(!document.getElementById(bannerId)){
-        const banner=document.createElement('aside');
+      let banner=main.querySelector(`#${bannerId}`);
+      if(!banner){
+        banner=document.createElement('aside');
         banner.id=bannerId;
         banner.setAttribute('aria-label','WoWSims Windows 다운로드');
         const summary=document.createElement('p');
-        summary.textContent=`Windows 64비트 로컬판 · ${version} · 18.3 MB`;
         const download=document.createElement('a');
-        download.href='https://github.com'+target;
-        download.textContent=`${file} 다운로드`;
+        download.href=officialWindowsDownload;
+        download.textContent=`${windowsAsset} 다운로드`;
         banner.append(summary,download);
         main.prepend(banner);
       }
+      const summary=banner.querySelector('p');
+      const title=`WoWSims 공식 최신 릴리스 · Windows 64비트${latestTag?` · ${latestTag}`:''}`;
+      if(summary.textContent!==title)summary.textContent=title;
     }
     observer.observe(document.body,{childList:true,subtree:true,characterData:true});
   }
