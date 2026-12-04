@@ -28,6 +28,19 @@ v2.9.4부터는 화면 우측 하단의 **최신 버전으로 업데이트**를 
 
 3. 변경 내역과 검증 결과를 보고하고, 배포 승인을 받은 뒤에만 GitHub의 `main`에 반영합니다. 패치 파일을 변경한 커밋이 `main`에 반영되면 GitHub Actions가 검증을 시작하고, 통과하면 태그와 릴리스를 만들고 스크립트를 첨부한 후 Latest로 게시합니다.
 
+### 미번역 장비 검사
+
+`research/item-audit-v296.json`에 v2.9.6의 등급별 번역률과 잔여 아이템·툴팁·획득처를 기록합니다. 검사 도구는 다운로드한 데이터만 읽습니다. 일반 사용자가 장비 화면을 열 때 이 검사를 실행하지 않습니다.
+
+```sh
+node wowsims-ko/audit-items.mjs --db 최신-db.json --previous 기존-db.json --baseline-ref 이전_배포_태그 --out research/item-audit-새버전.json
+```
+
+- 각 WoWSims 버전의 `forever/assets/database/db.json`을 사용합니다. `--previous`는 기존 배포에서 사용한 데이터입니다. 이전 사전 파일이 있으면 `--baseline-ref` 대신 `--baseline-manifest 사전.json`을 사용합니다.
+- `changes.items`에서 새 ID와 데이터가 바뀐 기존 ID를, `unresolvedNames`와 `unresolvedTooltips`에서 잔여 항목과 조사 근거를 확인합니다. 데이터에서 확인한 이름, 툴팁 원문 검사와 브라우저 관측은 별도 항목입니다.
+- `--observed`로 브라우저 표본을 넣을 수 있습니다. JSON 구조는 `{"local":{"before":[{"id":279850,"en":"Curio-Adorned Necklace","name":false,"tooltip":"unchecked"}],"after":[]}}`이며 `web`도 같은 형식을 사용합니다. 툴팁은 `complete`, `partial`, `unchecked`로 기록합니다. 표본 밖의 화면 상태는 미확인으로 집계합니다.
+- 새 버전의 툴팁 원문 조사 결과를 별도로 기록했다면 `--tooltip-evidence`로 해당 파일을 지정합니다. 파일에 기록된 장비 데이터의 해시와 패치 버전을 비교해 이전 조사 결과가 다른 아이템에 섞이지 않도록 합니다.
+
 ### 직접 배포하기
 
 1. GitHub의 최신 `main`과 Releases에서 배포 버전을 확인합니다. 새 버전은 스크립트 헤더의 `@version`에 적습니다. 번역이나 기능을 바꾸었다면 원본을 수정하고 위 빌드 명령을 실행합니다.

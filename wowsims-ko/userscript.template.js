@@ -304,6 +304,8 @@
       const points=body.match(/^Points Remaining\s*:\s*(\d+)$/);
       const tree=body.match(/^(Elemental|Enhancement|Restoration)\s+(\d+)$/);
       const filters=body.match(/^Filters \((\d+)\)$/);
+      const sort=el?.closest('[data-testid="selector-modal"]')&&body.match(/^(Item|ILvl|Item Level|EP), sorted (ascending|descending)$/);
+      const sortDetail=el?.closest('[data-testid="selector-modal-list-labels"]')&&body.match(/^(, )?sorted (ascending|descending)$/);
       const seed=body.match(/^Last used RNG seed:\s*(\d+)$/);
       const bonus=body.match(/^Bonus (.+?)( \(Points\)| \(%\))?$/);
       const attack=body.match(/^(Faster|Slower) Attack (\d+): ([+-]?[\d.]+%?) attack speed$/);
@@ -315,6 +317,9 @@
       if(points) korean=`남은 특성 포인트: ${points[1]}`;
       else if(tree) korean=`${UI.get(tree[1])} ${tree[2]}`;
       else if(filters) korean=`필터 (${filters[1]})`;
+      else if(sort) korean=`${UI.get(sort[1])||sort[1]}, ${sort[2]==='ascending'?'오름차순':'내림차순'}`;
+      else if(sortDetail) korean=`${sortDetail[1]||''}${sortDetail[2]==='ascending'?'오름차순':'내림차순'}`;
+      else if(el?.matches('[data-testid="item-source-more"]')&&/^\d+ more sources?$/.test(body))korean=`추가 획득처 ${body.split(' ')[0]}개`;
       else if(deleteTalents)korean=`저장한 특성 ‘${deleteTalents[1]}’을 삭제할까요?`;
       else if(duplicateTalents)korean=`‘${duplicateTalents[1]}’ 이름으로 저장한 특성이 이미 있습니다.`;
       else if(seed) korean=`마지막 난수 값: ${seed[1]}`;
@@ -445,11 +450,14 @@
     const full=source&&lootById.get(`${source[1]}:${source[2]}|${normalize(body)}`);
     if(full)return raw.replace(raw.trim(),full);
     const proper=source&&lootById.get(`${source[1]}:${source[2]}|${key}`);
-    const parenthetical=name.match(/^\((Dungeon|Raid)\)$/);
-    const difficulty=parenthetical&&UI.get(parenthetical[1]);
-    const translated=proper||lootByName.get(key)||UI.get(name)||(difficulty&&`(${difficulty})`);
-    if(!translated)return raw;
-    const parts=[translated,...suffix.map(word=>UI.get(word)||word)];
+    const parenthetical=name.match(/^(?:(.+) )?\((Dungeon|Raid)\)$/);
+    const zone=parenthetical?.[1];
+    const difficulty=parenthetical&&UI.get(parenthetical[2]);
+    const translated=proper||lootByName.get(key)||UI.get(name)||(difficulty&&
+      `${zone?(lootByName.get(normalize(zone))||zone)+' ':''}(${difficulty})`);
+    const translatedSuffix=suffix.map(word=>UI.get(word)||word);
+    if(!translated&&translatedSuffix.every((word,index)=>word===suffix[index]))return raw;
+    const parts=[translated||name,...translatedSuffix];
     return raw.match(/^\s*/)[0]+parts.join(' - ')+raw.match(/\s*$/)[0];
   }
   function restoreTooltip(el, state) {
@@ -731,7 +739,7 @@
     const reputation=body.match(/^Requires (.+?) - (Friendly|Honored|Revered|Exalted)$/i);
     if(reputation){
       const ranks={friendly:'약간 우호적',honored:'우호적',revered:'매우 우호적',exalted:'확고한 동맹'};
-      return `${reputation[1]} - ${ranks[normalize(reputation[2])]} 평판 필요`;
+      return `${lootByName.get(normalize(reputation[1]))||reputation[1]} - ${ranks[normalize(reputation[2])]} 평판 필요`;
     }
     const damage=body.match(/^(\d[\d,.]*\s*[-–]\s*\d[\d,.]*) (?:(Arcane|Fire|Frost|Holy|Nature|Shadow) )?Damage$/);
     if(damage)return `${damage[2]?UI.get(damage[2])+'계 ':''}공격력 ${damage[1]}`;

@@ -1,19 +1,19 @@
 {
-  "version": "2.9.5",
+  "version": "2.9.6",
   "clientBuild": "1.60.1.71139",
   "sourceCommit": "fe67265b77c8c5ccda0ca425a96d56590222aee1",
   "checkedAt": "2026-12-04",
   "counts": {
-    "items": 6900,
+    "items": 7016,
     "totalItems": 7424,
     "enchants": 243,
     "totalEnchants": 248,
     "equippedEffects": 215,
-    "ui": 743,
-    "entries": 12485,
+    "ui": 756,
+    "entries": 12601,
     "landingUi": 40,
     "pickerItems": 711,
-    "localizedPickerItems": 676,
+    "localizedPickerItems": 682,
     "pickerEnchantTooltips": 158,
     "consumableNames": 438,
     "consumableTooltips": 439,
@@ -31,7 +31,7 @@
     "totalTalents": 467,
     "talentTooltipRanks": 1294,
     "totalTalentRanks": 1294,
-    "lootSourceNames": 1802,
+    "lootSourceNames": 1834,
     "settingsResultsSpells": 2405,
     "settingsResultsTooltips": 1308,
     "checkedDamageTooltips": 4955,
@@ -92639,6 +92639,1050 @@
       "method": "foreverWowhead"
     },
     {
+      "key": "item:1443",
+      "en": "Jeweled Amulet of Cainwyn",
+      "ko": "케인윈의 보석 아뮬렛",
+      "source": "https://endgametools.com/ko/wow-forever/items/1443",
+      "sourceId": 1443,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever and Classic DB2"
+    },
+    {
+      "key": "item:14558",
+      "en": "Lady Maye's Pendant",
+      "ko": "마예 부인의 펜던트",
+      "source": "https://endgametools.com/ko/wow-forever/items/14558",
+      "sourceId": 14558,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever and Classic DB2"
+    },
+    {
+      "key": "item:267090",
+      "en": "Semblance of Twilight",
+      "ko": "황혼의 외관",
+      "source": "https://www.forg.gg/forever/quest/94975",
+      "sourceId": 267090,
+      "category": "remaining-gear",
+      "method": "ForG Forever quest reward 94975"
+    },
+    {
+      "key": "item:270036",
+      "en": "Magistrate's Pantaloons",
+      "ko": "집정관의 바지",
+      "source": "https://endgametools.com/ko/wow-forever/items/270036",
+      "sourceId": 270036,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:270043",
+      "en": "Dreamer's Chestguard",
+      "ko": "몽상가의 흉갑",
+      "source": "https://endgametools.com/ko/wow-forever/items/270043",
+      "sourceId": 270043,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:270059",
+      "en": "Restorer's Fine Gloves",
+      "ko": "복원가의 고급 장갑",
+      "source": "https://endgametools.com/ko/wow-forever/items/270059",
+      "sourceId": 270059,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:270060",
+      "en": "Excavator Gauntlets",
+      "ko": "발굴인부의 건틀릿",
+      "source": "https://endgametools.com/ko/wow-forever/items/270060",
+      "sourceId": 270060,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:270074",
+      "en": "Doomcaller's Pants",
+      "ko": "파멸의 소환사 바지",
+      "source": "https://endgametools.com/ko/wow-forever/items/270074",
+      "sourceId": 270074,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:270075",
+      "en": "Fists of Impending Doom",
+      "ko": "임박한 파멸의 주먹",
+      "source": "https://endgametools.com/ko/wow-forever/items/270075",
+      "sourceId": 270075,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:271207",
+      "en": "Rotmender's Leggings",
+      "ko": "부패치유사의 다리보호구",
+      "source": "https://endgametools.com/ko/wow-forever/items/271207",
+      "sourceId": 271207,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:271214",
+      "en": "Rotmender's Treads",
+      "ko": "부패치유사의 장화",
+      "source": "https://endgametools.com/ko/wow-forever/items/271214",
+      "sourceId": 271214,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:273022",
+      "en": "Supple Bellyskin Leggings",
+      "ko": "유연한 뱃가죽 다리보호구",
+      "source": "https://endgametools.com/ko/wow-forever/items/273022",
+      "sourceId": 273022,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:273023",
+      "en": "Saltscale Girdle",
+      "ko": "소금비늘 벨트",
+      "source": "https://endgametools.com/ko/wow-forever/items/273023",
+      "sourceId": 273023,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:273024",
+      "en": "Glinteye Slippers",
+      "ko": "반짝눈 슬리퍼",
+      "source": "https://endgametools.com/ko/wow-forever/items/273024",
+      "sourceId": 273024,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:273025",
+      "en": "Raptorclaw Greaves",
+      "ko": "랩터발톱 경갑",
+      "source": "https://endgametools.com/ko/wow-forever/items/273025",
+      "sourceId": 273025,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:273026",
+      "en": "Garb of Florid Feathers",
+      "ko": "화려한 깃털 의복",
+      "source": "https://endgametools.com/ko/wow-forever/items/273026",
+      "sourceId": 273026,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:273027",
+      "en": "Raptor's Gaze",
+      "ko": "랩터의 시선",
+      "source": "https://endgametools.com/ko/wow-forever/items/273027",
+      "sourceId": 273027,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:273028",
+      "en": "Reliquary Mantle",
+      "ko": "성물함 어깨보호대",
+      "source": "https://endgametools.com/ko/wow-forever/items/273028",
+      "sourceId": 273028,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:273029",
+      "en": "Golemsight Long Gun",
+      "ko": "골렘의 눈 장총",
+      "source": "https://endgametools.com/ko/wow-forever/items/273029",
+      "sourceId": 273029,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:273030",
+      "en": "Ring of Power Regulation",
+      "ko": "힘 조절의 반지",
+      "source": "https://endgametools.com/ko/wow-forever/items/273030",
+      "sourceId": 273030,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:273031",
+      "en": "Runemender's Seal",
+      "ko": "룬치유사의 인장",
+      "source": "https://endgametools.com/ko/wow-forever/items/273031",
+      "sourceId": 273031,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:273032",
+      "en": "Bonebinder's Signet",
+      "ko": "뼈결속사의 인장",
+      "source": "https://endgametools.com/ko/wow-forever/items/273032",
+      "sourceId": 273032,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:273033",
+      "en": "Gravespike Repeater",
+      "ko": "무덤가시 연발 석궁",
+      "source": "https://endgametools.com/ko/wow-forever/items/273033",
+      "sourceId": 273033,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:273034",
+      "en": "Ephemeral Grips",
+      "ko": "덧없는 장갑",
+      "source": "https://endgametools.com/ko/wow-forever/items/273034",
+      "sourceId": 273034,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:273035",
+      "en": "Mana-Warped Chain Shirt",
+      "ko": "마나에 뒤틀린 사슬 셔츠",
+      "source": "https://endgametools.com/ko/wow-forever/items/273035",
+      "sourceId": 273035,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:273036",
+      "en": "Graveweave Bindings",
+      "ko": "무덤매듭 손목보호구",
+      "source": "https://endgametools.com/ko/wow-forever/items/273036",
+      "sourceId": 273036,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:273037",
+      "en": "Felbough Arm",
+      "ko": "지옥가지 팔",
+      "source": "https://endgametools.com/ko/wow-forever/items/273037",
+      "sourceId": 273037,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:273038",
+      "en": "Garb of Fallen Felbark",
+      "ko": "쓰러진 지옥껍질의 의복",
+      "source": "https://endgametools.com/ko/wow-forever/items/273038",
+      "sourceId": 273038,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:273039",
+      "en": "Blightleaf Rope",
+      "ko": "역병잎 밧줄",
+      "source": "https://endgametools.com/ko/wow-forever/items/273039",
+      "sourceId": 273039,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:273040",
+      "en": "Spine of the Devourer",
+      "ko": "포식자의 등뼈",
+      "source": "https://endgametools.com/ko/wow-forever/items/273040",
+      "sourceId": 273040,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:273041",
+      "en": "Slitherwrap Girdle",
+      "ko": "뱀감개 벨트",
+      "source": "https://endgametools.com/ko/wow-forever/items/273041",
+      "sourceId": 273041,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:273042",
+      "en": "Manascale Treads",
+      "ko": "마나비늘 장화",
+      "source": "https://endgametools.com/ko/wow-forever/items/273042",
+      "sourceId": 273042,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:273043",
+      "en": "Wand of Mana Concentration",
+      "ko": "마나 집중의 마법봉",
+      "source": "https://endgametools.com/ko/wow-forever/items/273043",
+      "sourceId": 273043,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:273044",
+      "en": "Violet Sorcerer's Robes",
+      "ko": "보라색 마술사의 로브",
+      "source": "https://endgametools.com/ko/wow-forever/items/273044",
+      "sourceId": 273044,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:273045",
+      "en": "Drape of Shifting Energy",
+      "ko": "변화하는 기운의 망토",
+      "source": "https://endgametools.com/ko/wow-forever/items/273045",
+      "sourceId": 273045,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:273046",
+      "en": "Guardian's Dualblade",
+      "ko": "수호자의 양날검",
+      "source": "https://endgametools.com/ko/wow-forever/items/273046",
+      "sourceId": 273046,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:273047",
+      "en": "Unstable Crystalline Shoulderpads",
+      "ko": "불안정한 수정 어깨보호구",
+      "source": "https://endgametools.com/ko/wow-forever/items/273047",
+      "sourceId": 273047,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:273048",
+      "en": "Refractory Scaleguards",
+      "ko": "내화 비늘보호대",
+      "source": "https://endgametools.com/ko/wow-forever/items/273048",
+      "sourceId": 273048,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:273049",
+      "en": "Archmagister's Faceted Pendant",
+      "ko": "고위 마법학자의 다면 펜던트",
+      "source": "https://endgametools.com/ko/wow-forever/items/273049",
+      "sourceId": 273049,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:273051",
+      "en": "Violet Sorcerer's Mantle",
+      "ko": "보라색 마술사의 어깨보호대",
+      "source": "https://endgametools.com/ko/wow-forever/items/273051",
+      "sourceId": 273051,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:273052",
+      "en": "Ponderous Orb",
+      "ko": "묵직한 수정구",
+      "source": "https://endgametools.com/ko/wow-forever/items/273052",
+      "sourceId": 273052,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:273053",
+      "en": "Tendonscraper Dagger",
+      "ko": "힘줄긁개 단검",
+      "source": "https://endgametools.com/ko/wow-forever/items/273053",
+      "sourceId": 273053,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:273054",
+      "en": "Cartilage Shapers",
+      "ko": "연골 성형장갑",
+      "source": "https://endgametools.com/ko/wow-forever/items/273054",
+      "sourceId": 273054,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:273055",
+      "en": "Bonepile Gaze",
+      "ko": "뼈무더기의 시선",
+      "source": "https://endgametools.com/ko/wow-forever/items/273055",
+      "sourceId": 273055,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:274043",
+      "en": "Irradiated Shield",
+      "ko": "방사능에 오염된 방패",
+      "source": "https://endgametools.com/ko/wow-forever/items/274043",
+      "sourceId": 274043,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:274084",
+      "en": "Quilboar Blaster",
+      "ko": "가시멧돼지 산탄총",
+      "source": "https://endgametools.com/ko/wow-forever/items/274084",
+      "sourceId": 274084,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:274291",
+      "en": "Polished Skullcap",
+      "ko": "광택나는 투구",
+      "source": "https://endgametools.com/ko/wow-forever/items/274291",
+      "sourceId": 274291,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:274292",
+      "en": "Houndmaster Boomerang",
+      "ko": "사냥개조련사의 부메랑",
+      "source": "https://endgametools.com/ko/wow-forever/items/274292",
+      "sourceId": 274292,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:274293",
+      "en": "Spellsever Crossbow",
+      "ko": "주문 절단 석궁",
+      "source": "https://endgametools.com/ko/wow-forever/items/274293",
+      "sourceId": 274293,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:274295",
+      "en": "Band of Crimson Light",
+      "ko": "진홍빛 반지",
+      "source": "https://endgametools.com/ko/wow-forever/items/274295",
+      "sourceId": 274295,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:274425",
+      "en": "White Obsidian Wand",
+      "ko": "백색 흑요석 마법봉",
+      "source": "https://endgametools.com/ko/wow-forever/items/274425",
+      "sourceId": 274425,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:274428",
+      "en": "Dark Golem Breastplate",
+      "ko": "어둠의 골렘 흉갑",
+      "source": "https://endgametools.com/ko/wow-forever/items/274428",
+      "sourceId": 274428,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:274430",
+      "en": "Rock Sentinel Slicer",
+      "ko": "바위 파수꾼 절단기",
+      "source": "https://endgametools.com/ko/wow-forever/items/274430",
+      "sourceId": 274430,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:274485",
+      "en": "Axe of Lingering Dread",
+      "ko": "끝나지 않는 공포의 도끼",
+      "source": "https://endgametools.com/ko/wow-forever/items/274485",
+      "sourceId": 274485,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:274517",
+      "en": "Unerring Purpose",
+      "ko": "흔들림 없는 목적",
+      "source": "https://endgametools.com/ko/wow-forever/items/274517",
+      "sourceId": 274517,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:275040",
+      "en": "Head-Harvest Crossbow",
+      "ko": "머리명중 석궁",
+      "source": "https://utils.im/ko/wowforever/quests/93971",
+      "sourceId": 275040,
+      "category": "remaining-gear",
+      "method": "utils.im Forever quest reward 93971"
+    },
+    {
+      "key": "item:275041",
+      "en": "Bloodied Sash",
+      "ko": "피로 물든 장식띠",
+      "source": "https://utils.im/ko/wowforever/quests/93971",
+      "sourceId": 275041,
+      "category": "remaining-gear",
+      "method": "utils.im Forever quest reward 93971"
+    },
+    {
+      "key": "item:279839",
+      "en": "Spellguard Pauldrons",
+      "ko": "주문수호 어깨갑옷",
+      "source": "https://endgametools.com/ko/wow-forever/items/279839",
+      "sourceId": 279839,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:279840",
+      "en": "Renewing Footpads",
+      "ko": "회복의 발보호구",
+      "source": "https://endgametools.com/ko/wow-forever/items/279840",
+      "sourceId": 279840,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:279841",
+      "en": "Defender of Dalaran",
+      "ko": "달라란의 수호자",
+      "source": "https://endgametools.com/ko/wow-forever/items/279841",
+      "sourceId": 279841,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:279842",
+      "en": "Battle Spaulders",
+      "ko": "전투 어깨갑옷",
+      "source": "https://endgametools.com/ko/wow-forever/items/279842",
+      "sourceId": 279842,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:279843",
+      "en": "Enchanted Sandals",
+      "ko": "마법부여된 샌들",
+      "source": "https://endgametools.com/ko/wow-forever/items/279843",
+      "sourceId": 279843,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:279844",
+      "en": "Striking Staff",
+      "ko": "타격의 지팡이",
+      "source": "https://endgametools.com/ko/wow-forever/items/279844",
+      "sourceId": 279844,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:279474",
+      "en": "Dustwallow Dirk",
+      "ko": "먼지진흙 손칼",
+      "source": "https://utils.im/ko/wowforever/quests/95264",
+      "sourceId": 279474,
+      "category": "remaining-gear",
+      "method": "utils.im Forever quest reward 95264"
+    },
+    {
+      "key": "item:279831",
+      "en": "Fatebound Buckler",
+      "ko": "운명결속 버클러",
+      "source": "https://utils.im/ko/wowforever/quests/95264",
+      "sourceId": 279831,
+      "category": "remaining-gear",
+      "method": "utils.im Forever quest reward 95264"
+    },
+    {
+      "key": "item:279850",
+      "en": "Curio-Adorned Necklace",
+      "ko": "진귀품 장식 목걸이",
+      "source": "https://forg.gg/forever/quest/94998",
+      "sourceId": 279850,
+      "category": "remaining-gear",
+      "method": "ForG Forever quest reward 94998"
+    },
+    {
+      "key": "item:279888",
+      "en": "Tidesoaked Leggings",
+      "ko": "물결에 젖은 다리보호구",
+      "source": "https://endgametools.com/ko/wow-forever/items/279888",
+      "sourceId": 279888,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:279889",
+      "en": "Naga Priestess's Mantle",
+      "ko": "나가 여사제의 어깨보호대",
+      "source": "https://endgametools.com/ko/wow-forever/items/279889",
+      "sourceId": 279889,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:281600",
+      "en": "Wail of Death",
+      "ko": "죽음의 통곡",
+      "source": "https://endgametools.com/ko/wow-forever/items/281600",
+      "sourceId": 281600,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:281746",
+      "en": "Kurmokk's Pelt",
+      "ko": "쿠르모크의 모피",
+      "source": "https://endgametools.com/ko/wow-forever/items/281746",
+      "sourceId": 281746,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:281891",
+      "en": "Fishscale Hauberk",
+      "ko": "물고기 비늘 갑옷",
+      "source": "https://endgametools.com/ko/wow-forever/items/281891",
+      "sourceId": 281891,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:282003",
+      "en": "Lost Chieftain's Greatsword",
+      "ko": "잃어버린 족장의 대검",
+      "source": "https://endgametools.com/ko/wow-forever/items/282003",
+      "sourceId": 282003,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:282010",
+      "en": "Tusk of Grunter",
+      "ko": "그런터의 어금니",
+      "source": "https://endgametools.com/ko/wow-forever/items/282010",
+      "sourceId": 282010,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:282012",
+      "en": "Corsepickers",
+      "ko": "시체 수색 장갑",
+      "source": "https://endgametools.com/ko/wow-forever/items/282012",
+      "sourceId": 282012,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:282019",
+      "en": "Braided Seer Stones",
+      "ko": "엮은 점술석",
+      "source": "https://endgametools.com/ko/wow-forever/items/282019",
+      "sourceId": 282019,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:282023",
+      "en": "Clack's Claw",
+      "ko": "딸깍이의 발톱",
+      "source": "https://endgametools.com/ko/wow-forever/items/282023",
+      "sourceId": 282023,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:282029",
+      "en": "Reaver's Repeater",
+      "ko": "전투절단기의 연발총",
+      "source": "https://endgametools.com/ko/wow-forever/items/282029",
+      "sourceId": 282029,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:282048",
+      "en": "Ragged Dark Iron Cuffs",
+      "ko": "너덜너덜한 검은무쇠단 소매장식",
+      "source": "https://endgametools.com/ko/wow-forever/items/282048",
+      "sourceId": 282048,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:282070",
+      "en": "Gruklash's Basher",
+      "ko": "그루클라쉬의 분쇄기",
+      "source": "https://endgametools.com/ko/wow-forever/items/282070",
+      "sourceId": 282070,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:282074",
+      "en": "Ogre Sorcerer Belt",
+      "ko": "오우거 마술사 허리띠",
+      "source": "https://endgametools.com/ko/wow-forever/items/282074",
+      "sourceId": 282074,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:282088",
+      "en": "Heart of Smoldar",
+      "ko": "스몰다르의 심장",
+      "source": "https://endgametools.com/ko/wow-forever/items/282088",
+      "sourceId": 282088,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:282097",
+      "en": "Unbreakable Golem Grips",
+      "ko": "부서지지 않는 골렘 장갑",
+      "source": "https://endgametools.com/ko/wow-forever/items/282097",
+      "sourceId": 282097,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:282555",
+      "en": "Shadowforge Shield",
+      "ko": "어둠괴철로단 방패",
+      "source": "https://endgametools.com/ko/wow-forever/items/282555",
+      "sourceId": 282555,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:282702",
+      "en": "Molok's Masher",
+      "ko": "몰로크의 방망이",
+      "source": "https://endgametools.com/ko/wow-forever/items/282702",
+      "sourceId": 282702,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:282703",
+      "en": "Needletooth's Needletooth",
+      "ko": "송곳이빨의 송곳이빨",
+      "source": "https://endgametools.com/ko/wow-forever/items/282703",
+      "sourceId": 282703,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:282706",
+      "en": "Rotting Meat",
+      "ko": "썩어가는 고기",
+      "source": "https://endgametools.com/ko/wow-forever/items/282706",
+      "sourceId": 282706,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:282710",
+      "en": "Dun Garok Rifle",
+      "ko": "던 가록 라이플",
+      "source": "https://endgametools.com/ko/wow-forever/items/282710",
+      "sourceId": 282710,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:284041",
+      "en": "Ironback Signet",
+      "ko": "무쇠껍질 인장",
+      "source": "https://endgametools.com/ko/wow-forever/items/284041",
+      "sourceId": 284041,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:284063",
+      "en": "Witherbark Hatecleaver",
+      "ko": "마른나무껍질부족 증오가르개",
+      "source": "https://endgametools.com/ko/wow-forever/items/284063",
+      "sourceId": 284063,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:284067",
+      "en": "Rusted Family Memento",
+      "ko": "녹슨 가족의 기념품",
+      "source": "https://endgametools.com/ko/wow-forever/items/284067",
+      "sourceId": 284067,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:284100",
+      "en": "Horseman's Unyielding Shroud",
+      "ko": "기사의 불굴의 수의",
+      "source": "https://endgametools.com/ko/wow-forever/items/284100",
+      "sourceId": 284100,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:284101",
+      "en": "Blade of Senseless Slaughter",
+      "ko": "무의미한 학살의 검",
+      "source": "https://endgametools.com/ko/wow-forever/items/284101",
+      "sourceId": 284101,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:284102",
+      "en": "Signet of the Soulless Rider",
+      "ko": "영혼 없는 기수의 인장",
+      "source": "https://endgametools.com/ko/wow-forever/items/284102",
+      "sourceId": 284102,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:284154",
+      "en": "Unmovable Sabatons",
+      "ko": "흔들림 없는 발덮개",
+      "source": "https://endgametools.com/ko/wow-forever/items/284154",
+      "sourceId": 284154,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:284228",
+      "en": "Vial of Vile Liquid",
+      "ko": "역겨운 액체 약병",
+      "source": "https://endgametools.com/ko/wow-forever/items/284228",
+      "sourceId": 284228,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:284230",
+      "en": "Rage Paw",
+      "ko": "성난 앞발",
+      "source": "https://endgametools.com/ko/wow-forever/items/284230",
+      "sourceId": 284230,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:284262",
+      "en": "Howling Hide",
+      "ko": "울부짖는 가죽",
+      "source": "https://endgametools.com/ko/wow-forever/items/284262",
+      "sourceId": 284262,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:284266",
+      "en": "Wintersaber Hide Lined Gloves",
+      "ko": "눈호랑이 가죽 안감 장갑",
+      "source": "https://endgametools.com/ko/wow-forever/items/284266",
+      "sourceId": 284266,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:284268",
+      "en": "Furbolg Shaman's Girdle",
+      "ko": "펄볼그 주술사의 요대",
+      "source": "https://endgametools.com/ko/wow-forever/items/284268",
+      "sourceId": 284268,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:284272",
+      "en": "Chimaera Hide Legs",
+      "ko": "키메라 가죽 다리보호구",
+      "source": "https://endgametools.com/ko/wow-forever/items/284272",
+      "sourceId": 284272,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:284459",
+      "en": "Dendweller's Hammer",
+      "ko": "굴거주자의 망치",
+      "source": "https://endgametools.com/ko/wow-forever/items/284459",
+      "sourceId": 284459,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:285043",
+      "en": "Snarling Fang",
+      "ko": "으르렁거리는 송곳니",
+      "source": "https://endgametools.com/ko/wow-forever/items/285043",
+      "sourceId": 285043,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:285093",
+      "en": "Ripscaled Cuffs",
+      "ko": "찢긴비늘 소매장식",
+      "source": "https://endgametools.com/ko/wow-forever/items/285093",
+      "sourceId": 285093,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:285095",
+      "en": "Twitching Eye",
+      "ko": "경련하는 눈알",
+      "source": "https://endgametools.com/ko/wow-forever/items/285095",
+      "sourceId": 285095,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:285100",
+      "en": "Serrated Raptor Teeth",
+      "ko": "톱니 랩터 이빨",
+      "source": "https://endgametools.com/ko/wow-forever/items/285100",
+      "sourceId": 285100,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:285102",
+      "en": "Darkmist Dirk",
+      "ko": "검은안개 단도",
+      "source": "https://endgametools.com/ko/wow-forever/items/285102",
+      "sourceId": 285102,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:285103",
+      "en": "Marsh Serpent's Scales",
+      "ko": "늪 뱀의 비늘",
+      "source": "https://endgametools.com/ko/wow-forever/items/285103",
+      "sourceId": 285103,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:285177",
+      "en": "Nature's Sting Legguards",
+      "ko": "자연의 독침 다리보호구",
+      "source": "https://endgametools.com/ko/wow-forever/items/285177",
+      "sourceId": 285177,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:285284",
+      "en": "Balanced Knives",
+      "ko": "균형 잡힌 칼",
+      "source": "https://endgametools.com/ko/wow-forever/items/285284",
+      "sourceId": 285284,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:286572",
+      "en": "Ogre Casting Cloak",
+      "ko": "오우거 주문시전 망토",
+      "source": "https://endgametools.com/ko/wow-forever/items/286572",
+      "sourceId": 286572,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:286977",
+      "en": "Sword of the Fallen",
+      "ko": "타락한 자의 검",
+      "source": "https://endgametools.com/ko/wow-forever/items/286977",
+      "sourceId": 286977,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:286979",
+      "en": "Rotmender's Gloves",
+      "ko": "부패치유사의 장갑",
+      "source": "https://endgametools.com/ko/wow-forever/items/286979",
+      "sourceId": 286979,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:286980",
+      "en": "Rotmender's Sash",
+      "ko": "부패치유사의 장식띠",
+      "source": "https://endgametools.com/ko/wow-forever/items/286980",
+      "sourceId": 286980,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:286981",
+      "en": "Death Bindings",
+      "ko": "죽음의 손목보호구",
+      "source": "https://endgametools.com/ko/wow-forever/items/286981",
+      "sourceId": 286981,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:286987",
+      "en": "Violet Sorcerer's Sandals",
+      "ko": "보라색 마술사의 샌들",
+      "source": "https://endgametools.com/ko/wow-forever/items/286987",
+      "sourceId": 286987,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
+      "key": "item:286988",
+      "en": "Violet Sorcerer's Leggings",
+      "ko": "보라색 마술사의 다리보호구",
+      "source": "https://endgametools.com/ko/wow-forever/items/286988",
+      "sourceId": 286988,
+      "category": "remaining-gear",
+      "method": "Endgame Tools Forever localized catalog"
+    },
+    {
       "en": "Light Armor Kit",
       "ko": "작은 방어구 키트",
       "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
@@ -126437,10 +127481,6 @@
       "Blackskull Shield"
     ],
     [
-      1443,
-      "Jeweled Amulet of Cainwyn"
-    ],
-    [
       1728,
       "Teebu's Blazing Longsword"
     ],
@@ -126519,10 +127559,6 @@
     [
       14557,
       "The Lion Horn of Stormwind"
-    ],
-    [
-      14558,
-      "Lady Maye's Pendant"
     ],
     [
       18348,
@@ -162888,6 +163924,230 @@
       "source": "https://www.wowhead.com/forever/ko/quest=8282"
     },
     {
+      "kind": "quest",
+      "id": 8283,
+      "en": "Wanted - Deathclasp, Terror of the Sands",
+      "ko": "현상 수배: 사막의 난폭자 죽음의 갈고리",
+      "source": "https://utils.im/ko/wowforever/quests/8283"
+    },
+    {
+      "kind": "quest",
+      "id": 9257,
+      "en": "Atiesh, Greatstaff of the Guardian",
+      "ko": "아티쉬, 수호자의 지팡이",
+      "source": "https://utils.im/ko/wowforever/quests/9257"
+    },
+    {
+      "kind": "quest",
+      "id": 78093,
+      "en": "Return to Delgren",
+      "ko": "델그렌에게 가기",
+      "source": "https://utils.im/ko/wowforever/quests/78093"
+    },
+    {
+      "kind": "quest",
+      "id": 82208,
+      "en": "Greater Friend of the Library",
+      "ko": "훌륭한 도서관의 친구",
+      "source": "https://utils.im/ko/wowforever/quests/82208"
+    },
+    {
+      "kind": "quest",
+      "id": 87451,
+      "en": "Memories of Rockard",
+      "ko": "록카드의 추억",
+      "source": "https://utils.im/ko/wowforever/quests/87451"
+    },
+    {
+      "kind": "quest",
+      "id": 88813,
+      "en": "The Head of the Serpent",
+      "ko": "독사의 머리",
+      "source": "https://utils.im/ko/wowforever/quests/88813"
+    },
+    {
+      "kind": "quest",
+      "id": 89013,
+      "en": "Gettin' Buzzed",
+      "ko": "윙윙거리는 벌집",
+      "source": "https://utils.im/ko/wowforever/quests/89013"
+    },
+    {
+      "kind": "quest",
+      "id": 89053,
+      "en": "Your Final Reward",
+      "ko": "마지막 보상",
+      "source": "https://utils.im/ko/wowforever/quests/89053"
+    },
+    {
+      "kind": "quest",
+      "id": 90854,
+      "en": "Leather for Inclement Weather",
+      "ko": "궂은 날씨를 견딜 튼튼한 가죽",
+      "source": "https://utils.im/ko/wowforever/quests/90854"
+    },
+    {
+      "kind": "quest",
+      "id": 91608,
+      "en": "Gettin' Buzzed",
+      "ko": "윙윙거리는 벌집",
+      "source": "https://utils.im/ko/wowforever/quests/91608"
+    },
+    {
+      "kind": "quest",
+      "id": 91794,
+      "en": "Flags of Our Forebears",
+      "ko": "선조들의 깃발",
+      "source": "https://utils.im/ko/wowforever/quests/91794"
+    },
+    {
+      "kind": "quest",
+      "id": 92592,
+      "en": "Final Death",
+      "ko": "최후의 죽음",
+      "source": "https://utils.im/ko/wowforever/quests/92592"
+    },
+    {
+      "kind": "quest",
+      "id": 92609,
+      "en": "Feathers in Flight",
+      "ko": "비상하는 깃털",
+      "source": "https://utils.im/ko/wowforever/quests/92609"
+    },
+    {
+      "kind": "quest",
+      "id": 93196,
+      "en": "Khan Jehn",
+      "ko": "칸 젠",
+      "source": "https://utils.im/ko/wowforever/quests/93196"
+    },
+    {
+      "kind": "quest",
+      "id": 93574,
+      "en": "Corpsefeeder's Carapace",
+      "ko": "시체먹보의 갑각",
+      "source": "https://utils.im/ko/wowforever/quests/93574"
+    },
+    {
+      "kind": "quest",
+      "id": 93609,
+      "en": "Forlorn Necklace",
+      "ko": "쓸쓸한 목걸이",
+      "source": "https://utils.im/ko/wowforever/quests/93609"
+    },
+    {
+      "kind": "quest",
+      "id": 93617,
+      "en": "Prey and Predator",
+      "ko": "먹잇감과 포식자",
+      "source": "https://utils.im/ko/wowforever/quests/93617"
+    },
+    {
+      "kind": "quest",
+      "id": 93848,
+      "en": "Work Well Done",
+      "ko": "임무 완수",
+      "source": "https://utils.im/ko/wowforever/quests/93848"
+    },
+    {
+      "kind": "quest",
+      "id": 93971,
+      "en": "Farholde Scouting Report",
+      "ko": "파홀드 정찰 보고서",
+      "source": "https://utils.im/ko/wowforever/quests/93971"
+    },
+    {
+      "kind": "quest",
+      "id": 94926,
+      "en": "Drop the Hammer",
+      "ko": "망치를 내려쳐라",
+      "source": "https://utils.im/ko/wowforever/quests/94926"
+    },
+    {
+      "kind": "quest",
+      "id": 95026,
+      "en": "Blight No More",
+      "ko": "역병은 이제 끝",
+      "source": "https://utils.im/ko/wowforever/quests/95026"
+    },
+    {
+      "kind": "quest",
+      "id": 95264,
+      "en": "Shaw Needs To Know",
+      "ko": "쇼가 알아야 할 일",
+      "source": "https://utils.im/ko/wowforever/quests/95264"
+    },
+    {
+      "kind": "quest",
+      "id": 95769,
+      "en": "Threading a Solution",
+      "ko": "해결의 실마리",
+      "source": "https://utils.im/ko/wowforever/quests/95769"
+    },
+    {
+      "kind": "quest",
+      "id": 96676,
+      "en": "Unsealing Blackthorne Pact",
+      "ko": "검은가시 서약단의 실체",
+      "source": "https://utils.im/ko/wowforever/quests/96676"
+    },
+    {
+      "kind": "quest",
+      "id": 96999,
+      "en": "Wrap Return",
+      "ko": "돌아온 조각",
+      "source": "https://utils.im/ko/wowforever/quests/96999"
+    },
+    {
+      "kind": "quest",
+      "id": 97007,
+      "en": "Wood Remains",
+      "ko": "남은 나뭇조각",
+      "source": "https://utils.im/ko/wowforever/quests/97007"
+    },
+    {
+      "kind": "quest",
+      "id": 97010,
+      "en": "Blind Vengeance",
+      "ko": "눈먼 복수",
+      "source": "https://utils.im/ko/wowforever/quests/97010"
+    },
+    {
+      "kind": "quest",
+      "id": 97271,
+      "en": "Maul or Nothing!",
+      "ko": "혈투 아니면 꽝!",
+      "source": "https://utils.im/ko/wowforever/quests/97271"
+    },
+    {
+      "kind": "quest",
+      "id": 97404,
+      "en": "Too Bad to Bear",
+      "ko": "곰도 견디기 힘든 시기",
+      "source": "https://utils.im/ko/wowforever/quests/97404"
+    },
+    {
+      "kind": "quest",
+      "id": 97821,
+      "en": "Mirage Mirror",
+      "ko": "신기루 거울",
+      "source": "https://utils.im/ko/wowforever/quests/97821"
+    },
+    {
+      "kind": "quest",
+      "id": 97987,
+      "en": "Stormwind's High Order",
+      "ko": "스톰윈드 고등 마법원",
+      "source": "https://utils.im/ko/wowforever/quests/97987"
+    },
+    {
+      "kind": "quest",
+      "id": 97988,
+      "en": "Orgrimmar's Windshapers",
+      "ko": "오그리마의 바람구체자",
+      "source": "https://utils.im/ko/wowforever/quests/97988"
+    },
+    {
       "kind": "faction",
       "id": 21,
       "en": "Booty Bay",
@@ -162992,6 +164252,1353 @@
       "ko": "화약심지",
       "source": "https://wago.tools/db2/Faction/csv?build=1.60.1.71139&locale=koKR"
     }
+  ],
+  "randomOptions": [
+    [
+      12718,
+      "of the Eagle",
+      "독수리의"
+    ],
+    [
+      12719,
+      "of the Whale",
+      "고래의"
+    ],
+    [
+      12720,
+      "of the Owl",
+      "올빼미의"
+    ],
+    [
+      12721,
+      "of the Monkey",
+      "원숭이의"
+    ],
+    [
+      12722,
+      "of the Bear",
+      "곰의"
+    ],
+    [
+      12723,
+      "of the Gorilla",
+      "고릴라의"
+    ],
+    [
+      12724,
+      "of the Falcon",
+      "매의"
+    ],
+    [
+      12725,
+      "of the Boar",
+      "멧돼지의"
+    ],
+    [
+      12726,
+      "of the Wolf",
+      "늑대의"
+    ],
+    [
+      12727,
+      "of the Tiger",
+      "호랑이의"
+    ],
+    [
+      12728,
+      "of Agility",
+      "민첩성의"
+    ],
+    [
+      12729,
+      "of Intellect",
+      "지능의"
+    ],
+    [
+      12730,
+      "of Spirit",
+      "정신력의"
+    ],
+    [
+      12731,
+      "of Stamina",
+      "체력의"
+    ],
+    [
+      12732,
+      "of Strength",
+      "힘의"
+    ],
+    [
+      12733,
+      "of Power",
+      "전투력의"
+    ],
+    [
+      12734,
+      "of Magic",
+      "마법의"
+    ],
+    [
+      12735,
+      "of Healing",
+      "치유의"
+    ],
+    [
+      12736,
+      "of Defense",
+      "방어의"
+    ],
+    [
+      12737,
+      "of Regeneration",
+      "회복의"
+    ],
+    [
+      12738,
+      "of Concentration",
+      "정신집중의"
+    ],
+    [
+      12739,
+      "of Eluding",
+      "회피의"
+    ],
+    [
+      12740,
+      "of Arcane Protection",
+      "비전 보호의"
+    ],
+    [
+      12741,
+      "of Fire Protection",
+      "화염 보호의"
+    ],
+    [
+      12742,
+      "of Frost Protection",
+      "냉기 보호의"
+    ],
+    [
+      12743,
+      "of Nature Protection",
+      "자연 보호의"
+    ],
+    [
+      12744,
+      "of Shadow Protection",
+      "암흑 보호의"
+    ],
+    [
+      12745,
+      "of the Sorcerer",
+      "마술사의"
+    ],
+    [
+      12746,
+      "of the Elder",
+      "장로의"
+    ],
+    [
+      12747,
+      "of the Channeler",
+      "역술사의"
+    ],
+    [
+      12748,
+      "of the Physician",
+      "의사의"
+    ],
+    [
+      12749,
+      "of the Prophet",
+      "예언자의"
+    ],
+    [
+      12750,
+      "of the Hierophant",
+      "제사장의"
+    ],
+    [
+      12751,
+      "of the Bandit",
+      "산적의"
+    ],
+    [
+      12752,
+      "of the Beast",
+      "야수의"
+    ],
+    [
+      12753,
+      "of the Champion",
+      "용사의"
+    ],
+    [
+      12754,
+      "of the Defender",
+      "파수병의"
+    ],
+    [
+      12755,
+      "of the Knight",
+      "기사의"
+    ],
+    [
+      12756,
+      "of Arcane Wrath",
+      "성난 비전의"
+    ],
+    [
+      12757,
+      "of Fiery Wrath",
+      "성난 화염의"
+    ],
+    [
+      12758,
+      "of Frozen Wrath",
+      "성난 냉기의"
+    ],
+    [
+      12759,
+      "of Holy Wrath",
+      "성난 신성의"
+    ],
+    [
+      12760,
+      "of Nature's Wrath",
+      "성난 자연의"
+    ],
+    [
+      12761,
+      "of Shadow Wrath",
+      "성난 암흑의"
+    ],
+    [
+      12905,
+      "of the Sorcerer",
+      "마술사의"
+    ],
+    [
+      12906,
+      "of the Sorcerer",
+      "마술사의"
+    ],
+    [
+      12907,
+      "of the Elder",
+      "장로의"
+    ],
+    [
+      12908,
+      "of the Elder",
+      "장로의"
+    ],
+    [
+      12909,
+      "of the Channeler",
+      "역술사의"
+    ],
+    [
+      12910,
+      "of the Channeler",
+      "역술사의"
+    ],
+    [
+      12911,
+      "of the Physician",
+      "의사의"
+    ],
+    [
+      12912,
+      "of the Physician",
+      "의사의"
+    ],
+    [
+      12913,
+      "of the Prophet",
+      "예언자의"
+    ],
+    [
+      12914,
+      "of the Prophet",
+      "예언자의"
+    ],
+    [
+      12915,
+      "of the Hierophant",
+      "제사장의"
+    ],
+    [
+      12916,
+      "of the Hierophant",
+      "제사장의"
+    ],
+    [
+      12917,
+      "of Magic",
+      "마법의"
+    ],
+    [
+      12918,
+      "of Magic",
+      "마법의"
+    ],
+    [
+      12919,
+      "of Healing",
+      "치유의"
+    ],
+    [
+      12920,
+      "of Healing",
+      "치유의"
+    ],
+    [
+      12945,
+      "of the Eagle",
+      "독수리의"
+    ],
+    [
+      12946,
+      "of the Whale",
+      "고래의"
+    ],
+    [
+      12947,
+      "of the Owl",
+      "올빼미의"
+    ],
+    [
+      12948,
+      "of the Monkey",
+      "원숭이의"
+    ],
+    [
+      12949,
+      "of the Bear",
+      "곰의"
+    ],
+    [
+      12950,
+      "of the Gorilla",
+      "고릴라의"
+    ],
+    [
+      12951,
+      "of the Falcon",
+      "매의"
+    ],
+    [
+      12952,
+      "of the Boar",
+      "멧돼지의"
+    ],
+    [
+      12953,
+      "of the Wolf",
+      "늑대의"
+    ],
+    [
+      12954,
+      "of the Tiger",
+      "호랑이의"
+    ],
+    [
+      12955,
+      "of Intellect",
+      "지능의"
+    ],
+    [
+      12956,
+      "of Agility",
+      "민첩성의"
+    ],
+    [
+      12957,
+      "of Spirit",
+      "정신력의"
+    ],
+    [
+      12958,
+      "of Stamina",
+      "체력의"
+    ],
+    [
+      12959,
+      "of Strength",
+      "힘의"
+    ],
+    [
+      12960,
+      "of Power",
+      "전투력의"
+    ],
+    [
+      12961,
+      "of Magic",
+      "마법의"
+    ],
+    [
+      12962,
+      "of Healing",
+      "치유의"
+    ],
+    [
+      12963,
+      "of Arcane Resistance",
+      "비전 저항의"
+    ],
+    [
+      12964,
+      "of Fire Protection",
+      "화염 보호의"
+    ],
+    [
+      12965,
+      "of Frost Protection",
+      "냉기 보호의"
+    ],
+    [
+      12966,
+      "of Nature Protection",
+      "자연 보호의"
+    ],
+    [
+      12967,
+      "of Shadow Protection",
+      "암흑 보호의"
+    ],
+    [
+      12968,
+      "of Holy Wrath",
+      "성난 신성의"
+    ],
+    [
+      12969,
+      "of the Physician",
+      "의사의"
+    ],
+    [
+      12970,
+      "of the Prophet",
+      "예언자의"
+    ],
+    [
+      12971,
+      "of the Hierophant",
+      "제사장의"
+    ],
+    [
+      12972,
+      "of the Beast",
+      "야수의"
+    ],
+    [
+      12973,
+      "of the Knight",
+      "기사의"
+    ],
+    [
+      12974,
+      "of Defense",
+      "방어의"
+    ],
+    [
+      12975,
+      "of the Champion",
+      "용사의"
+    ],
+    [
+      12976,
+      "of the Defender",
+      "파수병의"
+    ],
+    [
+      12977,
+      "of Arcane Wrath",
+      "성난 비전의"
+    ],
+    [
+      12978,
+      "of Fiery Wrath",
+      "성난 화염의"
+    ],
+    [
+      12979,
+      "of Frozen Wrath",
+      "성난 냉기의"
+    ],
+    [
+      12980,
+      "of Shadow Wrath",
+      "성난 암흑의"
+    ],
+    [
+      12981,
+      "of the Sorcerer",
+      "마술사의"
+    ],
+    [
+      12982,
+      "of the Elder",
+      "장로의"
+    ],
+    [
+      12983,
+      "of the Channeler",
+      "역술사의"
+    ],
+    [
+      12984,
+      "of Nature's Wrath",
+      "성난 자연의"
+    ],
+    [
+      12985,
+      "of the Bandit",
+      "산적의"
+    ],
+    [
+      12986,
+      "of Frost Resistance",
+      "냉기 저항의"
+    ],
+    [
+      12987,
+      "of Nature Resistance",
+      "자연 저항의"
+    ],
+    [
+      12988,
+      "of Shadow Resistance",
+      "암흑 저항의"
+    ],
+    [
+      12989,
+      "of Fire Resistance",
+      "화염 저항의"
+    ],
+    [
+      12992,
+      "of Arcane Resistance",
+      "비전 저항의"
+    ],
+    [
+      12993,
+      "of Frost Resistance",
+      "냉기 저항의"
+    ],
+    [
+      12994,
+      "of Nature Resistance",
+      "자연 저항의"
+    ],
+    [
+      12995,
+      "of Shadow Resistance",
+      "암흑 저항의"
+    ],
+    [
+      12996,
+      "of Fire Resistance",
+      "화염 저항의"
+    ],
+    [
+      12997,
+      "of Arcane Resistance",
+      "비전 저항의"
+    ],
+    [
+      12998,
+      "of Frost Resistance",
+      "냉기 저항의"
+    ],
+    [
+      12999,
+      "of Nature Resistance",
+      "자연 저항의"
+    ],
+    [
+      13000,
+      "of Shadow Resistance",
+      "암흑 저항의"
+    ],
+    [
+      13001,
+      "of Fire Resistance",
+      "화염 저항의"
+    ],
+    [
+      13002,
+      "of Arcane Resistance",
+      "비전 저항의"
+    ],
+    [
+      13003,
+      "of Frost Resistance",
+      "냉기 저항의"
+    ],
+    [
+      13004,
+      "of Nature Resistance",
+      "자연 저항의"
+    ],
+    [
+      13005,
+      "of Shadow Resistance",
+      "암흑 저항의"
+    ],
+    [
+      13006,
+      "of Fire Resistance",
+      "화염 저항의"
+    ],
+    [
+      13007,
+      "of Arcane Resistance",
+      "비전 저항의"
+    ],
+    [
+      13008,
+      "of Frost Resistance",
+      "냉기 저항의"
+    ],
+    [
+      13009,
+      "of Shadow Resistance",
+      "암흑 저항의"
+    ],
+    [
+      13010,
+      "of Nature Resistance",
+      "자연 저항의"
+    ],
+    [
+      13011,
+      "of Fire Resistance",
+      "화염 저항의"
+    ],
+    [
+      13012,
+      "of the Eagle",
+      "독수리의"
+    ],
+    [
+      13013,
+      "of the Whale",
+      "고래의"
+    ],
+    [
+      13014,
+      "of the Monkey",
+      "원숭이의"
+    ],
+    [
+      13015,
+      "of the Bear",
+      "곰의"
+    ],
+    [
+      13016,
+      "of the Boar",
+      "멧돼지의"
+    ],
+    [
+      13017,
+      "of the Wolf",
+      "늑대의"
+    ],
+    [
+      13018,
+      "of the Tiger",
+      "호랑이의"
+    ],
+    [
+      13019,
+      "of Agility",
+      "민첩성의"
+    ],
+    [
+      13020,
+      "of Stamina",
+      "체력의"
+    ],
+    [
+      13021,
+      "of Strength",
+      "힘의"
+    ],
+    [
+      13022,
+      "of Power",
+      "전투력의"
+    ],
+    [
+      13023,
+      "of the Beast",
+      "야수의"
+    ],
+    [
+      13024,
+      "of the Bandit",
+      "산적의"
+    ],
+    [
+      13025,
+      "of Holy Wrath",
+      "성난 신성의"
+    ],
+    [
+      13026,
+      "of the Champion",
+      "용사의"
+    ],
+    [
+      13027,
+      "of the Defender",
+      "파수병의"
+    ],
+    [
+      13028,
+      "of the Eagle",
+      "독수리의"
+    ],
+    [
+      13029,
+      "of the Whale",
+      "고래의"
+    ],
+    [
+      13030,
+      "of the Monkey",
+      "원숭이의"
+    ],
+    [
+      13031,
+      "of the Bear",
+      "곰의"
+    ],
+    [
+      13032,
+      "of the Boar",
+      "멧돼지의"
+    ],
+    [
+      13033,
+      "of the Wolf",
+      "늑대의"
+    ],
+    [
+      13034,
+      "of the Tiger",
+      "호랑이의"
+    ],
+    [
+      13035,
+      "of Agility",
+      "민첩성의"
+    ],
+    [
+      13036,
+      "of Stamina",
+      "체력의"
+    ],
+    [
+      13037,
+      "of Strength",
+      "힘의"
+    ],
+    [
+      13038,
+      "of Power",
+      "전투력의"
+    ],
+    [
+      13039,
+      "of the Beast",
+      "야수의"
+    ],
+    [
+      13040,
+      "of the Bandit",
+      "산적의"
+    ],
+    [
+      13041,
+      "of Holy Wrath",
+      "성난 신성의"
+    ],
+    [
+      13044,
+      "of the Owl",
+      "올빼미의"
+    ],
+    [
+      13045,
+      "of Intellect",
+      "지능의"
+    ],
+    [
+      13046,
+      "of Spirit",
+      "정신력의"
+    ],
+    [
+      13047,
+      "of the Physician",
+      "의사의"
+    ],
+    [
+      13048,
+      "of the Prophet",
+      "예언자의"
+    ],
+    [
+      13049,
+      "of the Hierophant",
+      "제사장의"
+    ],
+    [
+      13050,
+      "of the Sorcerer",
+      "마술사의"
+    ],
+    [
+      13051,
+      "of the Elder",
+      "장로의"
+    ],
+    [
+      13052,
+      "of the Channeler",
+      "역술사의"
+    ],
+    [
+      13053,
+      "of Magic",
+      "마법의"
+    ],
+    [
+      13054,
+      "of Healing",
+      "치유의"
+    ],
+    [
+      13055,
+      "of Magic",
+      "마법의"
+    ],
+    [
+      13056,
+      "of Healing",
+      "치유의"
+    ],
+    [
+      13057,
+      "of Arcane Wrath",
+      "성난 비전의"
+    ],
+    [
+      13058,
+      "of Fiery Wrath",
+      "성난 화염의"
+    ],
+    [
+      13059,
+      "of Frozen Wrath",
+      "성난 냉기의"
+    ],
+    [
+      13060,
+      "of Holy Wrath",
+      "성난 신성의"
+    ],
+    [
+      13061,
+      "of Nature's Wrath",
+      "성난 자연의"
+    ],
+    [
+      13062,
+      "of Shadow Wrath",
+      "성난 암흑의"
+    ],
+    [
+      13063,
+      "of Regeneration",
+      "회복의"
+    ],
+    [
+      13064,
+      "of Concentration",
+      "정신집중의"
+    ],
+    [
+      13084,
+      "of Arcane Wrath",
+      "성난 비전의"
+    ],
+    [
+      13085,
+      "of Fiery Wrath",
+      "성난 화염의"
+    ],
+    [
+      13086,
+      "of Frozen Wrath",
+      "성난 냉기의"
+    ],
+    [
+      13087,
+      "of Nature's Wrath",
+      "성난 자연의"
+    ],
+    [
+      13088,
+      "of Shadow Wrath",
+      "성난 암흑의"
+    ],
+    [
+      13089,
+      "of the Owl",
+      "올빼미의"
+    ],
+    [
+      13090,
+      "of Spirit",
+      "정신력의"
+    ],
+    [
+      13091,
+      "of Intellect",
+      "지능의"
+    ],
+    [
+      13092,
+      "of the Sorcerer",
+      "마술사의"
+    ],
+    [
+      13093,
+      "of the Elder",
+      "장로의"
+    ],
+    [
+      13094,
+      "of the Channeler",
+      "역술사의"
+    ],
+    [
+      13095,
+      "of the Prophet",
+      "예언자의"
+    ],
+    [
+      13096,
+      "of the Physician",
+      "의사의"
+    ],
+    [
+      13097,
+      "of the Hierophant",
+      "제사장의"
+    ],
+    [
+      13098,
+      "of Arcane Resistance",
+      "비전 저항의"
+    ],
+    [
+      13099,
+      "of the Gorilla",
+      "고릴라의"
+    ],
+    [
+      13100,
+      "of the Falcon",
+      "매의"
+    ],
+    [
+      13101,
+      "of Magic",
+      "마법의"
+    ],
+    [
+      13102,
+      "of Healing",
+      "치유의"
+    ],
+    [
+      13103,
+      "of Defense",
+      "방어의"
+    ],
+    [
+      13104,
+      "of the Sorcerer",
+      "마술사의"
+    ],
+    [
+      13105,
+      "of the Elder",
+      "장로의"
+    ],
+    [
+      13106,
+      "of the Channeler",
+      "역술사의"
+    ],
+    [
+      13107,
+      "of the Physician",
+      "의사의"
+    ],
+    [
+      13108,
+      "of the Prophet",
+      "예언자의"
+    ],
+    [
+      13109,
+      "of the Hierophant",
+      "제사장의"
+    ],
+    [
+      13138,
+      "of the Eagle",
+      "독수리의"
+    ],
+    [
+      13139,
+      "of the Whale",
+      "고래의"
+    ],
+    [
+      13140,
+      "of the Owl",
+      "올빼미의"
+    ],
+    [
+      13141,
+      "of the Monkey",
+      "원숭이의"
+    ],
+    [
+      13142,
+      "of the Bear",
+      "곰의"
+    ],
+    [
+      13143,
+      "of the Falcon",
+      "매의"
+    ],
+    [
+      13144,
+      "of the Gorilla",
+      "고릴라의"
+    ],
+    [
+      13145,
+      "of the Boar",
+      "멧돼지의"
+    ],
+    [
+      13146,
+      "of the Wolf",
+      "늑대의"
+    ],
+    [
+      13147,
+      "of the Tiger",
+      "호랑이의"
+    ],
+    [
+      13148,
+      "of Agility",
+      "민첩성의"
+    ],
+    [
+      13149,
+      "of Intellect",
+      "지능의"
+    ],
+    [
+      13150,
+      "of Spirit",
+      "정신력의"
+    ],
+    [
+      13151,
+      "of Stamina",
+      "체력의"
+    ],
+    [
+      13152,
+      "of Strength",
+      "힘의"
+    ],
+    [
+      13153,
+      "of Power",
+      "전투력의"
+    ],
+    [
+      13154,
+      "of Magic",
+      "마법의"
+    ],
+    [
+      13155,
+      "of Healing",
+      "치유의"
+    ],
+    [
+      13156,
+      "of Defense",
+      "방어의"
+    ],
+    [
+      13157,
+      "of Arcane Resistance",
+      "비전 저항의"
+    ],
+    [
+      13158,
+      "of Fire Protection",
+      "화염 보호의"
+    ],
+    [
+      13159,
+      "of Frost Protection",
+      "냉기 보호의"
+    ],
+    [
+      13160,
+      "of Nature Protection",
+      "자연 보호의"
+    ],
+    [
+      13161,
+      "of Shadow Protection",
+      "암흑 보호의"
+    ],
+    [
+      13162,
+      "of Arcane Wrath",
+      "성난 비전의"
+    ],
+    [
+      13163,
+      "of Nature's Wrath",
+      "성난 자연의"
+    ],
+    [
+      13164,
+      "of the Sorcerer",
+      "마술사의"
+    ],
+    [
+      13165,
+      "of the Elder",
+      "장로의"
+    ],
+    [
+      13166,
+      "of the Channeler",
+      "역술사의"
+    ],
+    [
+      13167,
+      "of the Physician",
+      "의사의"
+    ],
+    [
+      13168,
+      "of the Prophet",
+      "예언자의"
+    ],
+    [
+      13169,
+      "of the Hierophant",
+      "제사장의"
+    ],
+    [
+      13170,
+      "of the Bandit",
+      "산적의"
+    ],
+    [
+      13171,
+      "of the Beast",
+      "야수의"
+    ],
+    [
+      13172,
+      "of the Champion",
+      "용사의"
+    ],
+    [
+      13177,
+      "of Arcane Protection",
+      "비전 보호의"
+    ],
+    [
+      13178,
+      "of Fire Protection",
+      "화염 보호의"
+    ],
+    [
+      13179,
+      "of Frost Protection",
+      "냉기 보호의"
+    ],
+    [
+      13180,
+      "of Nature Protection",
+      "자연 보호의"
+    ],
+    [
+      13181,
+      "of Shadow Protection",
+      "암흑 보호의"
+    ],
+    [
+      13182,
+      "of the Knight",
+      "기사의"
+    ],
+    [
+      13200,
+      "of the Eagle",
+      "독수리의"
+    ],
+    [
+      13201,
+      "of the Whale",
+      "고래의"
+    ],
+    [
+      13202,
+      "of the Owl",
+      "올빼미의"
+    ],
+    [
+      13203,
+      "of Intellect",
+      "지능의"
+    ],
+    [
+      13204,
+      "of Spirit",
+      "정신력의"
+    ],
+    [
+      13205,
+      "of Eluding",
+      "회피의"
+    ],
+    [
+      13777,
+      "of the Gorilla",
+      "고릴라의"
+    ],
+    [
+      13778,
+      "of the Falcon",
+      "매의"
+    ],
+    [
+      13779,
+      "of Fire Protection",
+      "화염 보호의"
+    ],
+    [
+      13780,
+      "of Frost Protection",
+      "냉기 보호의"
+    ],
+    [
+      13781,
+      "of Nature Protection",
+      "자연 보호의"
+    ],
+    [
+      13782,
+      "of Shadow Protection",
+      "암흑 보호의"
+    ],
+    [
+      13783,
+      "of Nature's Wrath",
+      "성난 자연의"
+    ],
+    [
+      13784,
+      "of the Knight",
+      "기사의"
+    ],
+    [
+      13188,
+      "of the Eagle",
+      "독수리의"
+    ],
+    [
+      13189,
+      "of the Whale",
+      "고래의"
+    ],
+    [
+      13190,
+      "of the Monkey",
+      "원숭이의"
+    ],
+    [
+      13191,
+      "of the Bear",
+      "곰의"
+    ],
+    [
+      13192,
+      "of the Gorilla",
+      "고릴라의"
+    ],
+    [
+      13193,
+      "of the Boar",
+      "멧돼지의"
+    ],
+    [
+      13194,
+      "of the Tiger",
+      "호랑이의"
+    ],
+    [
+      13195,
+      "of the Beast",
+      "야수의"
+    ],
+    [
+      13196,
+      "of the Knight",
+      "기사의"
+    ],
+    [
+      13197,
+      "of Defense",
+      "방어의"
+    ],
+    [
+      13198,
+      "of the Champion",
+      "용사의"
+    ],
+    [
+      13199,
+      "of the Defender",
+      "파수병의"
+    ]
   ],
   "unverifiedLootSources": [
     {
@@ -163286,17 +165893,7 @@
     },
     {
       "kind": "quest",
-      "id": 8283,
-      "en": "Wanted - Deathclasp, Terror of the Sands"
-    },
-    {
-      "kind": "quest",
       "id": 9270,
-      "en": "Atiesh, Greatstaff of the Guardian"
-    },
-    {
-      "kind": "quest",
-      "id": 9257,
       "en": "Atiesh, Greatstaff of the Guardian"
     },
     {
@@ -163321,58 +165918,8 @@
     },
     {
       "kind": "quest",
-      "id": 89053,
-      "en": "Your Final Reward"
-    },
-    {
-      "kind": "quest",
-      "id": 88813,
-      "en": "The Head of the Serpent"
-    },
-    {
-      "kind": "quest",
-      "id": 93574,
-      "en": "Corpsefeeder's Carapace"
-    },
-    {
-      "kind": "quest",
-      "id": 93196,
-      "en": "Khan Jehn"
-    },
-    {
-      "kind": "quest",
-      "id": 93609,
-      "en": "Forlorn Necklace"
-    },
-    {
-      "kind": "quest",
       "id": 92189,
       "en": "Back to the Grind"
-    },
-    {
-      "kind": "quest",
-      "id": 90854,
-      "en": "Leather for Inclement Weather"
-    },
-    {
-      "kind": "quest",
-      "id": 95769,
-      "en": "Threading a Solution"
-    },
-    {
-      "kind": "quest",
-      "id": 94926,
-      "en": "Drop the Hammer"
-    },
-    {
-      "kind": "quest",
-      "id": 93971,
-      "en": "Farholde Scouting Report"
-    },
-    {
-      "kind": "quest",
-      "id": 92609,
-      "en": "Feathers in Flight"
     },
     {
       "kind": "quest",
@@ -163386,108 +165933,8 @@
     },
     {
       "kind": "quest",
-      "id": 92592,
-      "en": "Final Death"
-    },
-    {
-      "kind": "quest",
-      "id": 96676,
-      "en": "Unsealing Blackthorne Pact"
-    },
-    {
-      "kind": "quest",
-      "id": 93848,
-      "en": "Work Well Done"
-    },
-    {
-      "kind": "quest",
-      "id": 91794,
-      "en": "Flags of Our Forebears"
-    },
-    {
-      "kind": "quest",
-      "id": 97007,
-      "en": "Wood Remains"
-    },
-    {
-      "kind": "quest",
-      "id": 97010,
-      "en": "Blind Vengeance"
-    },
-    {
-      "kind": "quest",
-      "id": 93617,
-      "en": "Prey and Predator"
-    },
-    {
-      "kind": "quest",
-      "id": 95026,
-      "en": "Blight No More"
-    },
-    {
-      "kind": "quest",
-      "id": 78093,
-      "en": "Return to Delgren"
-    },
-    {
-      "kind": "quest",
       "id": 84394,
       "en": "Greater Friend of the Library"
-    },
-    {
-      "kind": "quest",
-      "id": 96999,
-      "en": "Wrap Return"
-    },
-    {
-      "kind": "quest",
-      "id": 82208,
-      "en": "Greater Friend of the Library"
-    },
-    {
-      "kind": "quest",
-      "id": 97821,
-      "en": "Mirage Mirror"
-    },
-    {
-      "kind": "quest",
-      "id": 97271,
-      "en": "Maul or Nothing!"
-    },
-    {
-      "kind": "quest",
-      "id": 95264,
-      "en": "Shaw Needs To Know"
-    },
-    {
-      "kind": "quest",
-      "id": 87451,
-      "en": "Memories of Rockard"
-    },
-    {
-      "kind": "quest",
-      "id": 97987,
-      "en": "Stormwind's High Order"
-    },
-    {
-      "kind": "quest",
-      "id": 97404,
-      "en": "Too Bad to Bear"
-    },
-    {
-      "kind": "quest",
-      "id": 97988,
-      "en": "Orgrimmar's Windshapers"
-    },
-    {
-      "kind": "quest",
-      "id": 89013,
-      "en": "Gettin' Buzzed"
-    },
-    {
-      "kind": "quest",
-      "id": 91608,
-      "en": "Gettin' Buzzed"
     }
   ],
   "correctedDamageTooltips": [
@@ -163537,10 +165984,6 @@
     [
       1169,
       "Blackskull Shield"
-    ],
-    [
-      1443,
-      "Jeweled Amulet of Cainwyn"
     ],
     [
       1728,
@@ -163623,10 +166066,6 @@
       "The Lion Horn of Stormwind"
     ],
     [
-      14558,
-      "Lady Maye's Pendant"
-    ],
-    [
       18320,
       "Demondash Spaulders"
     ],
@@ -163677,34 +166116,6 @@
     [
       260308,
       "Hyjal Postal Clasp"
-    ],
-    [
-      267090,
-      "Semblance of Twilight"
-    ],
-    [
-      270036,
-      "Magistrate's Pantaloons"
-    ],
-    [
-      270043,
-      "Dreamer's Chestguard"
-    ],
-    [
-      270059,
-      "Restorer's Fine Gloves"
-    ],
-    [
-      270060,
-      "Excavator Gauntlets"
-    ],
-    [
-      270074,
-      "Doomcaller's Pants"
-    ],
-    [
-      270075,
-      "Fists of Impending Doom"
     ],
     [
       270078,
@@ -163763,156 +166174,8 @@
       "Incanter's Pantaloons"
     ],
     [
-      271207,
-      "Rotmender's Leggings"
-    ],
-    [
-      271214,
-      "Rotmender's Treads"
-    ],
-    [
       271718,
       "Linken's Boots of Iron"
-    ],
-    [
-      273022,
-      "Supple Bellyskin Leggings"
-    ],
-    [
-      273023,
-      "Saltscale Girdle"
-    ],
-    [
-      273024,
-      "Glinteye Slippers"
-    ],
-    [
-      273025,
-      "Raptorclaw Greaves"
-    ],
-    [
-      273026,
-      "Garb of Florid Feathers"
-    ],
-    [
-      273027,
-      "Raptor's Gaze"
-    ],
-    [
-      273028,
-      "Reliquary Mantle"
-    ],
-    [
-      273029,
-      "Golemsight Long Gun"
-    ],
-    [
-      273030,
-      "Ring of Power Regulation"
-    ],
-    [
-      273031,
-      "Runemender's Seal"
-    ],
-    [
-      273032,
-      "Bonebinder's Signet"
-    ],
-    [
-      273033,
-      "Gravespike Repeater"
-    ],
-    [
-      273034,
-      "Ephemeral Grips"
-    ],
-    [
-      273035,
-      "Mana-Warped Chain Shirt"
-    ],
-    [
-      273036,
-      "Graveweave Bindings"
-    ],
-    [
-      273037,
-      "Felbough Arm"
-    ],
-    [
-      273038,
-      "Garb of Fallen Felbark"
-    ],
-    [
-      273039,
-      "Blightleaf Rope"
-    ],
-    [
-      273040,
-      "Spine of the Devourer"
-    ],
-    [
-      273041,
-      "Slitherwrap Girdle"
-    ],
-    [
-      273042,
-      "Manascale Treads"
-    ],
-    [
-      273043,
-      "Wand of Mana Concentration"
-    ],
-    [
-      273044,
-      "Violet Sorcerer's Robes"
-    ],
-    [
-      273045,
-      "Drape of Shifting Energy"
-    ],
-    [
-      273046,
-      "Guardian's Dualblade"
-    ],
-    [
-      273047,
-      "Unstable Crystalline Shoulderpads"
-    ],
-    [
-      273048,
-      "Refractory Scaleguards"
-    ],
-    [
-      273049,
-      "Archmagister's Faceted Pendant"
-    ],
-    [
-      273051,
-      "Violet Sorcerer's Mantle"
-    ],
-    [
-      273052,
-      "Ponderous Orb"
-    ],
-    [
-      273053,
-      "Tendonscraper Dagger"
-    ],
-    [
-      273054,
-      "Cartilage Shapers"
-    ],
-    [
-      273055,
-      "Bonepile Gaze"
-    ],
-    [
-      274043,
-      "Irradiated Shield"
-    ],
-    [
-      274084,
-      "Quilboar Blaster"
     ],
     [
       274265,
@@ -163927,22 +166190,6 @@
       "Deadhead Blade"
     ],
     [
-      274291,
-      "Polished Skullcap"
-    ],
-    [
-      274292,
-      "Houndmaster Boomerang"
-    ],
-    [
-      274293,
-      "Spellsever Crossbow"
-    ],
-    [
-      274295,
-      "Band of Crimson Light"
-    ],
-    [
       274380,
       "Decaying Flesh Bands"
     ],
@@ -163955,18 +166202,6 @@
       "Abomination Chain"
     ],
     [
-      274425,
-      "White Obsidian Wand"
-    ],
-    [
-      274428,
-      "Dark Golem Breastplate"
-    ],
-    [
-      274430,
-      "Rock Sentinel Slicer"
-    ],
-    [
       274431,
       "Sandstorm Staff"
     ],
@@ -163977,14 +166212,6 @@
     [
       274484,
       "Axe of Inevitable Ruin"
-    ],
-    [
-      274485,
-      "Axe of Lingering Dread"
-    ],
-    [
-      274517,
-      "Unerring Purpose"
     ],
     [
       274598,
@@ -164223,14 +166450,6 @@
       "Pauldron of Order"
     ],
     [
-      275040,
-      "Head-Harvest Crossbow"
-    ],
-    [
-      275041,
-      "Bloodied Sash"
-    ],
-    [
       275721,
       "Rocketeer Leggings"
     ],
@@ -164395,10 +166614,6 @@
       "Makeshift Belt"
     ],
     [
-      279474,
-      "Dustwallow Dirk"
-    ],
-    [
       279480,
       "Bigger Rock on Bigger Stick"
     ],
@@ -164417,38 +166632,6 @@
     [
       279829,
       "Naga Scale Spaulders"
-    ],
-    [
-      279831,
-      "Fatebound Buckler"
-    ],
-    [
-      279839,
-      "Spellguard Pauldrons"
-    ],
-    [
-      279840,
-      "Renewing Footpads"
-    ],
-    [
-      279841,
-      "Defender of Dalaran"
-    ],
-    [
-      279842,
-      "Battle Spaulders"
-    ],
-    [
-      279843,
-      "Enchanted Sandals"
-    ],
-    [
-      279844,
-      "Striking Staff"
-    ],
-    [
-      279850,
-      "Curio-Adorned Necklace"
     ],
     [
       279852,
@@ -164521,14 +166704,6 @@
     [
       279887,
       "I'lalai Flayer"
-    ],
-    [
-      279888,
-      "Tidesoaked Leggings"
-    ],
-    [
-      279889,
-      "Naga Priestess's Mantle"
     ],
     [
       279891,
@@ -164775,10 +166950,6 @@
       "Ragged Colors"
     ],
     [
-      281600,
-      "Wail of Death"
-    ],
-    [
       281650,
       "Dragonscale Buckler"
     ],
@@ -164791,20 +166962,8 @@
       "Rog'mar Trainee Shoulderpads"
     ],
     [
-      281746,
-      "Kurmokk's Pelt"
-    ],
-    [
-      281891,
-      "Fishscale Hauberk"
-    ],
-    [
       281896,
       "Surveyor's Gloves"
-    ],
-    [
-      282003,
-      "Lost Chieftain's Greatsword"
     ],
     [
       282004,
@@ -164819,20 +166978,8 @@
       "Ravaged Leather Leggings"
     ],
     [
-      282010,
-      "Tusk of Grunter"
-    ],
-    [
-      282012,
-      "Corsepickers"
-    ],
-    [
       282014,
       "Twisted Shadow Staff"
-    ],
-    [
-      282019,
-      "Braided Seer Stones"
     ],
     [
       282020,
@@ -164843,60 +166990,28 @@
       "Dreadscorn's Spaulders"
     ],
     [
-      282023,
-      "Clack's Claw"
-    ],
-    [
       282027,
       "Scales of the Devourer"
-    ],
-    [
-      282029,
-      "Reaver's Repeater"
-    ],
-    [
-      282048,
-      "Ragged Dark Iron Cuffs"
     ],
     [
       282049,
       "Deathmaw's Guise"
     ],
     [
-      282070,
-      "Gruklash's Basher"
-    ],
-    [
       282071,
       "Shin Slicers"
-    ],
-    [
-      282074,
-      "Ogre Sorcerer Belt"
     ],
     [
       282085,
       "Dragonblood Greatsword"
     ],
     [
-      282088,
-      "Heart of Smoldar"
-    ],
-    [
       282094,
       "Blackheart's Vest"
     ],
     [
-      282097,
-      "Unbreakable Golem Grips"
-    ],
-    [
       282550,
       "Combat Tuning Wrench"
-    ],
-    [
-      282555,
-      "Shadowforge Shield"
     ],
     [
       282556,
@@ -164923,24 +167038,8 @@
       "Shadow Scalper"
     ],
     [
-      282702,
-      "Molok's Masher"
-    ],
-    [
-      282703,
-      "Needletooth's Needletooth"
-    ],
-    [
       282705,
       "Ruul's Secondstone"
-    ],
-    [
-      282706,
-      "Rotting Meat"
-    ],
-    [
-      282710,
-      "Dun Garok Rifle"
     ],
     [
       283545,
@@ -164949,10 +167048,6 @@
     [
       284040,
       "Cliff Jumpers"
-    ],
-    [
-      284041,
-      "Ironback Signet"
     ],
     [
       284043,
@@ -164971,10 +167066,6 @@
       "Berserker's Wraps"
     ],
     [
-      284063,
-      "Witherbark Hatecleaver"
-    ],
-    [
       284064,
       "Cliffbreaker's Pauldrons"
     ],
@@ -164985,10 +167076,6 @@
     [
       284066,
       "Husk of the Husk"
-    ],
-    [
-      284067,
-      "Rusted Family Memento"
     ],
     [
       284070,
@@ -165003,28 +167090,12 @@
       "Scarlet Forgemaster's Bindings"
     ],
     [
-      284100,
-      "Horseman's Unyielding Shroud"
-    ],
-    [
-      284101,
-      "Blade of Senseless Slaughter"
-    ],
-    [
-      284102,
-      "Signet of the Soulless Rider"
-    ],
-    [
       284104,
       "Cultist's Cuffs"
     ],
     [
       284105,
       "Wildhammer Soldier's Spaulders"
-    ],
-    [
-      284154,
-      "Unmovable Sabatons"
     ],
     [
       284157,
@@ -165059,36 +167130,12 @@
       "Slime-Coated Gloves"
     ],
     [
-      284228,
-      "Vial of Vile Liquid"
-    ],
-    [
-      284230,
-      "Rage Paw"
-    ],
-    [
       284231,
       "Sayaad Charm"
     ],
     [
-      284262,
-      "Howling Hide"
-    ],
-    [
-      284266,
-      "Wintersaber Hide Lined Gloves"
-    ],
-    [
-      284268,
-      "Furbolg Shaman's Girdle"
-    ],
-    [
       284270,
       "Ancient Giant's Gaze"
-    ],
-    [
-      284272,
-      "Chimaera Hide Legs"
     ],
     [
       284283,
@@ -165097,10 +167144,6 @@
     [
       284285,
       "Feardred's Gauntlets"
-    ],
-    [
-      284459,
-      "Dendweller's Hammer"
     ],
     [
       284587,
@@ -165131,10 +167174,6 @@
       "Silithid Sinew Crossbow"
     ],
     [
-      285043,
-      "Snarling Fang"
-    ],
-    [
       285047,
       "Yeti Hide Stompers"
     ],
@@ -165151,36 +167190,8 @@
       "Ooze Dripping Robes"
     ],
     [
-      285093,
-      "Ripscaled Cuffs"
-    ],
-    [
-      285095,
-      "Twitching Eye"
-    ],
-    [
-      285100,
-      "Serrated Raptor Teeth"
-    ],
-    [
       285101,
       "Rot-Fused Greaves"
-    ],
-    [
-      285102,
-      "Darkmist Dirk"
-    ],
-    [
-      285103,
-      "Marsh Serpent's Scales"
-    ],
-    [
-      285177,
-      "Nature's Sting Legguards"
-    ],
-    [
-      285284,
-      "Balanced Knives"
     ],
     [
       286408,
@@ -165229,10 +167240,6 @@
     [
       286571,
       "Silithid Hauberk"
-    ],
-    [
-      286572,
-      "Ogre Casting Cloak"
     ],
     [
       286590,
@@ -165311,24 +167318,8 @@
       "Deep-Dweller's Grips"
     ],
     [
-      286977,
-      "Sword of the Fallen"
-    ],
-    [
       286978,
       "Rotmender's Garb"
-    ],
-    [
-      286979,
-      "Rotmender's Gloves"
-    ],
-    [
-      286980,
-      "Rotmender's Sash"
-    ],
-    [
-      286981,
-      "Death Bindings"
     ],
     [
       286982,
@@ -165349,14 +167340,6 @@
     [
       286986,
       "Abandoned Leggings"
-    ],
-    [
-      286987,
-      "Violet Sorcerer's Sandals"
-    ],
-    [
-      286988,
-      "Violet Sorcerer's Leggings"
     ],
     [
       286990,

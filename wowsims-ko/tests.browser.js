@@ -114,6 +114,30 @@
  const rareTip=fixture('div',{class:'wowhead-tooltip'});
  const loot=fixture('a',{href:'https://wowhead.com/forever/npc=9218'});
  loot.append(document.createTextNode('Blackrock Spire'),document.createTextNode(' (Dungeon)'),document.createElement('br'),document.createTextNode('Spirestone Battle Lord'));
+ const remainingGear=[
+  [279850,'Curio-Adorned Necklace','진귀품 장식 목걸이'],
+  [273049,"Archmagister's Faceted Pendant",'고위 마법학자의 다면 펜던트'],
+  [14558,"Lady Maye's Pendant",'마예 부인의 펜던트'],
+  [1443,'Jeweled Amulet of Cainwyn','케인윈의 보석 아뮬렛'],
+  [286614,"Gruff's Tough Tongue","Gruff's Tough Tongue"],
+ ].map(([id,en,ko])=>({el:anchor(id,en),ko,id}));
+ const questLoot=anchor(94998,'Quest','quest');
+ questLoot.append(document.createElement('br'),document.createTextNode('Curios of Curiosity'));
+ const manyNpcLoot=anchor(16842,'Multiple NPCs','zone');
+ const combinedLoot=anchor(16544,'City of Dalaran (Dungeon)','zone');
+ const newQuestLoot=anchor(93971,'Farholde Scouting Report','quest');
+ const unknownRep=anchor(999999,'Unknown Reputation Name - Friendly','faction');
+ const whiteGear=anchor(2505,'Polished Shortbow');
+ const legendaryGear=anchor(19019,'Thunderfury, Blessed Blade of the Windseeker');
+ const restoreGear=fixture('p',{},'If the problem persists, save any un-saved data, click the gear icon to open your sim options, then click the "Restore Defaults".');
+ const gearModal=fixture('div',{'data-testid':'selector-modal'});
+ const sortLabel=fixture('button',{'aria-label':'EP, sorted descending'},'EP, sorted descending');
+ const headers=fixture('div',{'data-testid':'selector-modal-list-labels'});
+ const sortDetail=fixture('span',{'class':'sr-only'});
+ sortDetail.append(document.createTextNode(', '),document.createTextNode('sorted descending'));
+ headers.append(sortDetail);
+ const moreSources=fixture('button',{'data-testid':'item-source-more','aria-label':'3 more sources'},'+3');
+ gearModal.append(sortLabel,headers,moreSources);
  const buffGroup=fixture('div',{'data-testid':'buff-settings'});
  const fortitude=anchor(10938,'Power Word: Fortitude','spell');buffGroup.append(fortitude);
  const buffTip=fixture('div',{role:'tooltip'});
@@ -214,6 +238,16 @@
  check('메뉴 역할만 번역하고 결과 표 DPS는 유지',text(dpsMetric)==='DPS'&&text(plannerStatus)==='1단계 · 장비 계획');
  check('결과 표의 실제 보이는 주문 이름',text(metricName)==='폭풍의 일격');
  check('획득처 던전·NPC와 원래 링크 유지',text(loot)==='검은바위 첨탑 (던전)뾰족바위일족 전투대장'&&loot.href.endsWith('npc=9218'));
+ check('추가한 장비 이름은 ID별로 적용하고 미확인 이름은 원문 유지',
+   remainingGear.every(({el,ko,id})=>text(el)===ko&&el.href.endsWith('item='+id)));
+ check('퀘스트와 여러 NPC 획득처 및 미확인 평판 이름 보존',
+   text(questLoot)==='퀘스트호기심을 부르는 장신구'&&text(manyNpcLoot)==='여러 NPC'&&text(unknownRep)==='Unknown Reputation Name - 약간 우호적');
+ check('새로 확인한 퀘스트와 하나의 DOM 문장으로 제공되는 획득처',
+   text(newQuestLoot)==='파홀드 정찰 보고서'&&text(combinedLoot)==='달라란 (던전)');
+ check('일반·전설 장비도 원래 아이템 링크로 한국어 툴팁을 요청',
+   [whiteGear,legendaryGear].every(el=>el.dataset.wowhead.includes('domain=ko.forever')&&!el.href.includes('/ko/')));
+ check('장비 선택창의 기본값 복원 안내와 접근성 라벨',
+   text(restoreGear).includes('기본값 복원')&&text(sortLabel)==='EP, 내림차순'&&text(sortDetail)===', 내림차순'&&sortLabel.getAttribute('aria-label')==='EP, 내림차순'&&moreSources.getAttribute('aria-label')==='추가 획득처 3개');
  check('버프 이름, 도움말과 결과 주문의 한국어 도메인',text(fortitude).includes('신의 권능: 인내')&&tooltipParams(fortitude).get('domain')==='ko.forever'&&tooltipParams(metricIcon).get('domain')==='ko.forever'&&text(buffTip)==='강화 효과 제공자: 다른 파티원 또는 공격대원.');
  const maelstrom=anchor(272432,'Totem of the Maelstrom');
  const maelstromTip=fixture('div',{class:'wowhead-tooltip'});

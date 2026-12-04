@@ -24,6 +24,7 @@ const localizationData = JSON.parse(fs.readFileSync('research/v29/verified.json'
 const damageAudit = JSON.parse(fs.readFileSync('research/v29/damage-audit.json', 'utf8'));
 const gearLocalization = JSON.parse(fs.readFileSync('research/item-localization-v295.json', 'utf8'));
 const gearAudit = JSON.parse(fs.readFileSync('research/item-localization-audit-v295.json', 'utf8'));
+const remainingGear = JSON.parse(readText('research/item-localization-v296.json'));
 const pickerScope = fs.readFileSync('research/v2/phase1-picker.txt','utf8')
  .split(/\r?\n/).filter(line=>line&&!line.startsWith('#')).map(line=>line.split('|')[1]);
 const pickerItems = new Set(pickerScope.filter(s=>!s.startsWith('=')).flatMap(s=>s.split(',').map(Number)));
@@ -80,6 +81,13 @@ for(const [id,en,ko,origin] of gearLocalization.names){
  if(!item||clean(item.name)!==clean(en)||!source)throw new Error(`Invalid gear localization record ${id}`);
  add({key:`item:${id}`,en,ko,source:source.replace('{id}',id),sourceId:id,category:'expanded-gear',method:origin},
    origin==='postmaster');
+}
+const gearById = new Map(db.items.map(item=>[item.id,item]));
+for(const [id,en,ko,origin] of remainingGear.names){
+ const item=gearById.get(id);
+ const source=remainingGear.sources[origin];
+ if(!item||clean(item.name)!==clean(en)||!isKo(ko)||!source)throw new Error(`Invalid remaining gear record ${id}`);
+ add({key:`item:${id}`,en:item.name,ko,source:source.replace('{id}',id),sourceId:id,category:'remaining-gear',method:origin});
 }
 
 const verifiedNames = (key, en) => entries.get(`${key}|${clean(en)}`);
@@ -190,6 +198,23 @@ const coveredEffects = new Set(rows.filter(r=>r.category==='equipped-enchant').m
 const ui = JSON.parse(fs.readFileSync('wowsims-ko/ui-ko.json','utf8'));
 const landingUi = JSON.parse(fs.readFileSync('wowsims-ko/landing-ko.json','utf8'));
 const lootNames=[...localizationData.loot];
+const questSources=new Map(db.items.flatMap(item=>(item.sources||[]).filter(source=>source.quest).map(({quest})=>[quest.id,quest.name])));
+for(const row of remainingGear.loot){
+ if(row.kind!=='quest'||clean(questSources.get(row.id))!==clean(row.en)||!isKo(row.ko))throw new Error(`Invalid gear quest localization ${row.id}`);
+ lootNames.push(row);
+}
+const randomOptions=gearLocalization.options.map(([id,en,ko])=>[id,en,ko]);
+const knownOptionNames=new Map();
+const knownOptionIds=new Set(randomOptions.map(([id])=>id));
+for(const [,en,ko] of randomOptions){
+ const key=clean(en);
+ const previous=knownOptionNames.get(key);
+ knownOptionNames.set(key,previous===undefined||previous===ko?ko:null);
+}
+for(const {id,name} of db.randomSuffixes){
+ const ko=knownOptionNames.get(clean(name));
+ if(ko&&!knownOptionIds.has(id))randomOptions.push([id,name,ko]);
+}
 const factionCsv=fs.readFileSync('research/v29/factions-ko.csv','utf8');
 const factionNames=new Map([...factionCsv.matchAll(/^(\d+),(?:"([^"]*)"|([^,]*)),/gm)].map(match=>[Number(match[1]),match[2]??match[3]]));
 for(const {id,name} of db.factions){
@@ -314,7 +339,8 @@ const manifest = {
  talentTooltipOverrides,
  unverifiedTalentNames:talentData.missingNames,
  lootSourceNames:lootNames,
- unverifiedLootSources:localizationData.missingLoot,
+ randomOptions,
+ unverifiedLootSources:localizationData.missingLoot.filter(row=>!lootNames.some(known=>row.kind===known.kind&&row.id===known.id&&clean(row.en)===clean(known.en))),
  correctedDamageTooltips:damageAudit.verified,
  unverifiedItems: db.items.filter(i=>!coveredItems.has(i.id)).map(({id,name})=>[id,name]),
  unverifiedEnchantOptions: db.enchants.filter(e=>!coveredEnchants.includes(e)).map(({effectId,itemId,spellId,name})=>({effectId,itemId,spellId,name})),
@@ -327,12 +353,12 @@ const typeLines = Array.from({length:Math.ceil(packedTypes.length/16)},(_,i)=>
  `    ${packedTypes.slice(i*16,i*16+16).map(([id,type])=>`${id}:${type}`).join(',')}`);
 const output = template.replace('/*__METADATA__*/',()=>metadata)
  .replace('/*__VERIFIED_DATA__*/',()=>`[\n${packedNames}\n  ]`)
- .replace('/*__RANDOM_AFFIXES__*/',()=>JSON.stringify(gearLocalization.options.map(([id,en,ko])=>[id,en,ko])))
+ .replace('/*__RANDOM_AFFIXES__*/',()=>JSON.stringify(randomOptions))
  .replace('/*__GEAR_TOOLTIP_NAMES__*/',()=>JSON.stringify(gearLocalization.tooltipNameCorrections.map(({id,previous,current})=>[`item:${id}`,previous,current])))
  .replace('/*__GITHUB_RELEASES__*/',()=>readText('wowsims-ko/github-releases.js'))
  .replace('/*__ENCHANT_TOOLTIPS__*/',()=>JSON.stringify(Object.fromEntries(pickerTooltips.records.map(r=>[r.key,r.target])),null,2))
  .replace('/*__CONSUMABLE_TOOLTIPS__*/',()=>JSON.stringify(consumables.tooltips.map(r=>r.key)))
- .replace('/*__GEAR_TOOLTIPS__*/',()=>JSON.stringify([...new Set([...epics.tooltips.map(r=>r.id),...expandableGear.map(item=>item.id)])]))
+ .replace('/*__GEAR_TOOLTIPS__*/',()=>JSON.stringify(db.items.map(item=>item.id)))
  .replace('/*__TOOLTIP_EFFECTS__*/',()=>JSON.stringify(tooltipEffects))
  .replace('/*__TALENT_TOOLTIP_RANKS__*/',()=>JSON.stringify(Object.fromEntries(talentRanks)))
  .replace('/*__LOOT_SOURCE_NAMES__*/',()=>JSON.stringify(lootNames.map(({kind,id,en,ko})=>[kind,id,en,ko])))
