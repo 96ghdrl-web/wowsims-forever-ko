@@ -1,0 +1,2828 @@
+{
+  "records": [
+    {
+      "en": "Stuns target for 3s.",
+      "id": 56,
+      "ko": "3초 동안 대상을 기절시킵니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/56?locale=1"
+    },
+    {
+      "en": "Stuns target for 3s.",
+      "id": 56,
+      "ko": "3초 동안 대상을 기절시킵니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/56?locale=1"
+    },
+    {
+      "en": "Stuns target for 3s. Naga are Stunned for 5s and refund 80% of the cooldown.",
+      "id": 835,
+      "ko": "대상을 3초 동안 기절시킵니다. 나가는 5초 동안 기절하고, 재사용 대기시간이 80%만큼 감소합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/835?locale=1"
+    },
+    {
+      "en": "Increase your run speed by 60% for 10s, but deals 300 damage and drains 300 mana every 2 seconds.",
+      "id": 5024,
+      "ko": "10초 동안 달리기 속도가 60%만큼 증가하지만 매 2초마다 300의 피해를 입고 300의 마나가 소진됩니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/5024?locale=1"
+    },
+    {
+      "en": "Summons a Scarlet Cannon that fires at targets, dealing 112 Holy damage. This effect deals 2 times as much damage to Undead enemies.",
+      "id": 6251,
+      "ko": "붉은십자군 대포를 소환하여 대상을 향해 사격하고, 112의 신성 피해를 입힙니다. 언데드 적에게는 2배의 피해를 입힙니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/6251?locale=1"
+    },
+    {
+      "en": "Poisons target for 14 Nature damage every 3.0 sec for 9s.",
+      "id": 8313,
+      "ko": "대상을 감염시켜 9초 동안 매 3초마다 14의 자연 피해를 입힙니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/8313?locale=1"
+    },
+    {
+      "en": "These dangerous looking boots significantly increase your run speed for 20s. They are prone to explode however, so use with caution.",
+      "id": 8892,
+      "ko": "20초 동안 달리기 속도를 비약적으로 증가시켜주는 위험해 보이는 장화입니다. 사용 중 폭발할 수 있으니 주의를 요합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/8892?locale=1"
+    },
+    {
+      "en": "Heal yourself for 300.",
+      "id": 9163,
+      "ko": "자신의 생명력을 300만큼 회복시킵니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/9163?locale=1"
+    },
+    {
+      "en": "Increase Rage by 30.",
+      "id": 9174,
+      "ko": "분노를 30만큼 증가시킵니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/9174?locale=1"
+    },
+    {
+      "en": "Increase Rage by 30.",
+      "id": 9174,
+      "ko": "분노를 30만큼 증가시킵니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/9174?locale=1"
+    },
+    {
+      "en": "Increases run speed by 40% for 15s.",
+      "id": 9175,
+      "ko": "15초 동안 달리기 속도가 40%만큼 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/9175?locale=1"
+    },
+    {
+      "en": "Summons a tracking hound that will protect you for 3min.",
+      "id": 9515,
+      "ko": "3분 동안 자신을 보호하는 사냥개를 소환합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/9515?locale=1"
+    },
+    {
+      "en": "Protects the caster with a holy shield.",
+      "id": 9800,
+      "ko": "신성한 보호막이 시전자를 보호합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/9800?locale=1"
+    },
+    {
+      "en": "Defense +48 for 5s.",
+      "id": 10351,
+      "ko": "5초 동안 방어 숙련도가 48만큼 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/10351?locale=1"
+    },
+    {
+      "en": "Underwater Breath lasts 50% longer than normal.",
+      "id": 11789,
+      "ko": "수중에서 다른 종족의 50%만큼 호흡을 오래 유지할 수 있습니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/11789?locale=1"
+    },
+    {
+      "en": "Underwater Breath lasts 50% longer than normal.",
+      "id": 11789,
+      "ko": "수중에서 다른 종족의 50%만큼 호흡을 오래 유지할 수 있습니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/11789?locale=1"
+    },
+    {
+      "en": "Underwater Breath lasts 50% longer than normal.",
+      "id": 11789,
+      "ko": "수중에서 다른 종족의 50%만큼 호흡을 오래 유지할 수 있습니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/11789?locale=1"
+    },
+    {
+      "en": "Deals 14 Nature damage every 3.0 sec to any enemy in an 8 yard radius around the caster for 12s.",
+      "id": 11790,
+      "ko": "12초 동안 시전자 주위 8미터 반경의 모든 대상에게 매 3초마다 14의 자연 피해를 입힙니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/11790?locale=1"
+    },
+    {
+      "en": "Reduces your fall speed for 10s.",
+      "id": 12438,
+      "ko": "10초 동안 낙하 속도를 감소시킵니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/12438?locale=1"
+    },
+    {
+      "en": "Reduces your fall speed for 10s.",
+      "id": 12438,
+      "ko": "10초 동안 낙하 속도를 감소시킵니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/12438?locale=1"
+    },
+    {
+      "en": "These boots significantly increase your run speed for 20s. WARNING: Their power supply and gyros do not always function as intended.",
+      "id": 13141,
+      "ko": "20초 동안 달리기 속도를 비약적으로 증가시켜줍니다. 경고: 사용 중 전원 공급 장치와 기어의 오작동으로 폭발할 수 있습니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/13141?locale=1"
+    },
+    {
+      "en": "Wounds the target causing them to bleed for 100 damage over 30s.",
+      "id": 13318,
+      "ko": "적에게 깊은 상처를 입혀 출혈을 일으킵니다. 30초에 걸쳐 총 100의 피해를 입힙니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/13318?locale=1"
+    },
+    {
+      "en": "Hurls a fiery ball that causes 51 Fire damage and an additional 12 damage over 6s.",
+      "id": 13438,
+      "ko": "적에게 불타는 구체를 날려 51의 화염 피해를 입히고 6초에 걸쳐 총 12의 추가 피해를 입힙니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/13438?locale=1"
+    },
+    {
+      "en": "Launches a bolt of frost at the enemy causing 50 Frost damage and slowing movement speed by 50% for 5s.",
+      "id": 13439,
+      "ko": "적에게 얼음 화살을 날려 50의 냉기 피해를 입히고 5초 동안 이동 속도를 50%만큼 감소시킵니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/13439?locale=1"
+    },
+    {
+      "en": "Sends a shadowy bolt at the enemy causing 30 Shadow damage.",
+      "id": 13440,
+      "ko": "적에게 어둠의 화살을 발사하여 30의 암흑 피해를 입힙니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/13440?locale=1"
+    },
+    {
+      "en": "Blasts a target for 90 Fire damage.",
+      "id": 13442,
+      "ko": "적을 강타하여 90의 화염 피해를 입힙니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/13442?locale=1"
+    },
+    {
+      "en": "Sends a shadowy bolt at the enemy causing 84 Shadow damage.",
+      "id": 13480,
+      "ko": "적에게 어둠의 화살을 발사하여 84의 암흑 피해를 입힙니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/13480?locale=1"
+    },
+    {
+      "en": "Blasts a target for 15 Nature damage.",
+      "id": 13482,
+      "ko": "적을 강타하여 15의 자연 피해를 입힙니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/13482?locale=1"
+    },
+    {
+      "en": "Wounds the target for 77 Physical damage.",
+      "id": 13486,
+      "ko": "상처를 내 77의 물리 피해를 입힙니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/13486?locale=1"
+    },
+    {
+      "en": "Reduces target's attack power by 30 for 30s.",
+      "id": 13490,
+      "ko": "30초 동안 대상의 전투력을 30만큼 감소시킵니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/13490?locale=1"
+    },
+    {
+      "en": "Pummel the target for 25 damage and interrupt the spell being cast for 5s.",
+      "id": 13491,
+      "ko": "적을 무기 자루로 공격하여 25의 피해를 입히고 5초 동안 주문 시전을 방해합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/13491?locale=1"
+    },
+    {
+      "en": "Poisons target for 5 Nature damage every 3.0 sec for 15s.",
+      "id": 13518,
+      "ko": "대상을 감염시켜 15초 동안 매 3초마다 5의 자연 피해를 입힙니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/13518?locale=1"
+    },
+    {
+      "en": "Lowers the Attack Power of the target by 40 for 1min.",
+      "id": 13524,
+      "ko": "1분 동안 대상의 전투력을 40만큼 감소시킵니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/13524?locale=1"
+    },
+    {
+      "en": "Blasts a target for 105 Nature damage.",
+      "id": 13527,
+      "ko": "적을 강타하여 105의 자연 피해를 입힙니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/13527?locale=1"
+    },
+    {
+      "en": "Reduces target enemy's attack power by 84 for 30s.",
+      "id": 13528,
+      "ko": "30초 동안 적의 전투력을 84만큼 감소시킵니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/13528?locale=1"
+    },
+    {
+      "en": "Corrupts the target, causing 63 damage over 3s.",
+      "id": 13530,
+      "ko": "대상을 부패시켜 3초에 걸쳐 총 63의 피해를 입힙니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/13530?locale=1"
+    },
+    {
+      "en": "Increases your attack speed by 15% for 10s.",
+      "id": 13533,
+      "ko": "10초 동안 공격 속도가 15%만큼 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/13533?locale=1"
+    },
+    {
+      "en": "Disarm target's weapon for 10s.",
+      "id": 13534,
+      "ko": "10초 동안 적을 무장 해제시킵니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/13534?locale=1"
+    },
+    {
+      "en": "Disarm target's weapon for 10s.",
+      "id": 13534,
+      "ko": "10초 동안 적을 무장 해제시킵니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/13534?locale=1"
+    },
+    {
+      "en": "Sends a shadowy bolt at the enemy causing 40 Shadow damage.",
+      "id": 14106,
+      "ko": "적에게 어둠의 화살을 발사하여 40의 암흑 피해를 입힙니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/14106?locale=1"
+    },
+    {
+      "en": "Increases run speed by 40% for 10s.",
+      "id": 14530,
+      "ko": "10초 동안 달리기 속도가 40%만큼 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/14530?locale=1"
+    },
+    {
+      "en": "Blasts enemies in front of you with the power of wind, fire, all that kind of thing!",
+      "id": 14537,
+      "ko": "정면의 적을 바람과 불, 여러 가지 신비한 힘으로 공격합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/14537?locale=1"
+    },
+    {
+      "en": "Reduces targets armor by 300 for 20s.",
+      "id": 15280,
+      "ko": "20초 동안 대상의 방어도를 300만큼 감소시킵니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/15280?locale=1"
+    },
+    {
+      "en": "Stuns target for 8s.",
+      "id": 15283,
+      "ko": "8초 동안 대상을 기절시킵니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/15283?locale=1"
+    },
+    {
+      "en": "Reduces the Mana cost of all spells by 150 for 10s.",
+      "id": 15646,
+      "ko": "10초 동안 모든 주문의 마나 소비량이 150만큼 감소합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/15646?locale=1"
+    },
+    {
+      "en": "Hurls a fiery ball that causes 171 Fire damage and an additional 18 damage over 6s.",
+      "id": 15662,
+      "ko": "적에게 불타는 구체를 날려 171의 화염 피해를 입히고 6초에 걸쳐 총 18의 추가 피해를 입힙니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/15662?locale=1"
+    },
+    {
+      "en": "Poisons target for 30 Nature damage every 6.0 sec for 30s.",
+      "id": 16401,
+      "ko": "대상을 감염시켜 30초 동안 매 6초마다 30의 자연 피해를 입힙니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/16401?locale=1"
+    },
+    {
+      "en": "Sends a shadowy bolt at the enemy causing 28 Shadow damage.",
+      "id": 16408,
+      "ko": "적에게 어둠의 화살을 발사하여 28의 암흑 피해를 입힙니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/16408?locale=1"
+    },
+    {
+      "en": "Sends a shadowy bolt at the enemy causing 35 Shadow damage.",
+      "id": 16409,
+      "ko": "적에게 어둠의 화살을 발사하여 35의 암흑 피해를 입힙니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/16409?locale=1"
+    },
+    {
+      "en": "When struck in combat has a 5% chance to make you invulnerable to melee damage for 3s. This effect can only occur once every 10 sec.",
+      "id": 16621,
+      "ko": "가격당했을 때 5%의 확률로 3초 동안 근접 공격에 피해를 받지 않게 만듭니다. 이 효과는 10초마다 한 번씩만 발동됩니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/16621?locale=1"
+    },
+    {
+      "en": "Sends a shadowy bolt at the enemy causing 140 Shadow damage.",
+      "id": 16784,
+      "ko": "적에게 어둠의 화살을 발사하여 140의 암흑 피해를 입힙니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/16784?locale=1"
+    },
+    {
+      "en": "Enemy is inflicted with the Bleakwood Curse that reduces their magic resistances by 25. Can be applied up to 3 times.",
+      "id": 16871,
+      "ko": "적에게 귀신나무의 저주를 걸어 마법 저항력을 25만큼 감소시킵니다. 최대 3번까지 중복될 수 있습니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/16871?locale=1"
+    },
+    {
+      "en": "Dispels a magic effect on the current foe.",
+      "id": 16908,
+      "ko": "적의 강화 마법 효과를 무효화합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/16908?locale=1"
+    },
+    {
+      "en": "Knocks target silly for 1s. Orcs and Ogres are stunned for 2 times as long.",
+      "id": 17308,
+      "ko": "1초 동안 대상을 기절시킵니다. 오크와 오우거는 지속시간이 2배만큼 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/17308?locale=1"
+    },
+    {
+      "en": "Channels 79 health into mana every 1.0 sec for 10s.",
+      "id": 17447,
+      "ko": "10초에 걸쳐 매 1초마다 79의 생명력을 마나로 전환합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/17447?locale=1"
+    },
+    {
+      "en": "Corrupts the target, causing 30 damage over 3s.",
+      "id": 17510,
+      "ko": "대상을 부패시켜 3초에 걸쳐 총 30의 피해를 입힙니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/17510?locale=1"
+    },
+    {
+      "en": "Poisons target for 8 Nature damage every 2.0 sec for 20s.",
+      "id": 17511,
+      "ko": "대상을 감염시켜 20초 동안 매 2초마다 8의 자연 피해를 입힙니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/17511?locale=1"
+    },
+    {
+      "en": "Increases movement speed by 8% and restores 60 health every 5.0.",
+      "id": 17625,
+      "ko": "이동 속도가 8%만큼 증가하고 5초마다 60의 생명력을 회복합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/17625?locale=1"
+    },
+    {
+      "en": "Wounds the target for 102 damage.",
+      "id": 18090,
+      "ko": "상처를 내 102의 피해를 입힙니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/18090?locale=1"
+    },
+    {
+      "en": "Blasts a target for 700 Fire damage.",
+      "id": 18112,
+      "ko": "적을 강타하여 700의 화염 피해를 입힙니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/18112?locale=1"
+    },
+    {
+      "en": "Sends a shadowy bolt at the enemy causing 125 Shadow damage.",
+      "id": 18138,
+      "ko": "적에게 어둠의 화살을 발사하여 125의 암흑 피해를 입힙니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/18138?locale=1"
+    },
+    {
+      "en": "Poisons target for 9 Nature damage every 3.0 sec for 15s.",
+      "id": 18197,
+      "ko": "대상을 감염시켜 15초 동안 매 3초마다 9의 자연 피해를 입힙니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/18197?locale=1"
+    },
+    {
+      "en": "Hurls a fiery ball that causes 98 Fire damage and an additional 18 damage over 6s.",
+      "id": 18199,
+      "ko": "적에게 불타는 구체를 날려 98의 화염 피해를 입히고 6초에 걸쳐 총 18의 추가 피해를 입힙니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/18199?locale=1"
+    },
+    {
+      "en": "Wounds the target causing them to bleed for 250 damage over 10s.",
+      "id": 18200,
+      "ko": "적에게 깊은 상처를 입혀 출혈을 일으킵니다. 10초에 걸쳐 총 250의 피해를 입힙니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/18200?locale=1"
+    },
+    {
+      "en": "Wounds the target causing them to bleed for 98 damage over 14s.",
+      "id": 18202,
+      "ko": "적에게 깊은 상처를 입혀 출혈을 일으킵니다. 14초에 걸쳐 총 98의 피해를 입힙니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/18202?locale=1"
+    },
+    {
+      "en": "Blasts a target for 133 Frost damage.",
+      "id": 18204,
+      "ko": "적을 강타하여 133의 냉기 피해를 입힙니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/18204?locale=1"
+    },
+    {
+      "en": "Poisons target for 13 Nature damage every 5.0 sec for 25s.",
+      "id": 18208,
+      "ko": "대상을 감염시켜 25초 동안 매 5초마다 13의 자연 피해를 입힙니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/18208?locale=1"
+    },
+    {
+      "en": "Calls forth 3 servants of the House Barov that will fight, cook, and clean for you.",
+      "id": 18307,
+      "ko": "바로브 가문의 하인 3명을 불러 전투나 요리, 청소를 돕게 합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/18307?locale=1"
+    },
+    {
+      "en": "Calls forth 3 servants of the House Barov that will fight, cook, and clean for you.",
+      "id": 18308,
+      "ko": "바로브 가문의 하인 3명을 불러 전투나 요리, 청소를 돕게 합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/18308?locale=1"
+    },
+    {
+      "en": "Reduces target enemy's attack power by 24 for 30s.",
+      "id": 18381,
+      "ko": "30초 동안 적의 전투력을 24만큼 감소시킵니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/18381?locale=1"
+    },
+    {
+      "en": "Heal your pet for 600.",
+      "id": 18386,
+      "ko": "소환수의 생명력을 600만큼 회복시킵니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/18386?locale=1"
+    },
+    {
+      "en": "Reduces the cooldown of your Fade ability by 2.0 sec.",
+      "id": 18388,
+      "ko": "소실의 재사용 대기시간이 2초만큼 단축됩니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/18388?locale=1"
+    },
+    {
+      "en": "Causes nearby players to dance.",
+      "id": 18400,
+      "ko": "주위의 플레이어를 춤추게 만듭니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/18400?locale=1"
+    },
+    {
+      "en": "+8 All Resistances.",
+      "id": 18679,
+      "ko": "모든 저항력 +8",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/18679?locale=1"
+    },
+    {
+      "en": "Reduces the Mana cost of all spells by 200 for 12s.",
+      "id": 18820,
+      "ko": "12초 동안 모든 주문의 마나 소모량이 200만큼 감소합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/18820?locale=1"
+    },
+    {
+      "en": "Restores 48 health every 3.0 sec for 30s.",
+      "id": 18956,
+      "ko": "30초에 걸쳐 매 3초마다 48의 생명력을 회복합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/18956?locale=1"
+    },
+    {
+      "en": "Increase the duration of Fear effects applied to the target by 25% for 1min.",
+      "id": 19755,
+      "ko": "1분 동안 대상에게 걸리는 공포 효과의 지속시간이 25%만큼 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/19755?locale=1"
+    },
+    {
+      "en": "Activates your Arcanite Dragonling to fight for you for 1min.",
+      "id": 19804,
+      "ko": "1분 동안 자신을 위해 싸우는 아케이나이트 기계용을 작동시킵니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/19804?locale=1"
+    },
+    {
+      "en": "Inflicts 21 Nature damage every 2.0 sec for 10s.",
+      "id": 20586,
+      "ko": "10초 동안 2초마다 21의 자연 피해를 입힙니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/20586?locale=1"
+    },
+    {
+      "en": "Knocks down all nearby enemies for 3s.",
+      "id": 21152,
+      "ko": "3초 동안 주위 모든 적을 넘어뜨립니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/21152?locale=1"
+    },
+    {
+      "en": "Knocks down all nearby enemies for 3s.",
+      "id": 21152,
+      "ko": "3초 동안 주위 모든 적을 넘어뜨립니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/21152?locale=1"
+    },
+    {
+      "en": "Restores 15 health per 5 sec.",
+      "id": 21347,
+      "ko": "매 5초마다 15의 생명력이 회복됩니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/21347?locale=1"
+    },
+    {
+      "en": "Restores 15 health per 5 sec.",
+      "id": 21347,
+      "ko": "매 5초마다 15의 생명력이 회복됩니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/21347?locale=1"
+    },
+    {
+      "en": "Restores 15 health per 5 sec.",
+      "id": 21347,
+      "ko": "매 5초마다 15의 생명력이 회복됩니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/21347?locale=1"
+    },
+    {
+      "en": "Restores 15 health per 5 sec.",
+      "id": 21347,
+      "ko": "매 5초마다 15의 생명력이 회복됩니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/21347?locale=1"
+    },
+    {
+      "en": "Removes 1 poison effect.",
+      "id": 21954,
+      "ko": "1개의 독 효과를 제거합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/21954?locale=1"
+    },
+    {
+      "en": "Charge an enemy, knocking it silly for 30 seconds. Also knocks you down, stunning you for a short period of time. Any damage caused will revive the target.",
+      "id": 22641,
+      "ko": "적에게 돌격하여 30초 동안 어리둥절하게 만듭니다. 자신도 짧은 시간 동안 기절 상태가 됩니다. 대상이 피해를 받으면 깨어납니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/22641?locale=1"
+    },
+    {
+      "en": "Charge an enemy, knocking it silly for 30 seconds. Also knocks you down, stunning you for a short period of time. Any damage caused will revive the target.",
+      "id": 22641,
+      "ko": "적에게 돌격하여 30초 동안 어리둥절하게 만듭니다. 자신도 짧은 시간 동안 기절 상태가 됩니다. 대상이 피해를 받으면 깨어납니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/22641?locale=1"
+    },
+    {
+      "en": "Protects the wearer from being fully engulfed by Shadow Flame.",
+      "id": 22683,
+      "ko": "착용자를 암흑의 불길에 완전히 삼켜지지 않도록 보호합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/22683?locale=1"
+    },
+    {
+      "en": "Increases the speed of your Ghost Wolf ability by 15%.",
+      "id": 22801,
+      "ko": "늑대 정령의 이동 속도가 15%만큼 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/22801?locale=1"
+    },
+    {
+      "en": "Increases the speed of your Ghost Wolf ability by 15%.",
+      "id": 22801,
+      "ko": "늑대 정령의 이동 속도가 15%만큼 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/22801?locale=1"
+    },
+    {
+      "en": "Increases the speed of your Ghost Wolf ability by 15%.",
+      "id": 22801,
+      "ko": "늑대 정령의 이동 속도가 15%만큼 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/22801?locale=1"
+    },
+    {
+      "en": "Increases the speed of your Ghost Wolf ability by 15%.",
+      "id": 22801,
+      "ko": "늑대 정령의 이동 속도가 15%만큼 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/22801?locale=1"
+    },
+    {
+      "en": "Increases the speed of your Ghost Wolf ability by 15%.",
+      "id": 22801,
+      "ko": "늑대 정령의 이동 속도가 15%만큼 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/22801?locale=1"
+    },
+    {
+      "en": "Increases the speed of your Ghost Wolf ability by 15%.",
+      "id": 22801,
+      "ko": "늑대 정령의 이동 속도가 15%만큼 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/22801?locale=1"
+    },
+    {
+      "en": "Increases the speed of your Ghost Wolf ability by 15%.",
+      "id": 22801,
+      "ko": "늑대 정령의 이동 속도가 15%만큼 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/22801?locale=1"
+    },
+    {
+      "en": "Increases the speed of your Ghost Wolf ability by 15%.",
+      "id": 22801,
+      "ko": "늑대 정령의 이동 속도가 15%만큼 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/22801?locale=1"
+    },
+    {
+      "en": "Increases the speed of your Ghost Wolf ability by 15%.",
+      "id": 22801,
+      "ko": "늑대 정령의 이동 속도가 15%만큼 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/22801?locale=1"
+    },
+    {
+      "en": "Increases the speed of your Ghost Wolf ability by 15%.",
+      "id": 22801,
+      "ko": "늑대 정령의 이동 속도가 15%만큼 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/22801?locale=1"
+    },
+    {
+      "en": "Increases the speed of your Ghost Wolf ability by 15%.",
+      "id": 22801,
+      "ko": "늑대 정령의 이동 속도가 15%만큼 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/22801?locale=1"
+    },
+    {
+      "en": "Increases the speed of your Ghost Wolf ability by 15%.",
+      "id": 22801,
+      "ko": "늑대 정령의 이동 속도가 15%만큼 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/22801?locale=1"
+    },
+    {
+      "en": "Increases the speed of your Ghost Wolf ability by 15%.",
+      "id": 22801,
+      "ko": "늑대 정령의 이동 속도가 15%만큼 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/22801?locale=1"
+    },
+    {
+      "en": "Increases the speed of your Ghost Wolf ability by 15%.",
+      "id": 22801,
+      "ko": "늑대 정령의 이동 속도가 15%만큼 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/22801?locale=1"
+    },
+    {
+      "en": "Increases the speed of your Ghost Wolf ability by 15%.",
+      "id": 22801,
+      "ko": "늑대 정령의 이동 속도가 15%만큼 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/22801?locale=1"
+    },
+    {
+      "en": "Grants the wielder 13 Defense, 300 Armor, 30 Attack Power, and 36 additional Attack Power against Dragonkin for 10s.",
+      "id": 22850,
+      "ko": "10초 동안 착용자의 방어 숙련도를 13만큼, 방어도를 300만큼, 전투력을 30만큼, 용족에 대한 전투력을 추가로 36만큼 증가시킵니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/22850?locale=1"
+    },
+    {
+      "en": "Restores 9 mana per 5 sec to your Imp.",
+      "id": 22855,
+      "ko": "임프의 마나가 5초마다 9만큼 회복됩니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/22855?locale=1"
+    },
+    {
+      "en": "Increases run speed by 35% for 10s.",
+      "id": 22863,
+      "ko": "10초 동안 달리기 속도가 35%만큼 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/22863?locale=1"
+    },
+    {
+      "en": "Increases the damage absorbed by your Mana Shield by 285.",
+      "id": 23037,
+      "ko": "마나 보호막으로 흡수되는 피해가 285만큼 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23037?locale=1"
+    },
+    {
+      "en": "Increases the damage absorbed by your Mana Shield by 285.",
+      "id": 23037,
+      "ko": "마나 보호막으로 흡수되는 피해가 285만큼 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23037?locale=1"
+    },
+    {
+      "en": "Increases the damage absorbed by your Mana Shield by 285.",
+      "id": 23037,
+      "ko": "마나 보호막으로 흡수되는 피해가 285만큼 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23037?locale=1"
+    },
+    {
+      "en": "Increases the damage absorbed by your Mana Shield by 285.",
+      "id": 23037,
+      "ko": "마나 보호막으로 흡수되는 피해가 285만큼 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23037?locale=1"
+    },
+    {
+      "en": "Increases the damage absorbed by your Mana Shield by 285.",
+      "id": 23037,
+      "ko": "마나 보호막으로 흡수되는 피해가 285만큼 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23037?locale=1"
+    },
+    {
+      "en": "Increases the damage absorbed by your Mana Shield by 285.",
+      "id": 23037,
+      "ko": "마나 보호막으로 흡수되는 피해가 285만큼 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23037?locale=1"
+    },
+    {
+      "en": "Increases the damage absorbed by your Mana Shield by 285.",
+      "id": 23037,
+      "ko": "마나 보호막으로 흡수되는 피해가 285만큼 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23037?locale=1"
+    },
+    {
+      "en": "Increases the damage absorbed by your Mana Shield by 285.",
+      "id": 23037,
+      "ko": "마나 보호막으로 흡수되는 피해가 285만큼 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23037?locale=1"
+    },
+    {
+      "en": "Increases the damage absorbed by your Mana Shield by 285.",
+      "id": 23037,
+      "ko": "마나 보호막으로 흡수되는 피해가 285만큼 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23037?locale=1"
+    },
+    {
+      "en": "Gives you a 50% chance to avoid interruption caused by damage while casting Mind Blast.",
+      "id": 23043,
+      "ko": "정신 분열 시전 시 50%의 확률로 마법 시전 방해를 받지 않습니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23043?locale=1"
+    },
+    {
+      "en": "Gives you a 50% chance to avoid interruption caused by damage while casting Mind Blast.",
+      "id": 23043,
+      "ko": "정신 분열 시전 시 50%의 확률로 마법 시전 방해를 받지 않습니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23043?locale=1"
+    },
+    {
+      "en": "Gives you a 50% chance to avoid interruption caused by damage while casting Mind Blast.",
+      "id": 23043,
+      "ko": "정신 분열 시전 시 50%의 확률로 마법 시전 방해를 받지 않습니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23043?locale=1"
+    },
+    {
+      "en": "Gives you a 50% chance to avoid interruption caused by damage while casting Mind Blast.",
+      "id": 23043,
+      "ko": "정신 분열 시전 시 50%의 확률로 마법 시전 방해를 받지 않습니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23043?locale=1"
+    },
+    {
+      "en": "Gives you a 50% chance to avoid interruption caused by damage while casting Mind Blast.",
+      "id": 23043,
+      "ko": "정신 분열 시전 시 50%의 확률로 마법 시전 방해를 받지 않습니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23043?locale=1"
+    },
+    {
+      "en": "Gives you a 50% chance to avoid interruption caused by damage while casting Mind Blast.",
+      "id": 23043,
+      "ko": "정신 분열 시전 시 50%의 확률로 마법 시전 방해를 받지 않습니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23043?locale=1"
+    },
+    {
+      "en": "Gives you a 50% chance to avoid interruption caused by damage while casting Mind Blast.",
+      "id": 23043,
+      "ko": "정신 분열 시전 시 50%의 확률로 마법 시전 방해를 받지 않습니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23043?locale=1"
+    },
+    {
+      "en": "Gives you a 50% chance to avoid interruption caused by damage while casting Mind Blast.",
+      "id": 23043,
+      "ko": "정신 분열 시전 시 50%의 확률로 마법 시전 방해를 받지 않습니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23043?locale=1"
+    },
+    {
+      "en": "Increases the duration of your Psychic Scream spell by 1.0 sec.",
+      "id": 23044,
+      "ko": "영혼의 절규의 지속시간을 1초만큼 증가시킵니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23044?locale=1"
+    },
+    {
+      "en": "Increases the duration of your Psychic Scream spell by 1.0 sec.",
+      "id": 23044,
+      "ko": "영혼의 절규의 지속시간을 1초만큼 증가시킵니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23044?locale=1"
+    },
+    {
+      "en": "Increases the duration of your Psychic Scream spell by 1.0 sec.",
+      "id": 23044,
+      "ko": "영혼의 절규의 지속시간을 1초만큼 증가시킵니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23044?locale=1"
+    },
+    {
+      "en": "Increases the duration of your Psychic Scream spell by 1.0 sec.",
+      "id": 23044,
+      "ko": "영혼의 절규의 지속시간을 1초만큼 증가시킵니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23044?locale=1"
+    },
+    {
+      "en": "Increases the duration of your Psychic Scream spell by 1.0 sec.",
+      "id": 23044,
+      "ko": "영혼의 절규의 지속시간을 1초만큼 증가시킵니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23044?locale=1"
+    },
+    {
+      "en": "Increases the duration of your Psychic Scream spell by 1.0 sec.",
+      "id": 23044,
+      "ko": "영혼의 절규의 지속시간을 1초만큼 증가시킵니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23044?locale=1"
+    },
+    {
+      "en": "Increases the duration of your Psychic Scream spell by 1.0 sec.",
+      "id": 23044,
+      "ko": "영혼의 절규의 지속시간을 1초만큼 증가시킵니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23044?locale=1"
+    },
+    {
+      "en": "Increases the duration of your Psychic Scream spell by 1.0 sec.",
+      "id": 23044,
+      "ko": "영혼의 절규의 지속시간을 1초만큼 증가시킵니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23044?locale=1"
+    },
+    {
+      "en": "Gives you a 50% chance to avoid interruption caused by damage while casting Searing Pain.",
+      "id": 23046,
+      "ko": "불타는 고통 시전 시 50%의 확률로 마법 시전 방해를 받지 않습니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23046?locale=1"
+    },
+    {
+      "en": "Gives you a 50% chance to avoid interruption caused by damage while casting Searing Pain.",
+      "id": 23046,
+      "ko": "불타는 고통 시전 시 50%의 확률로 마법 시전 방해를 받지 않습니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23046?locale=1"
+    },
+    {
+      "en": "Gives you a 50% chance to avoid interruption caused by damage while casting Searing Pain.",
+      "id": 23046,
+      "ko": "불타는 고통 시전 시 50%의 확률로 마법 시전 방해를 받지 않습니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23046?locale=1"
+    },
+    {
+      "en": "Gives you a 50% chance to avoid interruption caused by damage while casting Searing Pain.",
+      "id": 23046,
+      "ko": "불타는 고통 시전 시 50%의 확률로 마법 시전 방해를 받지 않습니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23046?locale=1"
+    },
+    {
+      "en": "Gives you a 50% chance to avoid interruption caused by damage while casting Searing Pain.",
+      "id": 23046,
+      "ko": "불타는 고통 시전 시 50%의 확률로 마법 시전 방해를 받지 않습니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23046?locale=1"
+    },
+    {
+      "en": "Gives you a 50% chance to avoid interruption caused by damage while casting Searing Pain.",
+      "id": 23046,
+      "ko": "불타는 고통 시전 시 50%의 확률로 마법 시전 방해를 받지 않습니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23046?locale=1"
+    },
+    {
+      "en": "Gives you a 50% chance to avoid interruption caused by damage while casting Searing Pain.",
+      "id": 23046,
+      "ko": "불타는 고통 시전 시 50%의 확률로 마법 시전 방해를 받지 않습니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23046?locale=1"
+    },
+    {
+      "en": "Gives you a 50% chance to avoid interruption caused by damage while casting Searing Pain.",
+      "id": 23046,
+      "ko": "불타는 고통 시전 시 50%의 확률로 마법 시전 방해를 받지 않습니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23046?locale=1"
+    },
+    {
+      "en": "Gives you a 50% chance to avoid interruption caused by damage while casting Searing Pain.",
+      "id": 23046,
+      "ko": "불타는 고통 시전 시 50%의 확률로 마법 시전 방해를 받지 않습니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23046?locale=1"
+    },
+    {
+      "en": "Gives you a 50% chance to avoid interruption caused by damage while casting Searing Pain.",
+      "id": 23046,
+      "ko": "불타는 고통 시전 시 50%의 확률로 마법 시전 방해를 받지 않습니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23046?locale=1"
+    },
+    {
+      "en": "Increases the duration of your Sprint ability by 3.0 sec.",
+      "id": 23049,
+      "ko": "전력 질주의 지속시간을 3초만큼 증가시킵니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23049?locale=1"
+    },
+    {
+      "en": "Increases the duration of your Sprint ability by 3.0 sec.",
+      "id": 23049,
+      "ko": "전력 질주의 지속시간을 3초만큼 증가시킵니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23049?locale=1"
+    },
+    {
+      "en": "Increases the duration of your Sprint ability by 3.0 sec.",
+      "id": 23049,
+      "ko": "전력 질주의 지속시간을 3초만큼 증가시킵니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23049?locale=1"
+    },
+    {
+      "en": "Increases the duration of your Sprint ability by 3.0 sec.",
+      "id": 23049,
+      "ko": "전력 질주의 지속시간을 3초만큼 증가시킵니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23049?locale=1"
+    },
+    {
+      "en": "Increases the duration of your Sprint ability by 3.0 sec.",
+      "id": 23049,
+      "ko": "전력 질주의 지속시간을 3초만큼 증가시킵니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23049?locale=1"
+    },
+    {
+      "en": "Increases the duration of your Sprint ability by 3.0 sec.",
+      "id": 23049,
+      "ko": "전력 질주의 지속시간을 3초만큼 증가시킵니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23049?locale=1"
+    },
+    {
+      "en": "Increases the duration of your Sprint ability by 3.0 sec.",
+      "id": 23049,
+      "ko": "전력 질주의 지속시간을 3초만큼 증가시킵니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23049?locale=1"
+    },
+    {
+      "en": "Increases the duration of your Sprint ability by 3.0 sec.",
+      "id": 23049,
+      "ko": "전력 질주의 지속시간을 3초만큼 증가시킵니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23049?locale=1"
+    },
+    {
+      "en": "Increases the duration of your Sprint ability by 3.0 sec.",
+      "id": 23049,
+      "ko": "전력 질주의 지속시간을 3초만큼 증가시킵니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23049?locale=1"
+    },
+    {
+      "en": "Reflects Fire spells back at their caster for 5s.",
+      "id": 23097,
+      "ko": "5초 동안 화염 주문을 반사하여 시전자에게 되돌립니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23097?locale=1"
+    },
+    {
+      "en": "Reflects Frost spells back at their caster for 5s.",
+      "id": 23131,
+      "ko": "5초 동안 냉기 주문을 반사하여 시전자에게 되돌립니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23131?locale=1"
+    },
+    {
+      "en": "Reflects Shadow spells back at their caster for 5s.",
+      "id": 23132,
+      "ko": "5초 동안 암흑 주문을 반사하여 시전자에게 되돌립니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23132?locale=1"
+    },
+    {
+      "en": "Increases your movement speed by 15% while in Bear, Cat, or Travel Form. Only active outdoors.",
+      "id": 23218,
+      "ko": "곰, 표범, 날쌘 동물 변신 시 이동 속도가 15%만큼 증가합니다. 야외에서만 효과가 있습니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23218?locale=1"
+    },
+    {
+      "en": "Increases your movement speed by 15% while in Bear, Cat, or Travel Form. Only active outdoors.",
+      "id": 23218,
+      "ko": "곰, 표범, 날쌘 동물 변신 시 이동 속도가 15%만큼 증가합니다. 야외에서만 효과가 있습니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23218?locale=1"
+    },
+    {
+      "en": "Increases your movement speed by 15% while in Bear, Cat, or Travel Form. Only active outdoors.",
+      "id": 23218,
+      "ko": "곰, 표범, 날쌘 동물 변신 시 이동 속도가 15%만큼 증가합니다. 야외에서만 효과가 있습니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23218?locale=1"
+    },
+    {
+      "en": "Increases your movement speed by 15% while in Bear, Cat, or Travel Form. Only active outdoors.",
+      "id": 23218,
+      "ko": "곰, 표범, 날쌘 동물 변신 시 이동 속도가 15%만큼 증가합니다. 야외에서만 효과가 있습니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23218?locale=1"
+    },
+    {
+      "en": "Increases your movement speed by 15% while in Bear, Cat, or Travel Form. Only active outdoors.",
+      "id": 23218,
+      "ko": "곰, 표범, 날쌘 동물 변신 시 이동 속도가 15%만큼 증가합니다. 야외에서만 효과가 있습니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23218?locale=1"
+    },
+    {
+      "en": "Increases your movement speed by 15% while in Bear, Cat, or Travel Form. Only active outdoors.",
+      "id": 23218,
+      "ko": "곰, 표범, 날쌘 동물 변신 시 이동 속도가 15%만큼 증가합니다. 야외에서만 효과가 있습니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23218?locale=1"
+    },
+    {
+      "en": "Increases your movement speed by 15% while in Bear, Cat, or Travel Form. Only active outdoors.",
+      "id": 23218,
+      "ko": "곰, 표범, 날쌘 동물 변신 시 이동 속도가 15%만큼 증가합니다. 야외에서만 효과가 있습니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23218?locale=1"
+    },
+    {
+      "en": "Increases your movement speed by 15% while in Bear, Cat, or Travel Form. Only active outdoors.",
+      "id": 23218,
+      "ko": "곰, 표범, 날쌘 동물 변신 시 이동 속도가 15%만큼 증가합니다. 야외에서만 효과가 있습니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23218?locale=1"
+    },
+    {
+      "en": "Increases your movement speed by 15% while in Bear, Cat, or Travel Form. Only active outdoors.",
+      "id": 23218,
+      "ko": "곰, 표범, 날쌘 동물 변신 시 이동 속도가 15%만큼 증가합니다. 야외에서만 효과가 있습니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23218?locale=1"
+    },
+    {
+      "en": "Increases your movement speed by 15% while in Bear, Cat, or Travel Form. Only active outdoors.",
+      "id": 23218,
+      "ko": "곰, 표범, 날쌘 동물 변신 시 이동 속도가 15%만큼 증가합니다. 야외에서만 효과가 있습니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23218?locale=1"
+    },
+    {
+      "en": "Increases your movement speed by 15% while in Bear, Cat, or Travel Form. Only active outdoors.",
+      "id": 23218,
+      "ko": "곰, 표범, 날쌘 동물 변신 시 이동 속도가 15%만큼 증가합니다. 야외에서만 효과가 있습니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23218?locale=1"
+    },
+    {
+      "en": "Increases your movement speed by 15% while in Bear, Cat, or Travel Form. Only active outdoors.",
+      "id": 23218,
+      "ko": "곰, 표범, 날쌘 동물 변신 시 이동 속도가 15%만큼 증가합니다. 야외에서만 효과가 있습니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23218?locale=1"
+    },
+    {
+      "en": "While equipped, the wearer suffers less damage from falls.",
+      "id": 23409,
+      "ko": "착용 중에는 낙하로 인한 피해가 감소합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23409?locale=1"
+    },
+    {
+      "en": "Safely transport yourself to Gadgetzan in Tanaris! Emphasis on Safe! Yup, nothing bad could ever happen while using this device!",
+      "id": 23453,
+      "ko": "타나리스 사막의 가젯잔으로 순간이동합니다. 안전이 보장된 제품입니다. 절대로 문제가 일어나지 않으니 안심하고 사용하시기 바랍니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23453?locale=1"
+    },
+    {
+      "en": "Stuns target for 1s.",
+      "id": 23454,
+      "ko": "1초 동안 대상을 기절시킵니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23454?locale=1"
+    },
+    {
+      "en": "Removes 1 Bleed effect. While in or on Water, removes all Bleed, Disease, and Poison effects.",
+      "id": 23595,
+      "ko": "1의 출혈 효과를 제거합니다. 물 속 또는 물 위에 있을 때 모든 출혈, 질병, 독 효과를 제거합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23595?locale=1"
+    },
+    {
+      "en": "Reduce your threat to the current target making them less likely to attack you.",
+      "id": 23604,
+      "ko": "위협 수준을 감소시켜 적에게 공격받을 확률을 감소시킵니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23604?locale=1"
+    },
+    {
+      "en": "Gives the wearer a 10% chance of being able to resurrect with 20% health and mana.",
+      "id": 23701,
+      "ko": "사망 시 10%의 확률로 20%의 생명력과 마나를 지닌 채로 부활합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23701?locale=1"
+    },
+    {
+      "en": "Run speed increased slightly.",
+      "id": 23990,
+      "ko": "달리기 속도가 약간 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23990?locale=1"
+    },
+    {
+      "en": "Run speed increased slightly.",
+      "id": 23990,
+      "ko": "달리기 속도가 약간 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23990?locale=1"
+    },
+    {
+      "en": "Run speed increased slightly.",
+      "id": 23990,
+      "ko": "달리기 속도가 약간 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23990?locale=1"
+    },
+    {
+      "en": "Run speed increased slightly.",
+      "id": 23990,
+      "ko": "달리기 속도가 약간 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23990?locale=1"
+    },
+    {
+      "en": "Run speed increased slightly.",
+      "id": 23990,
+      "ko": "달리기 속도가 약간 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23990?locale=1"
+    },
+    {
+      "en": "Run speed increased slightly.",
+      "id": 23990,
+      "ko": "달리기 속도가 약간 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23990?locale=1"
+    },
+    {
+      "en": "Run speed increased slightly.",
+      "id": 23990,
+      "ko": "달리기 속도가 약간 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23990?locale=1"
+    },
+    {
+      "en": "Run speed increased slightly.",
+      "id": 23990,
+      "ko": "달리기 속도가 약간 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23990?locale=1"
+    },
+    {
+      "en": "Run speed increased slightly.",
+      "id": 23990,
+      "ko": "달리기 속도가 약간 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23990?locale=1"
+    },
+    {
+      "en": "Run speed increased slightly.",
+      "id": 23990,
+      "ko": "달리기 속도가 약간 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23990?locale=1"
+    },
+    {
+      "en": "Run speed increased slightly.",
+      "id": 23990,
+      "ko": "달리기 속도가 약간 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23990?locale=1"
+    },
+    {
+      "en": "Run speed increased slightly.",
+      "id": 23990,
+      "ko": "달리기 속도가 약간 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23990?locale=1"
+    },
+    {
+      "en": "Run speed increased slightly.",
+      "id": 23990,
+      "ko": "달리기 속도가 약간 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23990?locale=1"
+    },
+    {
+      "en": "Run speed increased slightly.",
+      "id": 23990,
+      "ko": "달리기 속도가 약간 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23990?locale=1"
+    },
+    {
+      "en": "Run speed increased slightly.",
+      "id": 23990,
+      "ko": "달리기 속도가 약간 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23990?locale=1"
+    },
+    {
+      "en": "Run speed increased slightly.",
+      "id": 23990,
+      "ko": "달리기 속도가 약간 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23990?locale=1"
+    },
+    {
+      "en": "Run speed increased slightly.",
+      "id": 23990,
+      "ko": "달리기 속도가 약간 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23990?locale=1"
+    },
+    {
+      "en": "Run speed increased slightly.",
+      "id": 23990,
+      "ko": "달리기 속도가 약간 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23990?locale=1"
+    },
+    {
+      "en": "Run speed increased slightly.",
+      "id": 23990,
+      "ko": "달리기 속도가 약간 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23990?locale=1"
+    },
+    {
+      "en": "Run speed increased slightly.",
+      "id": 23990,
+      "ko": "달리기 속도가 약간 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23990?locale=1"
+    },
+    {
+      "en": "Run speed increased slightly.",
+      "id": 23990,
+      "ko": "달리기 속도가 약간 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23990?locale=1"
+    },
+    {
+      "en": "Run speed increased slightly.",
+      "id": 23990,
+      "ko": "달리기 속도가 약간 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23990?locale=1"
+    },
+    {
+      "en": "Run speed increased slightly.",
+      "id": 23990,
+      "ko": "달리기 속도가 약간 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23990?locale=1"
+    },
+    {
+      "en": "Run speed increased slightly.",
+      "id": 23990,
+      "ko": "달리기 속도가 약간 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23990?locale=1"
+    },
+    {
+      "en": "Run speed increased slightly.",
+      "id": 23990,
+      "ko": "달리기 속도가 약간 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23990?locale=1"
+    },
+    {
+      "en": "Run speed increased slightly.",
+      "id": 23990,
+      "ko": "달리기 속도가 약간 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23990?locale=1"
+    },
+    {
+      "en": "Run speed increased slightly.",
+      "id": 23990,
+      "ko": "달리기 속도가 약간 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23990?locale=1"
+    },
+    {
+      "en": "Run speed increased slightly.",
+      "id": 23990,
+      "ko": "달리기 속도가 약간 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23990?locale=1"
+    },
+    {
+      "en": "Run speed increased slightly.",
+      "id": 23990,
+      "ko": "달리기 속도가 약간 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23990?locale=1"
+    },
+    {
+      "en": "Run speed increased slightly.",
+      "id": 23990,
+      "ko": "달리기 속도가 약간 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23990?locale=1"
+    },
+    {
+      "en": "Run speed increased slightly.",
+      "id": 23990,
+      "ko": "달리기 속도가 약간 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23990?locale=1"
+    },
+    {
+      "en": "Run speed increased slightly.",
+      "id": 23990,
+      "ko": "달리기 속도가 약간 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23990?locale=1"
+    },
+    {
+      "en": "Run speed increased slightly.",
+      "id": 23990,
+      "ko": "달리기 속도가 약간 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23990?locale=1"
+    },
+    {
+      "en": "Run speed increased slightly.",
+      "id": 23990,
+      "ko": "달리기 속도가 약간 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23990?locale=1"
+    },
+    {
+      "en": "Run speed increased slightly.",
+      "id": 23990,
+      "ko": "달리기 속도가 약간 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23990?locale=1"
+    },
+    {
+      "en": "Run speed increased slightly.",
+      "id": 23990,
+      "ko": "달리기 속도가 약간 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23990?locale=1"
+    },
+    {
+      "en": "Run speed increased slightly.",
+      "id": 23990,
+      "ko": "달리기 속도가 약간 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23990?locale=1"
+    },
+    {
+      "en": "Run speed increased slightly.",
+      "id": 23990,
+      "ko": "달리기 속도가 약간 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23990?locale=1"
+    },
+    {
+      "en": "Run speed increased slightly.",
+      "id": 23990,
+      "ko": "달리기 속도가 약간 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23990?locale=1"
+    },
+    {
+      "en": "Run speed increased slightly.",
+      "id": 23990,
+      "ko": "달리기 속도가 약간 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23990?locale=1"
+    },
+    {
+      "en": "Run speed increased slightly.",
+      "id": 23990,
+      "ko": "달리기 속도가 약간 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23990?locale=1"
+    },
+    {
+      "en": "Run speed increased slightly.",
+      "id": 23990,
+      "ko": "달리기 속도가 약간 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23990?locale=1"
+    },
+    {
+      "en": "Run speed increased slightly.",
+      "id": 23990,
+      "ko": "달리기 속도가 약간 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23990?locale=1"
+    },
+    {
+      "en": "Run speed increased slightly.",
+      "id": 23990,
+      "ko": "달리기 속도가 약간 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23990?locale=1"
+    },
+    {
+      "en": "Run speed increased slightly.",
+      "id": 23990,
+      "ko": "달리기 속도가 약간 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23990?locale=1"
+    },
+    {
+      "en": "Run speed increased slightly.",
+      "id": 23990,
+      "ko": "달리기 속도가 약간 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23990?locale=1"
+    },
+    {
+      "en": "Run speed increased slightly.",
+      "id": 23990,
+      "ko": "달리기 속도가 약간 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23990?locale=1"
+    },
+    {
+      "en": "Run speed increased slightly.",
+      "id": 23990,
+      "ko": "달리기 속도가 약간 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23990?locale=1"
+    },
+    {
+      "en": "Run speed increased slightly.",
+      "id": 23990,
+      "ko": "달리기 속도가 약간 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23990?locale=1"
+    },
+    {
+      "en": "Run speed increased slightly.",
+      "id": 23990,
+      "ko": "달리기 속도가 약간 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23990?locale=1"
+    },
+    {
+      "en": "Run speed increased slightly.",
+      "id": 23990,
+      "ko": "달리기 속도가 약간 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23990?locale=1"
+    },
+    {
+      "en": "Run speed increased slightly.",
+      "id": 23990,
+      "ko": "달리기 속도가 약간 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23990?locale=1"
+    },
+    {
+      "en": "Run speed increased slightly.",
+      "id": 23990,
+      "ko": "달리기 속도가 약간 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23990?locale=1"
+    },
+    {
+      "en": "Run speed increased slightly.",
+      "id": 23990,
+      "ko": "달리기 속도가 약간 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23990?locale=1"
+    },
+    {
+      "en": "Run speed increased slightly.",
+      "id": 23990,
+      "ko": "달리기 속도가 약간 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23990?locale=1"
+    },
+    {
+      "en": "Run speed increased slightly.",
+      "id": 23990,
+      "ko": "달리기 속도가 약간 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23990?locale=1"
+    },
+    {
+      "en": "Minor increase to running and swimming speed. Does not stack with similar effects.",
+      "id": 24090,
+      "ko": "이동 및 수영 속도가 약간 증가합니다. 유사한 효과와 중복 적용되지 않습니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/24090?locale=1"
+    },
+    {
+      "en": "Minor increase to running and swimming speed. Does not stack with similar effects.",
+      "id": 24090,
+      "ko": "이동 및 수영 속도가 약간 증가합니다. 유사한 효과와 중복 적용되지 않습니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/24090?locale=1"
+    },
+    {
+      "en": "Increases the amount of damage absorbed by Power Word: Shield by 35.",
+      "id": 24191,
+      "ko": "신의 권능: 보호막 연마가 흡수하는 피해가 35만큼 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/24191?locale=1"
+    },
+    {
+      "en": "Reduces the Mana cost of your next Revive Pet cast within 30s by 100%.",
+      "id": 24353,
+      "ko": "30초 안에 시전하는 다음 야수 되살리기의 마나 소모량이 100%만큼 감소합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/24353?locale=1"
+    },
+    {
+      "en": "Refreshes the cooldown of Fire Ward and causes Fire damage absorbed by it to increase the damage of your next Fire Blast cast within 1min by 50% of the damage absorbed.",
+      "id": 24389,
+      "ko": "화염계 수호의 재사용 대기시간을 초기화합니다. 1분 안에 시전하는 다음 화염 작렬로 입히는 피해가 화염계 수호가 흡수한 화염 피해의 50%만큼 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/24389?locale=1"
+    },
+    {
+      "en": "Your Frostbolt spells have a 6% chance to restore 50 mana when cast.",
+      "id": 24392,
+      "ko": "얼음 화살 시전 시 6%의 확률로 50의 마나를 회복합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/24392?locale=1"
+    },
+    {
+      "en": "Reduces the cooldown of Counterspell by 2.0 sec.",
+      "id": 24429,
+      "ko": "마법 차단의 재사용 대기시간이 2초만큼 단축됩니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/24429?locale=1"
+    },
+    {
+      "en": "Increases the radius of Rain of Fire and Hellfire by 1 yard.",
+      "id": 24430,
+      "ko": "불의 비와 지옥의 불길의 범위가 1미터만큼 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/24430?locale=1"
+    },
+    {
+      "en": "Decreases the cooldown of Feign Death by 2.0 sec.",
+      "id": 24432,
+      "ko": "죽은척하기의 재사용 대기시간이 2초만큼 단축됩니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/24432?locale=1"
+    },
+    {
+      "en": "Decreases the mana cost of Arcane Intellect and Arcane Brilliance by 5%.",
+      "id": 24489,
+      "ko": "신비한 지능과 신비한 총명함에 소비되는 마나가 5%만큼 감소합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/24489?locale=1"
+    },
+    {
+      "en": "Bestows the wearer with the evil aura of a Twilight's Hammer cultist.",
+      "id": 24746,
+      "ko": "착용자에게 황혼의 망치단 신도의 악의 기운을 부여합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/24746?locale=1"
+    },
+    {
+      "en": "Casts your Summon Voidwalker spell with no mana or Soul Shard requirements.",
+      "id": 25112,
+      "ko": "마나나 영혼의 조각을 사용하지 않고 공허방랑자를 소환합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/25112?locale=1"
+    },
+    {
+      "en": "Absorbs 308 physical damage. Lasts 15s.",
+      "id": 25750,
+      "ko": "308의 물리 피해를 흡수합니다. 15초 동안 지속됩니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/25750?locale=1"
+    },
+    {
+      "en": "Absorbs 308 physical damage. Lasts 15s.",
+      "id": 25750,
+      "ko": "308의 물리 피해를 흡수합니다. 15초 동안 지속됩니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/25750?locale=1"
+    },
+    {
+      "en": "Reduces your threat to enemy targets within 30 yards, making them less likely to attack you.",
+      "id": 25892,
+      "ko": "30미터 반경 내에 있는 적의 위협 수준을 감소시켜 자신을 공격할 확률을 낮춥니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/25892?locale=1"
+    },
+    {
+      "en": "Calls forth a Timbermaw Ancestor to fight at your side and heal you for 20s.",
+      "id": 26066,
+      "ko": "20초 동안 나무구렁 수호자를 불러내 자신을 보호하고 치유하도록 만듭니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/26066?locale=1"
+    },
+    {
+      "en": "Disorients the target, causing it to wander aimlessly for up to 3s.",
+      "id": 26108,
+      "ko": "대상을 방향 감각을 상실하게 만들어 최대 3초 동안 방황하게 만듭니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/26108?locale=1"
+    },
+    {
+      "en": "Your Blizzard spell has a 30% chance to be uninterruptible.",
+      "id": 26127,
+      "ko": "눈보라 시전 시 30%의 확률로 피해에 의해 주문 시전이 방해받지 않습니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/26127?locale=1"
+    },
+    {
+      "en": "20% chance that your heals on others will also heal you 10% of the amount healed.",
+      "id": 26169,
+      "ko": "다른 플레이어를 치유했을 때 20%의 확률로 치유한 생명력의 10%만큼 자신의 생명력이 회복됩니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/26169?locale=1"
+    },
+    {
+      "en": "Summons a Vanquished Tentacle to your aid for 30s.",
+      "id": 26391,
+      "ko": "촉수를 소환하여 30초 동안 전투를 도와주도록 만듭니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/26391?locale=1"
+    },
+    {
+      "en": "Your magical heals provide the target with a shield that absorbs damage equal to 15% of the amount healed for 30s.",
+      "id": 26467,
+      "ko": "치유 주문 사용 시 대상에게 30초 동안 치유량의 15%의 피해를 흡수하는 보호막을 걸어줍니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/26467?locale=1"
+    },
+    {
+      "en": "Increases your pet's armor by 10%.",
+      "id": 27225,
+      "ko": "소환수의 방어도가 10%만큼 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/27225?locale=1"
+    },
+    {
+      "en": "Reduces the hit chance of Silence and Interrupt effects against you by 10%.",
+      "id": 27733,
+      "ko": "자신에게 걸리는 침묵 및 주문 방해 효과의 적중률이 10%만큼 감소합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/27733?locale=1"
+    },
+    {
+      "en": "When struck in combat has a 2% chance of shielding the wearer in a protective shield which will absorb 488 damage. Can only occur once every 60 sec.",
+      "id": 27778,
+      "ko": "전투 중 공격을 받으면 2%의 확률로 착용자를 보호막으로 감싸 488의 피해를 흡수하도록 만듭니다. 60초에 한 번씩만 발동합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/27778?locale=1"
+    },
+    {
+      "en": "When struck in combat has a 2% chance of shielding the wearer in a protective shield which will absorb 488 damage. Can only occur once every 60 sec.",
+      "id": 27778,
+      "ko": "전투 중 공격을 받으면 2%의 확률로 착용자를 보호막으로 감싸 488의 피해를 흡수하도록 만듭니다. 60초에 한 번씩만 발동합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/27778?locale=1"
+    },
+    {
+      "en": "When struck in combat has a 2% chance of causing the attacker to flee in terror for 2s. Can only occur once every 60 sec.",
+      "id": 27780,
+      "ko": "전투 중 공격을 받으면 2%의 확률로 공격자를 2초 동안 공포에 질려 도망가게 만듭니다. 60초에 한 번씩만 발동합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/27780?locale=1"
+    },
+    {
+      "en": "When struck in combat has a 2% chance of causing the attacker to flee in terror for 2s. Can only occur once every 60 sec.",
+      "id": 27780,
+      "ko": "전투 중 공격을 받으면 2%의 확률로 공격자를 2초 동안 공포에 질려 도망가게 만듭니다. 60초에 한 번씩만 발동합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/27780?locale=1"
+    },
+    {
+      "en": "Reduces the Mana cost of Riptide by 5%.",
+      "id": 27797,
+      "ko": "성난 해일의 마나 소모량이 5%만큼 감소합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/27797?locale=1"
+    },
+    {
+      "en": "Reduces the mana cost of your Cleanse spell by 25.",
+      "id": 27847,
+      "ko": "정화 주문에 소비되는 마나가 25만큼 감소합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/27847?locale=1"
+    },
+    {
+      "en": "Increases the duration of your Seal spells by 4 sec.",
+      "id": 27848,
+      "ko": "문장 주문의 지속시간이 4초만큼 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/27848?locale=1"
+    },
+    {
+      "en": "Reduces the Mana cost of Purify and Cleanse by 10%.",
+      "id": 27850,
+      "ko": "순화 및 정화 주문의 마나 소모량이 10%만큼 감소합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/27850?locale=1"
+    },
+    {
+      "en": "Increases the initial healing of Regrowth by 5% when cast on a target affected by your Rejuvenation.",
+      "id": 27853,
+      "ko": "자신의 회복에 영향을 받는 대상에게 재생 시전 시 재생의 최초 치유량이 5%만큼 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/27853?locale=1"
+    },
+    {
+      "en": "Increases healing done by Lesser Healing Wave by up to 80.",
+      "id": 27855,
+      "ko": "하급 치유의 물결에 의한 치유량이 최대 80까지 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/27855?locale=1"
+    },
+    {
+      "en": "When struck in combat has a 2% chance of freezing the attacker in place for 3s. Can only occur once every 60 sec.",
+      "id": 27867,
+      "ko": "전투 중 공격을 받으면 2%의 확률로 공격자를 3초 동안 얼어붙게 만듭니다. 60초에 한 번씩만 발동합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/27867?locale=1"
+    },
+    {
+      "en": "When struck in combat has a 2% chance of freezing the attacker in place for 3s. Can only occur once every 60 sec.",
+      "id": 27867,
+      "ko": "전투 중 공격을 받으면 2%의 확률로 공격자를 3초 동안 얼어붙게 만듭니다. 60초에 한 번씩만 발동합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/27867?locale=1"
+    },
+    {
+      "en": "Your Rejuvenation ticks have a chance to restore 60 mana, 8 energy, or 2 rage to your target.",
+      "id": 28716,
+      "ko": "회복 사용 시 일정 확률로 회복의 주기마다 대상의 마나가 60만큼, 기력이 8만큼, 분노가 2만큼 회복됩니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/28716?locale=1"
+    },
+    {
+      "en": "On Healing Touch critical hits, you regain 30% of the mana cost of the spell.",
+      "id": 28719,
+      "ko": "치유의 손길이 극대화 효과를 발휘할 시 주문에 소비된 마나의 30%만큼을 회복합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/28719?locale=1"
+    },
+    {
+      "en": "Your initial cast and Regrowth ticks will increase the maximum health of your target by up to 50, stacking up to 7 times.",
+      "id": 28744,
+      "ko": "재생을 처음 시전할 때와 재생의 각 주기마다 대상의 최대 생명력을 50까지 증가시킵니다. 효과는 7번까지 중복될 수 있습니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/28744?locale=1"
+    },
+    {
+      "en": "Gives your Mage Armor a chance when struck by a harmful spell to increase resistance against that school of magic by 35 for 30s.",
+      "id": 28764,
+      "ko": "마법사 갑옷이 활성화된 상태에서 해로운 주문에 의해 적중당했을 때 일정 확률로 30초 동안 같은 계열의 주문에 대한 저항력이 35만큼 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/28764?locale=1"
+    },
+    {
+      "en": "Increases the amount healed by your Judgement of Light by 20.",
+      "id": 28775,
+      "ko": "빛의 심판으로 회복되는 생명력이 20만큼 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/28775?locale=1"
+    },
+    {
+      "en": "Your Cleanse spell also heals the target for 200.",
+      "id": 28787,
+      "ko": "정화 주문 사용 시 대상의 생명력을 200만큼 회복시킵니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/28787?locale=1"
+    },
+    {
+      "en": "Your Flash of Light and Holy Light spells have a chance to imbue your target with Holy Power.",
+      "id": 28789,
+      "ko": "빛의 섬광 및 성스러운 빛 사용 시 일정 확률로 대상에게 신성한 힘을 부여합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/28789?locale=1"
+    },
+    {
+      "en": "On Greater Heal critical hits, your target will gain Armor of Faith, absorbing up to 500 damage.",
+      "id": 28809,
+      "ko": "상급 치유가 극대화 효과를 발휘할 시 대상은 신념의 갑옷의 보호를 받습니다. 이 갑옷은 500의 피해를 흡수합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/28809?locale=1"
+    },
+    {
+      "en": "Your normal melee swings have a chance to Invigorate you, healing you for 100.",
+      "id": 28816,
+      "ko": "근접 공격 시 일정 확률로 100의 생명력을 회복합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/28816?locale=1"
+    },
+    {
+      "en": "Your Healing Wave and Lesser Healing Wave spells have a chance to imbue your target with Totemic Power.",
+      "id": 28823,
+      "ko": "치유의 물결 및 하급 치유의 물결 사용 시 일정 확률로 대상에게 토템신앙의 힘을 부여합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/28823?locale=1"
+    },
+    {
+      "en": "Reduces health cost of your Life Tap by 12%.",
+      "id": 28830,
+      "ko": "생명력 전환에 소비되는 생명력이 12%만큼 감소합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/28830?locale=1"
+    },
+    {
+      "en": "Your Shadow Bolts now have a chance to heal you for 300.",
+      "id": 28831,
+      "ko": "어둠의 화살 사용 시 일정 확률로 300의 생명력을 회복합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/28831?locale=1"
+    },
+    {
+      "en": "Increases the maximum number of charges on your Water Shield by 1.",
+      "id": 28856,
+      "ko": "물의 보호막의 최대 충전 횟수가 1만큼 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/28856?locale=1"
+    },
+    {
+      "en": "Fires a Shadow Shot at the target for 26 Shadow damage.",
+      "id": 29641,
+      "ko": "대상에게 어둠의 화살을 발사하여 26의 암흑 피해를 입힙니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/29641?locale=1"
+    },
+    {
+      "en": "Strike your ranged target with a Quill Shot for 33 Nature damage.",
+      "id": 29646,
+      "ko": "원거리 공격 시 대상에게 가시 화살을 날려 33의 자연 피해를 입힙니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/29646?locale=1"
+    },
+    {
+      "en": "Venom Shot the target for 28 Nature damage.",
+      "id": 29653,
+      "ko": "대상에게 맹독 화살을 날려 28의 자연 피해를 입힙니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/29653?locale=1"
+    },
+    {
+      "en": "Prevents an attack that would otherwise kill you. Triggering this effect also grants you 3s of damage immunity and shatters the phylactery.",
+      "id": 370391,
+      "ko": "죽을 수도 있는 공격을 피합니다. 이 효과가 발동되면 3초의 피해 면역 효과를 얻으며 성물함을 파괴합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/370391?locale=1"
+    },
+    {
+      "en": "Reduces the cooldown of Grounding Totem by 1 sec.",
+      "id": 1249011,
+      "ko": "마법흡수 토템의 재사용 대기시간이 1초만큼 감소합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1249011?locale=1"
+    },
+    {
+      "en": "Rips the dimensional walls asunder and transports you to Kaylaena's Workshop on Mount Hyjal. Technical problems have a high chance to occur with this mad combination of goblin and gnomish engineering.",
+      "id": 1269339,
+      "ko": "차원의 벽을 찢고 하이잘 산에 있는 케이레나의 작업장으로 이동합니다. 고블린과 노움 기계공학이 광기 어린 방식으로 결합된 장치인 터라, 기술적인 문제가 발생할 확률이 높습니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1269339?locale=1"
+    },
+    {
+      "en": "Turns the target into a chicken for 15s. Well, that is assuming the transmogrification polarity has not been reversed...",
+      "id": 1270941,
+      "ko": "15초 동안 대상을 닭으로 변신시킵니다. 변이 과정이 역전되는 일은 아직까지는 발생하지 않았습니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1270941?locale=1"
+    },
+    {
+      "en": "Sear the target with a vortex of blazing wind, dealing 49 Holystorm damage. Deals 3 times as much damage to Wolves and Worgen.",
+      "id": 1282503,
+      "ko": "타오르는 바람의 소용돌이로 대상을 불태워 49의 신성폭풍 피해를 입힙니다. 늑대와 늑대인간에게는 3배의 피해를 입힙니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1282503?locale=1"
+    },
+    {
+      "en": "Increases running and swimming speed by 5%.",
+      "id": 1284734,
+      "ko": "달리기 속도와 수영 속도가 5%만큼 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1284734?locale=1"
+    },
+    {
+      "en": "Each of your heal over time effects on the target reduces the remaining cooldown on Swiftmend by 1 sec when you cast it.",
+      "id": 1291075,
+      "ko": "신속한 치유 시전 시 대상에게 부여된 자신의 지속 치유 효과 하나당 신속한 치유의 남은 재사용 대기시간이 1초만큼 감소합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1291075?locale=1"
+    },
+    {
+      "en": "Wounds the target for 14 Physical damage.",
+      "id": 1291551,
+      "ko": "상처를 내 14의 물리 피해를 입힙니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1291551?locale=1"
+    },
+    {
+      "en": "When struck in combat, inflicts 1 Nature damage to the attacker.",
+      "id": 1291698,
+      "ko": "가격 당했을 때 공격자에게 1의 자연 피해를 입힙니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1291698?locale=1"
+    },
+    {
+      "en": "Swim speed increased by 33%.",
+      "id": 1291749,
+      "ko": "수영 속도가 33%만큼 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1291749?locale=1"
+    },
+    {
+      "en": "Escape all immobilizing effects.",
+      "id": 1291758,
+      "ko": "모든 이동 불가 효과에서 벗어납니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1291758?locale=1"
+    },
+    {
+      "en": "Taking damage while at or below 25% health causes you to restore 100 health and mana over 5s. This effect can only trigger once every 5 min.",
+      "id": 1291796,
+      "ko": "생명력이 25% 이하일 때 피해를 받으면 5초에 걸쳐 생명력과 마나를 100만큼 회복합니다. 이 효과는 5분에 한 번씩만 발동합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1291796?locale=1"
+    },
+    {
+      "en": "Grants your melee attacks a chance to inflict Dream Venom, stunning the target for 1s.",
+      "id": 1291807,
+      "ko": "근접 공격 시 일정 확률로 꿈의 맹독을 주입해 대상을 1초 동안 기절시킵니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1291807?locale=1"
+    },
+    {
+      "en": "After entering combat, reduce the next instance of Physical damage taken within 20s by 15.",
+      "id": 1291908,
+      "ko": "전투가 시작된 후 20초 안에 받는 다음 물리 피해가 15만큼 감소합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1291908?locale=1"
+    },
+    {
+      "en": "Reduces the crafting time of Smelt Copper, Smelt Tin, Smelt Bronze, and Smelt Silver by 25%.",
+      "id": 1291915,
+      "ko": "구리 제련, 주석 제련, 청동 제련, 은 제련의 제작 시간이 25%만큼 감소합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1291915?locale=1"
+    },
+    {
+      "en": "Increases the chance your Pick Pocket and Distract abilities are successful by 1%",
+      "id": 1291987,
+      "ko": "훔치기 및 혼란 능력이 성공할 확률이 1%만큼 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1291987?locale=1"
+    },
+    {
+      "en": "Tenderize the target, increasing physical damage taken by 1 for 1min.",
+      "id": 1292008,
+      "ko": "대상을 연하게 만들어 1분 동안 받는 물리 피해를 1만큼 증가시킵니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1292008?locale=1"
+    },
+    {
+      "en": "Movement speed increased by 2% in Elwynn Forest, Westfall, Redridge Mountains, and the Deadmines.",
+      "id": 1292011,
+      "ko": "엘윈 숲, 서부 몰락지대, 붉은마루 산맥, 죽음의 폐광에서 이동 속도가 2%만큼 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1292011?locale=1"
+    },
+    {
+      "en": "Deals 6 Physical damage every time you block.",
+      "id": 1292039,
+      "ko": "방패 막기에 성공할 때마다 6의 물리 피해를 입힙니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1292039?locale=1"
+    },
+    {
+      "en": "Increases movement speed by 2% in Tirisfal Glades, Silverpine Forest, and Shadowfang Keep.",
+      "id": 1292121,
+      "ko": "티리스팔 숲, 은빛소나무 숲, 그림자송곳니 성채에서 이동 속도가 2%만큼 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1292121?locale=1"
+    },
+    {
+      "en": "Reduces damage from falling.",
+      "id": 1292150,
+      "ko": "낙하 피해가 감소합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1292150?locale=1"
+    },
+    {
+      "en": "Reduces damage from falling.",
+      "id": 1292150,
+      "ko": "낙하 피해가 감소합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1292150?locale=1"
+    },
+    {
+      "en": "Blasts a target for 42 Fire damage.",
+      "id": 1292152,
+      "ko": "적을 강타하여 42의 화염 피해를 입힙니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1292152?locale=1"
+    },
+    {
+      "en": "Sends a shadowy bolt at the enemy causing 70 Shadow damage.",
+      "id": 1292155,
+      "ko": "적에게 어둠의 화살을 발사하여 70의 암흑 피해를 입힙니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1292155?locale=1"
+    },
+    {
+      "en": "Sends a shadowy bolt at the enemy causing 42 Shadow damage.",
+      "id": 1292158,
+      "ko": "적에게 어둠의 화살을 발사하여 42의 암흑 피해를 입힙니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1292158?locale=1"
+    },
+    {
+      "en": "Sends a shadowy bolt at the enemy causing 42 Shadow damage.",
+      "id": 1292158,
+      "ko": "적에게 어둠의 화살을 발사하여 42의 암흑 피해를 입힙니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1292158?locale=1"
+    },
+    {
+      "en": "When struck in combat inflicts 2 Shadow damage to the attacker.",
+      "id": 1292160,
+      "ko": "전투 중 공격을 받으면 공격자에게 2의 암흑 피해를 입힙니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1292160?locale=1"
+    },
+    {
+      "en": "Stuns target Worgen for 4s.",
+      "id": 1292252,
+      "ko": "대상 늑대인간을 4초 동안 기절시킵니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1292252?locale=1"
+    },
+    {
+      "en": "Reduces the duration of all movement impairing effects on you by 10%.",
+      "id": 1292546,
+      "ko": "자신에게 걸리는 모든 이동 방해 효과의 지속시간이 10%만큼 감소합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1292546?locale=1"
+    },
+    {
+      "en": "Wounds the target for 70 Physical damage.",
+      "id": 1292573,
+      "ko": "상처를 내 70의 물리 피해를 입힙니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1292573?locale=1"
+    },
+    {
+      "en": "Increases movement speed by 2% in Duskwood.",
+      "id": 1292575,
+      "ko": "그늘숲에서 이동 속도가 2%만큼 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1292575?locale=1"
+    },
+    {
+      "en": "Lockpicking +4.",
+      "id": 1292581,
+      "ko": "자물쇠 따기가 4만큼 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1292581?locale=1"
+    },
+    {
+      "en": "Grants 6 health and 2 mana every 5 sec for 15s when one of your spells is resisted.",
+      "id": 1292598,
+      "ko": "적이 자신의 주문에 저항하면 15초 동안 5초마다 6의 생명력과 2의 마나를 회복합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1292598?locale=1"
+    },
+    {
+      "en": "Inflict 42 Fire and 14 Frost damage, slow the target by 50% for 5s, reduce armor by 50, and inflict 7 Nature damage every 3.0 sec for 12s.",
+      "id": 1292657,
+      "ko": "대상에게 42의 화염 피해와 14의 냉기 피해를 입히고, 5초 동안 이동 속도를 50%만큼, 방어도를 50만큼 감소시키고, 12초 동안 3초마다 7의 자연 피해를 입힙니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1292657?locale=1"
+    },
+    {
+      "en": "When struck in combat, inflicts 2 Nature damage to the attacker.",
+      "id": 1292670,
+      "ko": "가격 당했을 때 공격자에게 2의 자연 피해를 입힙니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1292670?locale=1"
+    },
+    {
+      "en": "Blasts a target for 70 Nature damage.",
+      "id": 1292679,
+      "ko": "적을 강타하여 70의 자연 피해를 입힙니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1292679?locale=1"
+    },
+    {
+      "en": "Increases all threat generated by 1%.",
+      "id": 1292683,
+      "ko": "모든 위협 수준 생성량이 1%만큼 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1292683?locale=1"
+    },
+    {
+      "en": "Spell Damage received is reduced by 5.",
+      "id": 1292692,
+      "ko": "받는 주문 피해가 5만큼 감소합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1292692?locale=1"
+    },
+    {
+      "en": "When struck in combat, drain 2 mana from the attacker.",
+      "id": 1292706,
+      "ko": "전투 중 공격을 받으면 공격자의 마나를 2만큼 흡수합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1292706?locale=1"
+    },
+    {
+      "en": "Dying inflicts 420 Holy damage to all enemies within 15 yds.",
+      "id": 1292746,
+      "ko": "사망 시 15미터 내의 모든 적에게 420의 신성 피해를 입힙니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1292746?locale=1"
+    },
+    {
+      "en": "Fire damage taken increased by 10%.",
+      "id": 1293003,
+      "ko": "받는 화염 피해 10%만큼 증가",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1293003?locale=1"
+    },
+    {
+      "en": "Punctures target's armor, lowering it by 100.",
+      "id": 1293005,
+      "ko": "적의 방어구를 관통하여 방어도를 100만큼 감소시킵니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1293005?locale=1"
+    },
+    {
+      "en": "Punctures target's armor, lowering it by 100.",
+      "id": 1293005,
+      "ko": "적의 방어구를 관통하여 방어도를 100만큼 감소시킵니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1293005?locale=1"
+    },
+    {
+      "en": "Hurl spikes at the target, dealing 45 Physical damage and jumping to 1 additional nearby enemy. Each jump reduces the damage by 50%.",
+      "id": 1293183,
+      "ko": "대상에게 가시를 던져 45의 물리 피해를 입히고 주위의 추가 적 1명에게 튕깁니다. 튕길 때마다 입히는 피해가 50%만큼 감소합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1293183?locale=1"
+    },
+    {
+      "en": "Increases movement speed by 3% in The Barrens, Thousand Needles, Razorfen Kraul, and Razorfen Downs.",
+      "id": 1293199,
+      "ko": "불모의 땅, 버섯구름 봉우리, 가시덩굴 우리, 가시덩굴 구릉에서 이동 속도가 3%만큼 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1293199?locale=1"
+    },
+    {
+      "en": "Raise the severed head of Roogug, Horrifying and Silencing all Swine within 15 yds for 5s.",
+      "id": 1293306,
+      "ko": "루구그의 잘린 머리를 들어 올려 15미터 내의 모든 돼지를 5초 동안 공포에 질리게 하고 침묵시킵니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1293306?locale=1"
+    },
+    {
+      "en": "Melee attacks with this weapon torture the target, dealing 1 Fire damage and increasing your damage dealt to that target with this effect by 1, stacking up to 10 times.",
+      "id": 1293433,
+      "ko": "이 무기로 근접 공격 시 대상을 고문하여 1의 화염 피해를 입히고, 이 효과가 대상에게 입히는 피해를 1만큼 증가시킵니다. 최대 10번까지 중첩됩니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1293433?locale=1"
+    },
+    {
+      "en": "Discipline the target, dealing 91 Physical damage. Canines and Hyenas are Stunned and sit for 3s.",
+      "id": 1293482,
+      "ko": "대상에게 징벌을 내려 91의 물리 피해를 입힙니다. 갯과 및 하이에나 야수는 3초 동안 기절하여 앉습니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1293482?locale=1"
+    },
+    {
+      "en": "Reduces the cast time of spells and effects that revive targets by 20%.",
+      "id": 1293540,
+      "ko": "대상을 되살리는 주문 및 효과의 시전 시간이 20%만큼 감소합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1293540?locale=1"
+    },
+    {
+      "en": "Gives you a 50% chance to avoid interruption caused by damage while casting Flash Heal.",
+      "id": 1293542,
+      "ko": "순간 치유를 시전할 때 피해로 인한 시전 밀림 효과를 50%의 확률로 방지합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1293542?locale=1"
+    },
+    {
+      "en": "Gives you a 50% chance to avoid interruption caused by damage while casting Flash Heal.",
+      "id": 1293542,
+      "ko": "순간 치유를 시전할 때 피해로 인한 시전 밀림 효과를 50%의 확률로 방지합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1293542?locale=1"
+    },
+    {
+      "en": "Gives you a 50% chance to avoid interruption caused by damage while casting Flash Heal.",
+      "id": 1293542,
+      "ko": "순간 치유를 시전할 때 피해로 인한 시전 밀림 효과를 50%의 확률로 방지합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1293542?locale=1"
+    },
+    {
+      "en": "Gives you a 50% chance to avoid interruption caused by damage while casting Flash Heal.",
+      "id": 1293542,
+      "ko": "순간 치유를 시전할 때 피해로 인한 시전 밀림 효과를 50%의 확률로 방지합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1293542?locale=1"
+    },
+    {
+      "en": "Blasts a target for 63 Frost damage.",
+      "id": 1293653,
+      "ko": "적을 강타하여 63의 냉기 피해를 입힙니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1293653?locale=1"
+    },
+    {
+      "en": "Silences an enemy, preventing it from casting spells for 6s.",
+      "id": 1293654,
+      "ko": "적을 침묵시켜 6초 동안 마법 시전이 불가능하게 만듭니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1293654?locale=1"
+    },
+    {
+      "en": "Silences an enemy, preventing it from casting spells for 6s.",
+      "id": 1293654,
+      "ko": "적을 침묵시켜 6초 동안 마법 시전이 불가능하게 만듭니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1293654?locale=1"
+    },
+    {
+      "en": "Launch a magic severing bolt at the target, dealing 36 Physical damage and interrupting the spell being cast for 5s.",
+      "id": 1293714,
+      "ko": "대상에게 마법을 끊는 화살을 발사해 36의 물리 피해를 입히고 5초 동안 주문 시전을 방해합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1293714?locale=1"
+    },
+    {
+      "en": "Reduces the duration of all movement impairing effects on you by 7%.",
+      "id": 1293819,
+      "ko": "자신에게 걸리는 모든 이동 방해 효과의 지속시간이 7%만큼 감소합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1293819?locale=1"
+    },
+    {
+      "en": "Each swing alternates your attack speed between 100% faster and 50% slower.",
+      "id": 1293881,
+      "ko": "공격할 때마다 공격 속도가 100% 증가한 상태와 50% 감소한 상태를 번갈아 전환합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1293881?locale=1"
+    },
+    {
+      "en": "Restores 320 Mana.",
+      "id": 1294025,
+      "ko": "320의 마나를 회복합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1294025?locale=1"
+    },
+    {
+      "en": "Calls forth a Barkskin Ancestor to fight at your side and heal you for 20s.",
+      "id": 1294063,
+      "ko": "20초 동안 나무껍질 선조를 불러내 전투를 돕고, 시전자를 치유하게 합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1294063?locale=1"
+    },
+    {
+      "en": "Wounds the target causing them to bleed for 77 damage over 7s.",
+      "id": 1294426,
+      "ko": "적에게 깊은 상처를 입혀 출혈을 일으킵니다. 7초에 걸쳐 총 77의 피해를 입힙니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1294426?locale=1"
+    },
+    {
+      "en": "Movement can generate Static Electricity.",
+      "id": 1294477,
+      "ko": "이동 시 일정 확률로 정전기를 생성합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1294477?locale=1"
+    },
+    {
+      "en": "Reduces the duration of all poison effects applied to you by 10%.",
+      "id": 1294777,
+      "ko": "자신에게 걸리는 모든 독 효과의 지속시간이 10%만큼 감소합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1294777?locale=1"
+    },
+    {
+      "en": "Page Everlook Emergency Services for a Parachute-Priest that will assist in healing allies for 15s.",
+      "id": 1295272,
+      "ko": "눈망루 응급 구조대 낙하산 사제를 호출합니다. 낙하산 사제는 15초 동안 아군 치유를 돕습니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1295272?locale=1"
+    },
+    {
+      "en": "Stuns target Undead for 6s.",
+      "id": 1296564,
+      "ko": "대상 언데드를 6초 동안 기절시킵니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1296564?locale=1"
+    },
+    {
+      "en": "Heals the wielder for 182 damage over 14s.",
+      "id": 1297357,
+      "ko": "14초에 걸쳐 착용자의 생명력을 182만큼 회복시킵니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1297357?locale=1"
+    },
+    {
+      "en": "Perform a Propellerstorm, reducing your fall speed for 15s and dealing 100% weapon damage to nearby enemies when you land.",
+      "id": 1297762,
+      "ko": "프로펠러 폭풍을 사용해 15초 동안 낙하 속도를 감소시키고 착지 시 주위 적에게 무기 공격력의 100%에 해당하는 피해를 입힙니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1297762?locale=1"
+    },
+    {
+      "en": "Releases the spirit from an Undead corpse within 10 yds, laying it to rest and restoring 933 Health.",
+      "id": 1298497,
+      "ko": "10미터 내 언데드 시체에서 영혼을 해방해 안식을 선사하고 생명력을 933만큼 회복시킵니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1298497?locale=1"
+    },
+    {
+      "en": "Fear all Demons within 15 yds for 6s.",
+      "id": 1299440,
+      "ko": "15미터 내의 모든 악마를 6초 동안 공포에 질리게 합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1299440?locale=1"
+    },
+    {
+      "en": "Harness the power of lightning to strike the target, stunning them for 2s. Stuns players in water for 2 times as long.",
+      "id": 1299443,
+      "ko": "번개의 힘으로 대상을 가격해 2초 동안 기절시킵니다. 물에 있는 플레이어는 기절 지속시간이 2배로 적용됩니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1299443?locale=1"
+    },
+    {
+      "en": "Hurls a fiery ball that causes 80 Fire damage and an additional 18 damage over 6s.",
+      "id": 1299850,
+      "ko": "적에게 불타는 구체를 날려 80의 화염 피해를 입히고 6초에 걸쳐 총 18의 추가 피해를 입힙니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1299850?locale=1"
+    },
+    {
+      "en": "Reduces the range enemies detect you by 10 yds for 15s.",
+      "id": 1300364,
+      "ko": "15초 동안 적에게 감지당하는 범위가 10미터만큼 감소합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1300364?locale=1"
+    },
+    {
+      "en": "Reduces damage from falling.",
+      "id": 1300663,
+      "ko": "낙하 피해가 감소합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1300663?locale=1"
+    },
+    {
+      "en": "Blasts a target for 140 Fire damage.",
+      "id": 1300753,
+      "ko": "적을 강타하여 140의 화염 피해를 입힙니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1300753?locale=1"
+    },
+    {
+      "en": "Charm a targeted Dark Iron Dwarf for 20s.",
+      "id": 1300754,
+      "ko": "대상 검은무쇠 드워프를 20초 동안 현혹합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1300754?locale=1"
+    },
+    {
+      "en": "Skin a Humanoid target.",
+      "id": 1300763,
+      "ko": "인간형 대상의 가죽을 벗깁니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1300763?locale=1"
+    },
+    {
+      "en": "Dying heals all party members within 40 yds for 1176.",
+      "id": 1300891,
+      "ko": "사망 시 40미터 내 모든 파티원을 1176만큼 치유합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1300891?locale=1"
+    },
+    {
+      "en": "Reduces the cooldown of your Nature's Grasp spell by 15 sec.",
+      "id": 1300975,
+      "ko": "자연의 손아귀의 재사용 대기시간이 15초만큼 감소합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1300975?locale=1"
+    },
+    {
+      "en": "Your Hibernate spell is now castable in Cat Form and its cast time is reduced by 1.5 sec while you are in Cat Form, but Hibernate gains a cooldown of 15 sec.",
+      "id": 1300999,
+      "ko": "겨울잠 주문을 표범 변신 상태에서 시전할 수 있으며, 표범 변신 상태일 때 시전 시간이 1.5초만큼 감소합니다. 단, 겨울잠에 15초의 재사용 대기시간이 적용됩니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1300999?locale=1"
+    },
+    {
+      "en": "Reduces the cooldown of your Blessing of Protection spell by 30 sec.",
+      "id": 1301014,
+      "ko": "보호의 축복의 재사용 대기시간이 30초만큼 감소합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1301014?locale=1"
+    },
+    {
+      "en": "Reduces the cast time on your Turn Undead spell by 1.5 sec.",
+      "id": 1301015,
+      "ko": "언데드 퇴치의 시전 시간이 1.5초만큼 감소합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1301015?locale=1"
+    },
+    {
+      "en": "Reduces the cooldown of your Hammer of Justice spell by 5 sec.",
+      "id": 1301036,
+      "ko": "심판의 망치의 재사용 대기시간이 5초만큼 감소합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1301036?locale=1"
+    },
+    {
+      "en": "Reduces the cooldown of your Fear Ward spell by 60 sec.",
+      "id": 1301041,
+      "ko": "공포의 수호물의 재사용 대기시간이 60초만큼 감소합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1301041?locale=1"
+    },
+    {
+      "en": "Increases the duration of your Shackle Undead spell by 10 sec.",
+      "id": 1301045,
+      "ko": "언데드 속박의 지속시간이 10초만큼 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1301045?locale=1"
+    },
+    {
+      "en": "Increases the radius of effect of your beneficial Air and Earth totems by 10 yds.",
+      "id": 1301051,
+      "ko": "이로운 바람의 토템 및 대지의 토템의 효과 반경이 10미터만큼 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1301051?locale=1"
+    },
+    {
+      "en": "Increases the radius of effect of your beneficial Fire and Water totems by 10 yds.",
+      "id": 1301059,
+      "ko": "이로운 불의 토템 및 물의 토템의 효과 반경이 10미터만큼 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1301059?locale=1"
+    },
+    {
+      "en": "Reduces the cast time of your Banish spell by 1.5 sec.",
+      "id": 1301068,
+      "ko": "추방의 시전 시간이 1.5초만큼 감소합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1301068?locale=1"
+    },
+    {
+      "en": "Reduces the hit chance of Fear effects against you by 8%.",
+      "id": 1301126,
+      "ko": "자신에게 걸리는 공포 효과의 적중률이 8%만큼 감소합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1301126?locale=1"
+    },
+    {
+      "en": "Unable to be tracked.",
+      "id": 1301707,
+      "ko": "추적할 수 없습니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1301707?locale=1"
+    },
+    {
+      "en": "Killing a non-trivial enemy has a chance to raise a Skeleton from their corpse for 2min.",
+      "id": 1302108,
+      "ko": "사소하지 않은 적을 처치하면 일정 확률로 시체에서 2분 동안 해골을 되살립니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1302108?locale=1"
+    },
+    {
+      "en": "Chance on landing a damaging spell to assault the target's mind, increasing the casting time of all spells by 10% for 30s. Stacks up to 5 times.",
+      "id": 1302342,
+      "ko": "공격 주문이 적중하면 일정 확률로 대상의 정신을 공격해 30초 동안 모든 주문의 시전 시간을 10%만큼 증가시킵니다. 최대 5번까지 중첩됩니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1302342?locale=1"
+    },
+    {
+      "en": "Deal 42 Fire damage over 3s.",
+      "id": 1302343,
+      "ko": "3초에 걸쳐 42의 화염 피해를 입힙니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1302343?locale=1"
+    },
+    {
+      "en": "Increases the chance your Pick Pocket and Distract abilities are successful by 2%.",
+      "id": 1302345,
+      "ko": "훔치기 및 혼란 능력이 성공할 확률이 2%만큼 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1302345?locale=1"
+    },
+    {
+      "en": "Deal 175 Fire damage. Deals 3 times as much damage to Plants.",
+      "id": 1302354,
+      "ko": "175의 화염 피해를 입힙니다. 식물에게는 3배의 피해를 입힙니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1302354?locale=1"
+    },
+    {
+      "en": "Energize the lodestone for 10s, heightening its magnetic pull and drawing in the weapon of the next melee attacker that strikes you, Disarming them for 8s.",
+      "id": 1302356,
+      "ko": "10초 동안 자철석에 마력을 주입해 자력을 높입니다. 자신을 공격하는 다음 근접 공격자의 무기를 끌어당겨 8초 동안 무장 해제시킵니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1302356?locale=1"
+    },
+    {
+      "en": "Dispel 1 beneficial magic effect from the target enemy and 1 additional magic effect every 4.0 sec for 8s.",
+      "id": 1302359,
+      "ko": "대상 적에게 걸린 이로운 마법 효과 1개를 제거하고, 그 후 8초 동안 4초마다 마법 효과를 1개씩 추가로 제거합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1302359?locale=1"
+    },
+    {
+      "en": "Imperial discipline prevents your movement speed from being reduced below 80%.",
+      "id": 1302372,
+      "ko": "제국의 규율에 따라 이동 속도가 80% 미만으로 감소하지 않습니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1302372?locale=1"
+    },
+    {
+      "en": "The Ironweave hardens under duress, reducing damage taken while Stunned by 15%.",
+      "id": 1302374,
+      "ko": "무쇠매듭이 압박 속에서 단단해져 기절 상태일 때 받는 피해가 15%만큼 감소합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1302374?locale=1"
+    },
+    {
+      "en": "Increases run speed by 8%.",
+      "id": 1302376,
+      "ko": "달리기 속도 8%만큼 증가",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1302376?locale=1"
+    },
+    {
+      "en": "Falling below 25% health grants Return to Sender, reflecting the next spell cast on you within 6s. Can only occur once every 3 min.",
+      "id": 1302380,
+      "ko": "생명력이 25% 미만으로 떨어지면 반송 효과가 부여되어 6초 안에 자신에게 시전되는 다음 주문을 반사합니다. 3분에 한 번씩만 발동합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1302380?locale=1"
+    },
+    {
+      "en": "When struck in combat, has a 5% chance to remove a Snare effect from yourself. Can only occur once every 60 sec.",
+      "id": 1302698,
+      "ko": "전투 중 공격을 받으면 5%의 확률로 자신에게 걸린 감속 효과를 제거합니다. 60초에 한 번씩만 발동합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1302698?locale=1"
+    },
+    {
+      "en": "When struck in combat, has a 5% chance to remove a Snare effect from yourself. Can only occur once every 60 sec.",
+      "id": 1302698,
+      "ko": "전투 중 공격을 받으면 5%의 확률로 자신에게 걸린 감속 효과를 제거합니다. 60초에 한 번씩만 발동합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1302698?locale=1"
+    },
+    {
+      "en": "When struck in combat, has a 8% chance to remove a Root effect from yourself. Can only occur once every 60 sec.",
+      "id": 1302712,
+      "ko": "전투 중 공격을 받으면 8%의 확률로 자신에게 걸린 이동 불가 효과를 제거합니다. 60초에 한 번씩만 발동합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1302712?locale=1"
+    },
+    {
+      "en": "When struck in combat, has a 8% chance to remove a Root effect from yourself. Can only occur once every 60 sec.",
+      "id": 1302712,
+      "ko": "전투 중 공격을 받으면 8%의 확률로 자신에게 걸린 이동 불가 효과를 제거합니다. 60초에 한 번씩만 발동합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1302712?locale=1"
+    },
+    {
+      "en": "When struck by a harmful spell, has a 7% chance of Silencing the caster for 3s. Can only occur once every 60 sec.",
+      "id": 1302716,
+      "ko": "해로운 주문에 적중당하면 7%의 확률로 시전자를 3초 동안 침묵시킵니다. 60초에 한 번씩만 발동합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1302716?locale=1"
+    },
+    {
+      "en": "When struck by a harmful spell, has a 7% chance of Silencing the caster for 3s. Can only occur once every 60 sec.",
+      "id": 1302716,
+      "ko": "해로운 주문에 적중당하면 7%의 확률로 시전자를 3초 동안 침묵시킵니다. 60초에 한 번씩만 발동합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1302716?locale=1"
+    },
+    {
+      "en": "When struck in melee combat, has a 5% chance of Disarming the attacker for 4s. Can only occur once every 60 sec.",
+      "id": 1302718,
+      "ko": "근접 전투 중 공격을 받으면 5%의 확률로 공격자를 4초 동안 무장 해제시킵니다. 60초에 한 번씩만 발동합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1302718?locale=1"
+    },
+    {
+      "en": "When struck in melee combat, has a 5% chance of Disarming the attacker for 4s. Can only occur once every 60 sec.",
+      "id": 1302718,
+      "ko": "근접 전투 중 공격을 받으면 5%의 확률로 공격자를 4초 동안 무장 해제시킵니다. 60초에 한 번씩만 발동합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1302718?locale=1"
+    },
+    {
+      "en": "When struck in combat, has a 10% chance to remove a Disarm effect from yourself. Can only occur once every 60 sec.",
+      "id": 1302721,
+      "ko": "전투 중 공격을 받으면 10%의 확률로 자신에게 걸린 무장 해제 효과를 제거합니다. 60초에 한 번씩만 발동합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1302721?locale=1"
+    },
+    {
+      "en": "When struck in combat, has a 10% chance to remove a Disarm effect from yourself. Can only occur once every 60 sec.",
+      "id": 1302721,
+      "ko": "전투 중 공격을 받으면 10%의 확률로 자신에게 걸린 무장 해제 효과를 제거합니다. 60초에 한 번씩만 발동합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1302721?locale=1"
+    },
+    {
+      "en": "Increases movement speed by 25% for 10s. While out of combat in Desert areas, gain an additional 25% movement speed and become invisible.",
+      "id": 1302833,
+      "ko": "10초 동안 이동 속도가 25%만큼 증가합니다. 사막 지역에서는 전투 중이 아닐 때 이동 속도가 추가로 25%만큼 증가하고 투명 상태가 됩니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1302833?locale=1"
+    },
+    {
+      "en": "Your Well Fed buffs metabolize 50% slower. This effect is increased by an additional 50% in Wasteland areas.",
+      "id": 1302968,
+      "ko": "포만감 강화 효과의 대사 속도가 50%만큼 느려집니다. 황무지 지역에서는 이 효과가 50%만큼 추가로 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1302968?locale=1"
+    },
+    {
+      "en": "Movement speed increased by 2% in Forest and Grassland areas.",
+      "id": 1308520,
+      "ko": "숲 및 초원 지역에서 이동 속도가 2%만큼 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1308520?locale=1"
+    },
+    {
+      "en": "Movement speed increased by 2% in Forest and Grassland areas.",
+      "id": 1308520,
+      "ko": "숲 및 초원 지역에서 이동 속도가 2%만큼 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1308520?locale=1"
+    },
+    {
+      "en": "Remove 1 Disarm effect from target ally.",
+      "id": 1308917,
+      "ko": "대상 아군에게서 무장 해제 효과 1개를 제거합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1308917?locale=1"
+    },
+    {
+      "en": "Increases movement speed by 2% in Silverpine Forest and Hillsbrad Foothills.",
+      "id": 1309369,
+      "ko": "은빛소나무 숲과 힐스브래드 구릉지에서 이동 속도가 2%만큼 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1309369?locale=1"
+    },
+    {
+      "en": "Increases movement speed by 2% in Silverpine Forest and Hillsbrad Foothills.",
+      "id": 1309369,
+      "ko": "은빛소나무 숲과 힐스브래드 구릉지에서 이동 속도가 2%만큼 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1309369?locale=1"
+    },
+    {
+      "en": "Increases Fire damage taken by 14% and movement speed by 14% for 20s.",
+      "id": 1309551,
+      "ko": "20초 동안 받는 화염 피해가 14%만큼, 이동 속도는 14%만큼 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1309551?locale=1"
+    },
+    {
+      "en": "Increases movement speed by 4% in Mount Hyjal.",
+      "id": 1311895,
+      "ko": "하이잘 산에서 이동 속도가 4%만큼 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1311895?locale=1"
+    },
+    {
+      "en": "Blast the enemy, inflicting 70 Fire damage.",
+      "id": 1314069,
+      "ko": "적을 강타하여 70의 화염 피해를 입힙니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1314069?locale=1"
+    },
+    {
+      "en": "Unleash a shadow bolt volley at all nearby targets, inflicting 33 damage to each enemy struck.",
+      "id": 1314274,
+      "ko": "주위 모든 대상에게 어둠의 화살을 일제히 발사해 각 적중당한 적에게 33의 피해를 입힙니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1314274?locale=1"
+    },
+    {
+      "en": "Increases Strength by 38 while affected by a Bleed.",
+      "id": 1314784,
+      "ko": "출혈 효과에 걸리면 힘이 38만큼 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1314784?locale=1"
+    },
+    {
+      "en": "Strike your target with a Poisonous Sting, inflicting 27 damage every 3 sec for 9s.",
+      "id": 1314888,
+      "ko": "독성 침으로 대상을 강타해 9초 동안 3초마다 27의 피해를 입힙니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1314888?locale=1"
+    },
+    {
+      "en": "Increases movement speed while mounted by 5% in Eastern and Western Plaguelands.",
+      "id": 1315080,
+      "ko": "동부 및 서부 역병지대에서 탈것에 탑승한 동안 이동 속도가 5%만큼 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1315080?locale=1"
+    },
+    {
+      "en": "Calls forth a Black Dragon Whelp to protect you in battle for a short period of time.",
+      "id": 1315190,
+      "ko": "짧은 시간 동안 전투에서 자신을 보호할 새끼 검은용을 부릅니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1315190?locale=1"
+    },
+    {
+      "en": "Charms the target, preventing all actions for up to 15s. Any damage caused will remove the effect. Only works against Humanoids.",
+      "id": 1315557,
+      "ko": "대상을 현혹하여 최대 15초 동안 어떤 행동도 하지 못하도록 만듭니다. 대상이 피해를 입으면 효과가 사라집니다. 인간형 대상에게만 사용할 수 있습니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1315557?locale=1"
+    },
+    {
+      "en": "Stuns target and yourself for 3s. Ogres are Stunned for 5s and refund 50% of the cooldown.",
+      "id": 1315972,
+      "ko": "대상과 자신을 3초 동안 기절시킵니다. 오우거는 5초 동안 기절하고, 재사용 대기시간이 50%만큼 감소합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1315972?locale=1"
+    },
+    {
+      "en": "Sear your target's flesh, dealing 84 Fire damage.",
+      "id": 1316039,
+      "ko": "대상의 육신을 불태워 84의 화염 피해를 입힙니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1316039?locale=1"
+    },
+    {
+      "en": "Increases the duration of your Repentance by 1 sec.",
+      "id": 1316101,
+      "ko": "참회의 지속시간이 1초만큼 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1316101?locale=1"
+    },
+    {
+      "en": "Increases the duration of your Repentance by 1 sec.",
+      "id": 1316101,
+      "ko": "참회의 지속시간이 1초만큼 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1316101?locale=1"
+    },
+    {
+      "en": "Increases the duration of your Repentance by 1 sec.",
+      "id": 1316101,
+      "ko": "참회의 지속시간이 1초만큼 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1316101?locale=1"
+    },
+    {
+      "en": "Increases the duration of your Repentance by 1 sec.",
+      "id": 1316101,
+      "ko": "참회의 지속시간이 1초만큼 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1316101?locale=1"
+    },
+    {
+      "en": "Burns the target for 33 Fire damage every 3.0 sec for 15s.",
+      "id": 1316865,
+      "ko": "대상을 불태우며 15초 동안 3초마다 33의 화염 피해를 입힙니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1316865?locale=1"
+    },
+    {
+      "en": "Reduces your damage taken by 5% in the Battle Ring and The Maul.",
+      "id": 1317285,
+      "ko": "전투장 또는 검투장에서 받는 피해가 5%만큼 감소합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1317285?locale=1"
+    },
+    {
+      "en": "You have a small chance to find additional ore when mining Ooze Covered Thorium Veins.",
+      "id": 1317446,
+      "ko": "진흙으로 덮인 토륨 광맥 채광 시 낮은 확률로 추가 광석을 찾습니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1317446?locale=1"
+    },
+    {
+      "en": "Finds the nearest treasure chest, if one is nearby. Only outdoors.",
+      "id": 1317740,
+      "ko": "근처에 보물 상자가 있는 경우 가장 가까이에 있는 보물 상자를 찾습니다. 야외에서만 사용할 수 있습니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1317740?locale=1"
+    },
+    {
+      "en": "Stun the target for 1s.",
+      "id": 1318178,
+      "ko": "1초 동안 대상을 기절시킵니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1318178?locale=1"
+    },
+    {
+      "en": "Increases movement speed by 5% in The Barrens and Stonetalon Mountains.",
+      "id": 1318244,
+      "ko": "불모의 땅 및 돌발톱 산맥에서 이동 속도가 5%만큼 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1318244?locale=1"
+    },
+    {
+      "en": "Puncture the target, inflicting 90 Physical damage.",
+      "id": 1318250,
+      "ko": "대상을 꿰뚫어 90의 물리 피해를 입힙니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1318250?locale=1"
+    },
+    {
+      "en": "Reduces your damage taken by 6% in the Battle Ring and The Maul.",
+      "id": 1318318,
+      "ko": "전투장 또는 검투장에서 받는 피해가 6%만큼 감소합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1318318?locale=1"
+    },
+    {
+      "en": "Increases Spirit by 16 in Forest and Grassland areas.",
+      "id": 1318478,
+      "ko": "숲과 초원 지역에서 정신력이 16만큼 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1318478?locale=1"
+    },
+    {
+      "en": "Increases Spirit by 16 in Cavernous or Underground areas.",
+      "id": 1318480,
+      "ko": "동굴 또는 지하 지역에서 정신력이 16만큼 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1318480?locale=1"
+    },
+    {
+      "en": "Slows nearby enemies by 50% for 10s, increased to 80% in Desert areas.",
+      "id": 1320579,
+      "ko": "10초 동안 주위 적들의 속도를 50%만큼 감소시킵니다. 사막 지역에서는 효과가 80%로 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1320579?locale=1"
+    },
+    {
+      "en": "Water breathing lasts 100% longer than normal.",
+      "id": 1320643,
+      "ko": "수중 호흡을 100%만큼 더 유지할 수 있습니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1320643?locale=1"
+    },
+    {
+      "en": "Wounds the target for 225 damage.",
+      "id": 1320808,
+      "ko": "상처를 내 225의 피해를 입힙니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1320808?locale=1"
+    },
+    {
+      "en": "Grants your healing spells a chance to heal for an additional 40 Health every 3.0 sec for 15s.",
+      "id": 1321587,
+      "ko": "치유 주문이 일정 확률로 15초 동안 3초마다 생명력을 40만큼 추가로 회복시킵니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1321587?locale=1"
+    },
+    {
+      "en": "Ignite the target in the flames of the Great Forge, dealing 49 Holyfire damage. Deals 3 times as much damage to Fire Elementals and Earth Elementals.",
+      "id": 1322218,
+      "ko": "대용광로의 불길로 대상을 점화하여 49의 신성화염 피해를 입힙니다. 불의 정령과 대지의 정령에게는 3배의 피해를 입힙니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1322218?locale=1"
+    },
+    {
+      "en": "Blasts a target for 42 Fire damage.",
+      "id": 1322295,
+      "ko": "적을 강타하여 42의 화염 피해를 입힙니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1322295?locale=1"
+    },
+    {
+      "en": "Increases your Cooking speed by 25%.",
+      "id": 1322312,
+      "ko": "요리 속도가 25%만큼 증가합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1322312?locale=1"
+    },
+    {
+      "en": "Underwater Breath lasts 25% longer than normal.",
+      "id": 1324752,
+      "ko": "수중에서 다른 종족의 25%만큼 호흡을 오래 유지할 수 있습니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1324752?locale=1"
+    },
+    {
+      "en": "Reduces the cast time of Disenchant by 25%.",
+      "id": 1324981,
+      "ko": "마력 추출의 시전 시간이 25%만큼 감소합니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1324981?locale=1"
+    },
+    {
+      "en": "Sift through an Un'Goro Dirt Pile.",
+      "id": 1325180,
+      "ko": "운고로 흙더미를 뒤집니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1325180?locale=1"
+    },
+    {
+      "en": "Reduces the target enemy's attack power by 60 for 30s.",
+      "id": 1330916,
+      "ko": "30초 동안 적의 전투력을 60만큼 감소시킵니다.",
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1330916?locale=1"
+    }
+  ],
+  "missing": [
+    {
+      "en": "Channels a bolt of lightning and hurls it towards all enemies in front of the caster causing 162 Nature damage. The caster is then surrounded by a barrier of electricity for 5min.",
+      "id": 11826
+    },
+    {
+      "en": "When damaged, has a chance to reduce threat level on all enemies by a small amount for 10s.",
+      "id": 12685
+    },
+    {
+      "en": "Engage in mental combat with a humanoid target to try and control their mind. If all works well, you will control the mind of the target for 20s.....",
+      "id": 13180
+    },
+    {
+      "en": "Permanently enchant a melee weapon to have a chance of stunning and doing heavy damage to demons.",
+      "id": 13907
+    },
+    {
+      "en": "Chance on harmful spell cast to blast a target for 77 Fire damage.",
+      "id": 18083
+    },
+    {
+      "en": "Sends a shadowy bolt at the enemy causing 98 Shadow damage.",
+      "id": 18217
+    },
+    {
+      "en": "Permanently enchant a melee weapon to often inflict a curse on the target reducing their melee damage.",
+      "id": 20006
+    },
+    {
+      "en": "Increases the duration of Hammer of Justice by 0.5 sec.",
+      "id": 24188
+    },
+    {
+      "en": "Your next melee or ranged attack within 10s will Root the target for 2s. The duration of this effect is doubled if the target was moving. Only works against Beasts.",
+      "id": 24352
+    },
+    {
+      "en": "Decreases the cooldown of Kick by 0.5 sec.",
+      "id": 24434
+    },
+    {
+      "en": "Reduces the casting time of your Mind Control spell by 0.5 sec.",
+      "id": 24483
+    },
+    {
+      "en": "When struck by a harmful spell, the caster of that spell has a 5% chance to be silenced for 3s.",
+      "id": 27559
+    },
+    {
+      "en": "Permanently enchant a Weapon to cause all spells and attacks to sometimes deal 75 additional damage to mechanical creatures.",
+      "id": 435467
+    },
+    {
+      "en": "Chance to embed a seed into enemy humanoids, beasts, or dragonkin hit by your abilities or spells. If the creature is slain within 30 seconds of the seed being embedded, a Healing Blossom will grow from its corpse. ",
+      "id": 443678
+    },
+    {
+      "en": "",
+      "id": 463001
+    },
+    {
+      "en": "Permanently enchant a melee weapon so that often when attacking in melee it heals for 400 and increases Strength by 120 for 20s.",
+      "id": 1231124
+    },
+    {
+      "en": "Permanently enchant a two-handed melee weapon so that often when attacking in melee it heals for 400 and increases Strength by 200 for 20s.",
+      "id": 1232169
+    },
+    {
+      "en": "",
+      "id": 1289404
+    },
+    {
+      "en": "Harmful spell casts sear the target for 7 Fire damage.",
+      "id": 1291570
+    },
+    {
+      "en": "Chance on hit to blast the target for 28 Fire damage.",
+      "id": 1291662
+    },
+    {
+      "en": "Poisons target for 7 Nature damage every 3.0 sec for 12s.",
+      "id": 1291663
+    },
+    {
+      "en": "Restores 1046 mana over 24s. Must remain seated while drinking.",
+      "id": 1291782
+    },
+    {
+      "en": "Spells and attacks deal 2 Shadow damage. Deals 4 times as much damage to Murlocs.",
+      "id": 1292675
+    },
+    {
+      "en": "Blasts a target for 28 Nature damage. Mechanical targets take 2 x damage.",
+      "id": 1292851
+    },
+    {
+      "en": "When struck in combat has a 5% chance of inflicting 93 Nature damage to the attacker.",
+      "id": 1292879
+    },
+    {
+      "en": "Your melee weapon attacks deal 2 Nature damage to both you and your target. ",
+      "id": 1293333
+    },
+    {
+      "en": "When damaged, has a chance to grant you 1080 armor for 12s.",
+      "id": 1293345
+    },
+    {
+      "en": "",
+      "id": 1293501
+    },
+    {
+      "en": "Taking damage while at or below 20% health grants you a shield, absorbing 1 damage for 10s. This effect can only trigger once every 4 min.",
+      "id": 1293670
+    },
+    {
+      "en": "17% chance when struck in combat to gain 12 mana per 5 sec for 10s.",
+      "id": 1293700
+    },
+    {
+      "en": "Permanently enchant a pair of gloves to give a small chance to acquire Death Lotus when gathering any herb in Hyjal.",
+      "id": 1294053
+    },
+    {
+      "en": "While in combat, your healing spells have a chance to grant an ally 300 armor for 10s.",
+      "id": 1294065
+    },
+    {
+      "en": "Chance on hit to light the target ablaze, dealing 12 Fire damage over 3s.",
+      "id": 1294537
+    },
+    {
+      "en": "Chance on harmful spell cast to afflict the target with a draining ritual, leeching 19 health every 2.0 sec for 6s.",
+      "id": 1294645
+    },
+    {
+      "en": "Chance on harmful spell cast to reduce target's attack power by 60 for 30s. ",
+      "id": 1297082
+    },
+    {
+      "en": "Your healing spells have a 5% chance to remove 1 Poison effect from the target.",
+      "id": 1297369
+    },
+    {
+      "en": "",
+      "id": 1298508
+    },
+    {
+      "en": "",
+      "id": 1298508
+    },
+    {
+      "en": "Harmful spell casts have a chance to steal 112 life from the target enemy over 8s.",
+      "id": 1299943
+    },
+    {
+      "en": "Melee attacks deal 98 additional Fire damage against Frozen targets.",
+      "id": 1300130
+    },
+    {
+      "en": "Melee attacks have a 15% chance to grant a Clearcasting state, reducing the mana cost of your next damage spell by 100%.",
+      "id": 1300140
+    },
+    {
+      "en": "Delivers a fatal wound for 159 Physical damage. Deals 75% increased damage to targets below 25% health.",
+      "id": 1300185
+    },
+    {
+      "en": "",
+      "id": 1300667
+    },
+    {
+      "en": "",
+      "id": 1300668
+    },
+    {
+      "en": "Your Rebirth spell is now castable in Bear Form and Dire Bear Form and its cast time is reduced by 2.0 sec while you are in Bear Form or Dire Bear Form.",
+      "id": 1301005
+    },
+    {
+      "en": "Reduces the cooldown of your Berserk ability by 15.0 sec.",
+      "id": 1301249
+    },
+    {
+      "en": "Causes Judgement to heal all nearby party members for 25.",
+      "id": 1302540
+    },
+    {
+      "en": "Permanently enchants an item to allow the binding of ancient spirits to an unfinished masterwork. ",
+      "id": 1314330
+    },
+    {
+      "en": "",
+      "id": 1317283
+    },
+    {
+      "en": "",
+      "id": 1318073
+    },
+    {
+      "en": "",
+      "id": 1318104
+    },
+    {
+      "en": "",
+      "id": 1318317
+    },
+    {
+      "en": "",
+      "id": 1318325
+    },
+    {
+      "en": "",
+      "id": 1318470
+    },
+    {
+      "en": "",
+      "id": 1318514
+    },
+    {
+      "en": "Deals 22 Nature damage every time you block. Damage is doubled in swamps.",
+      "id": 1324685
+    }
+  ]
+}

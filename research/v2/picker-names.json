@@ -1,0 +1,2994 @@
+[
+  {
+    "key": "item:944",
+    "en": "Elemental Mage Staff",
+    "ko": "정령 마법사 지팡이",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/944",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:1981",
+    "en": "Icemail Jerkin",
+    "ko": "얼음사슬 웃옷",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/1981",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:8313",
+    "en": "Hero's Buckler",
+    "ko": "영웅의 버클러",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/8313?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10068",
+    "en": "Righteous Boots",
+    "ko": "정의 장화",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10068?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10082",
+    "en": "Lord's Boots",
+    "ko": "군주 장화",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10082?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10098",
+    "en": "Councillor's Cloak",
+    "ko": "평의원 망토",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10098?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10105",
+    "en": "Wanderer's Armor",
+    "ko": "방랑자 갑옷",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10105?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10106",
+    "en": "Wanderer's Boots",
+    "ko": "방랑자 장화",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10106?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10107",
+    "en": "Wanderer's Bracers",
+    "ko": "방랑자 팔보호구",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10107?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10108",
+    "en": "Wanderer's Cloak",
+    "ko": "방랑자 망토",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10108?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10111",
+    "en": "Wanderer's Hat",
+    "ko": "방랑자 모자",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10111?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10112",
+    "en": "Wanderer's Leggings",
+    "ko": "방랑자 다리보호구",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10112?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10118",
+    "en": "Ornate Breastplate",
+    "ko": "장식 흉갑",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10118?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10119",
+    "en": "Ornate Greaves",
+    "ko": "장식 경갑",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10119?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10120",
+    "en": "Ornate Cloak",
+    "ko": "장식 망토",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10120?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10123",
+    "en": "Ornate Circlet",
+    "ko": "장식 머리장식",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10123?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10124",
+    "en": "Ornate Legguards",
+    "ko": "장식 다리보호대",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10124?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10126",
+    "en": "Ornate Bracers",
+    "ko": "장식 팔보호구",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10126?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10138",
+    "en": "High Councillor's Cloak",
+    "ko": "대의원 망토",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10138?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10145",
+    "en": "Mighty Girdle",
+    "ko": "용맹 벨트",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10145?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10146",
+    "en": "Mighty Boots",
+    "ko": "용맹 장화",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10146?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10147",
+    "en": "Mighty Armsplints",
+    "ko": "용맹 팔보호구",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10147?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10148",
+    "en": "Mighty Cloak",
+    "ko": "용맹 망토",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10148?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10149",
+    "en": "Mighty Gauntlets",
+    "ko": "용맹 건틀릿",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10149?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10150",
+    "en": "Mighty Helmet",
+    "ko": "용맹 투구",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10150?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10151",
+    "en": "Mighty Tunic",
+    "ko": "용맹 튜닉",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10151?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10152",
+    "en": "Mighty Leggings",
+    "ko": "용맹 다리보호구",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10152?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10153",
+    "en": "Mighty Spaulders",
+    "ko": "용맹 어깨갑옷",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10153?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10154",
+    "en": "Mercurial Girdle",
+    "ko": "머큐리 벨트",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10154?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10155",
+    "en": "Mercurial Greaves",
+    "ko": "머큐리 경갑",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10155?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10156",
+    "en": "Mercurial Bracers",
+    "ko": "머큐리 팔보호구",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10156?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10157",
+    "en": "Mercurial Breastplate",
+    "ko": "머큐리 흉갑",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10157?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10158",
+    "en": "Mercurial Guard",
+    "ko": "머큐리 수호버클러",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10158?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10159",
+    "en": "Mercurial Cloak",
+    "ko": "머큐리 망토",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10159?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10160",
+    "en": "Mercurial Circlet",
+    "ko": "머큐리 머리장식",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10160?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10161",
+    "en": "Mercurial Gauntlets",
+    "ko": "머큐리 건틀릿",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10161?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10162",
+    "en": "Mercurial Legguards",
+    "ko": "머큐리 다리보호대",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10162?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10163",
+    "en": "Mercurial Pauldrons",
+    "ko": "머큐리 어깨갑옷",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10163?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10174",
+    "en": "Mystical Cape",
+    "ko": "신비 단망토",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10174?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10183",
+    "en": "Swashbuckler's Boots",
+    "ko": "칼잡이 장화",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10183?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10192",
+    "en": "Crusader's Boots",
+    "ko": "십자군 장화",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10192?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10195",
+    "en": "Crusader's Shield",
+    "ko": "십자군 방패",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10195?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10204",
+    "en": "Heavy Lamellar Shield",
+    "ko": "강철비늘 방패",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10204?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10212",
+    "en": "Elegant Cloak",
+    "ko": "우아한 망토",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10212?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10220",
+    "en": "Nightshade Tunic",
+    "ko": "밤그늘 튜닉",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10220?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10221",
+    "en": "Nightshade Girdle",
+    "ko": "밤그늘 벨트",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10221?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10222",
+    "en": "Nightshade Boots",
+    "ko": "밤그늘 장화",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10222?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10223",
+    "en": "Nightshade Armguards",
+    "ko": "밤그늘 손목보호대",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10223?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10224",
+    "en": "Nightshade Cloak",
+    "ko": "밤그늘 망토",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10224?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10225",
+    "en": "Nightshade Gloves",
+    "ko": "밤그늘 장갑",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10225?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10226",
+    "en": "Nightshade Helmet",
+    "ko": "밤그늘 투구",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10226?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10227",
+    "en": "Nightshade Leggings",
+    "ko": "밤그늘 다리보호구",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10227?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10228",
+    "en": "Nightshade Spaulders",
+    "ko": "밤그늘 어깨갑옷",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10228?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10229",
+    "en": "Engraved Bracers",
+    "ko": "의장 팔보호구",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10229?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10230",
+    "en": "Engraved Breastplate",
+    "ko": "의장 흉갑",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10230?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10231",
+    "en": "Engraved Cape",
+    "ko": "의장 단망토",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10231?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10232",
+    "en": "Engraved Gauntlets",
+    "ko": "의장 건틀릿",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10232?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10233",
+    "en": "Engraved Girdle",
+    "ko": "의장 벨트",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10233?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10234",
+    "en": "Engraved Boots",
+    "ko": "의장 장화",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10234?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10235",
+    "en": "Engraved Helm",
+    "ko": "의장 투구",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10235?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10236",
+    "en": "Engraved Leggings",
+    "ko": "의장 다리보호구",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10236?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10237",
+    "en": "Engraved Pauldrons",
+    "ko": "의장 어깨갑옷",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10237?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10256",
+    "en": "Adventurer's Bracers",
+    "ko": "모험가 팔보호구",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10256?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10257",
+    "en": "Adventurer's Boots",
+    "ko": "모험가 장화",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10257?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10258",
+    "en": "Adventurer's Cape",
+    "ko": "모험가 단망토",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10258?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10259",
+    "en": "Adventurer's Belt",
+    "ko": "모험가 허리띠",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10259?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10260",
+    "en": "Adventurer's Gloves",
+    "ko": "모험가 장갑",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10260?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10261",
+    "en": "Adventurer's Bandana",
+    "ko": "모험가 복면",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10261?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10262",
+    "en": "Adventurer's Legguards",
+    "ko": "모험가 다리보호대",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10262?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10263",
+    "en": "Adventurer's Shoulders",
+    "ko": "모험가 어깨보호구",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10263?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10265",
+    "en": "Masterwork Bracers",
+    "ko": "명인 팔보호구",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10265?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10266",
+    "en": "Masterwork Breastplate",
+    "ko": "명인 흉갑",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10266?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10267",
+    "en": "Masterwork Cape",
+    "ko": "명인 단망토",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10267?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10268",
+    "en": "Masterwork Gauntlets",
+    "ko": "명인 건틀릿",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10268?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10269",
+    "en": "Masterwork Girdle",
+    "ko": "명인 벨트",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10269?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10270",
+    "en": "Masterwork Boots",
+    "ko": "명인 장화",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10270?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10271",
+    "en": "Masterwork Shield",
+    "ko": "명인 방패",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10271?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10272",
+    "en": "Masterwork Circlet",
+    "ko": "명인 머리장식",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10272?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10273",
+    "en": "Masterwork Legplates",
+    "ko": "명인 다리갑옷",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10273?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10274",
+    "en": "Masterwork Pauldrons",
+    "ko": "명인 어깨갑옷",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10274?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10362",
+    "en": "Ornate Shield",
+    "ko": "장식 방패",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10362?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10363",
+    "en": "Engraved Wall",
+    "ko": "의장 철벽방패",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10363?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10364",
+    "en": "Templar Shield",
+    "ko": "성기사단 방패",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10364?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10365",
+    "en": "Emerald Shield",
+    "ko": "에메랄드 방패",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10365?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10366",
+    "en": "Demon Guard",
+    "ko": "악마 비호방패",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10366?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10367",
+    "en": "Hyperion Shield",
+    "ko": "히페리온 방패",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/10367?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:10455",
+    "en": "Chained Essence of Eranikus",
+    "ko": "속박된 에라니쿠스의 정수",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/10455",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:10784",
+    "en": "Atal'ai Breastplate",
+    "ko": "아탈라이 흉갑",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/10784",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:10786",
+    "en": "Atal'ai Boots",
+    "ko": "아탈라이 장화",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/10786",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:10800",
+    "en": "Darkwater Bracers",
+    "ko": "검은물 팔보호구",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/10800",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:10842",
+    "en": "Windscale Sarong",
+    "ko": "바람비늘 사롱",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/10842",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:10846",
+    "en": "Bloodshot Greaves",
+    "ko": "혈안의 경갑",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/10846",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:11626",
+    "en": "Blackveil Cape",
+    "ko": "검은장막 단망토",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/11626",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:11662",
+    "en": "Ban'thok Sash",
+    "ko": "반토크 장식띠",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/11662",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:11685",
+    "en": "Splinthide Shoulders",
+    "ko": "미늘가죽 어깨보호구",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/11685",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:11722",
+    "en": "Dregmetal Spaulders",
+    "ko": "앙금의 어깨갑옷",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/11722",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:11764",
+    "en": "Cinderhide Armsplints",
+    "ko": "잿가죽 팔보호구",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/11764",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:11765",
+    "en": "Pyremail Wristguards",
+    "ko": "장작미늘 손목보호구",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/11765",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:11810",
+    "en": "Force of Will",
+    "ko": "의지의 힘",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/11810",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:11822",
+    "en": "Omnicast Boots",
+    "ko": "전력의 장화",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/11822",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:11823",
+    "en": "Luminary Kilt",
+    "ko": "등불의 킬트",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/11823",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:11921",
+    "en": "Impervious Giant",
+    "ko": "거대한 무적 망치",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/11921",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:11926",
+    "en": "Deathdealer Breastplate",
+    "ko": "영원한 안식의 흉갑",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/11926",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:11931",
+    "en": "Dreadforge Retaliator",
+    "ko": "공포의 복수자",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/11931",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:11933",
+    "en": "Imperial Jewel",
+    "ko": "제왕의 보석",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/11933",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:11962",
+    "en": "Manacle Cuffs",
+    "ko": "속박의 소매장식",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/11962",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:11979",
+    "en": "Peridot Circle",
+    "ko": "감람석 고리",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/11979?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:11980",
+    "en": "Opal Ring",
+    "ko": "오팔 반지",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/11980?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:11991",
+    "en": "Quicksilver Ring",
+    "ko": "수은 반지",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/11991?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:11992",
+    "en": "Vermilion Band",
+    "ko": "주홍 띠",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/11992?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:12005",
+    "en": "Granite Ring",
+    "ko": "화강암 반지",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/12005?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:12016",
+    "en": "Jungle Ring",
+    "ko": "정글 반지",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/12016?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:12017",
+    "en": "Prismatic Band",
+    "ko": "프리즘 띠",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/12017?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:12023",
+    "en": "Tellurium Necklace",
+    "ko": "텔루르 목걸이",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/12023?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:12024",
+    "en": "Vanadium Talisman",
+    "ko": "바나듐 부적",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/12024?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:12025",
+    "en": "Selenium Chain",
+    "ko": "셀렌 사슬",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/12025?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:12026",
+    "en": "Quicksilver Pendant",
+    "ko": "수은 펜던트",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/12026?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:12027",
+    "en": "Vermilion Necklace",
+    "ko": "주홍 목걸이",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/12027?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:12031",
+    "en": "Lodestone Necklace",
+    "ko": "자철광 목걸이",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/12031?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:12032",
+    "en": "Onyx Choker",
+    "ko": "마노 목걸이",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/12032?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:12034",
+    "en": "Marble Necklace",
+    "ko": "대리석 목걸이",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/12034?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:12035",
+    "en": "Obsidian Pendant",
+    "ko": "흑요석 펜던트",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/12035?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:12036",
+    "en": "Granite Necklace",
+    "ko": "화강암 목걸이",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/12036?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:12042",
+    "en": "Marsh Chain",
+    "ko": "습지 사슬",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/12042?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:12043",
+    "en": "Desert Choker",
+    "ko": "사막 목걸이",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/12043?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:12044",
+    "en": "Arctic Pendant",
+    "ko": "북극 펜던트",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/12044?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:12045",
+    "en": "Swamp Pendant",
+    "ko": "늪지 펜던트",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/12045?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:12046",
+    "en": "Jungle Necklace",
+    "ko": "정글 목걸이",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/12046?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:12048",
+    "en": "Prismatic Pendant",
+    "ko": "프리즘 펜던트",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/12048?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:12082",
+    "en": "Wyrmhide Spaulders",
+    "ko": "고룡가죽 어깨갑옷",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/12082",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:12103",
+    "en": "Star of Mystaria",
+    "ko": "미스타리아의 별",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/12103",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:12543",
+    "en": "Songstone of Ironforge",
+    "ko": "아이언포지의 노랫돌",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/12543",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:12545",
+    "en": "Eye of Orgrimmar",
+    "ko": "오그리마의 눈",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/12545",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:12546",
+    "en": "Aristocratic Cuffs",
+    "ko": "귀족 소매장식",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/12546",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:12587",
+    "en": "Eye of Rend",
+    "ko": "렌드의 눈",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/12587",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:12589",
+    "en": "Dustfeather Sash",
+    "ko": "먼지깃털 장식띠",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/12589",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:12606",
+    "en": "Crystallized Girdle",
+    "ko": "결정화 벨트",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/12606",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:12626",
+    "en": "Funeral Cuffs",
+    "ko": "장례의 소매장식",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/12626",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:12927",
+    "en": "Truestrike Shoulders",
+    "ko": "명중의 어깨보호대",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/12927",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:12929",
+    "en": "Emberfury Talisman",
+    "ko": "앙금의 부적",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/12929",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:12930",
+    "en": "Briarwood Reed",
+    "ko": "가시나무 줄기",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/12930",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:12963",
+    "en": "Blademaster Leggings",
+    "ko": "검사의 다리보호구",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/12963",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:12966",
+    "en": "Blackmist Armguards",
+    "ko": "검은안개 손목보호대",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/12966",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:12969",
+    "en": "Seeping Willow",
+    "ko": "침투의 망치",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/12969",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:13000",
+    "en": "Staff of Hale Magefire",
+    "ko": "헤일 메이지파이어의 지팡이",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/13000?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:13001",
+    "en": "Maiden's Circle",
+    "ko": "처녀의 고리",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/13001",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:13013",
+    "en": "Elder Wizard's Mantle",
+    "ko": "장로마법사 어깨보호대",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/13013?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:13085",
+    "en": "Horizon Choker",
+    "ko": "지평선 목걸이",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/13085?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:13089",
+    "en": "Skibi's Pendant",
+    "ko": "스키비의 목걸이",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/13089?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:13098",
+    "en": "Painweaver Band",
+    "ko": "아픔의 반지",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/13098",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:13135",
+    "en": "Lordly Armguards",
+    "ko": "귀족의 손목보호대",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/13135?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:13141",
+    "en": "Tooth of Gnarr",
+    "ko": "그나르의 이빨",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/13141",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:13167",
+    "en": "Fist of Omokk",
+    "ko": "오모크의 망치",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/13167",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:13171",
+    "en": "Smokey's Lighter",
+    "ko": "스모키의 라이터",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/13171",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:13185",
+    "en": "Sunderseer Mantle",
+    "ko": "인도자의 어깨보호대",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/13185",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:13205",
+    "en": "Rhombeard Protector",
+    "ko": "롬비어드 수호 방패",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/13205",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:13211",
+    "en": "Slashclaw Bracers",
+    "ko": "칼날발톱 팔보호구",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/13211",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:13213",
+    "en": "Smolderweb's Eye",
+    "ko": "불그물거미 눈",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/13213",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:13257",
+    "en": "Demonic Runed Spaulders",
+    "ko": "악마 룬문자 어깨갑옷",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/13257",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:13258",
+    "en": "Slaghide Gauntlets",
+    "ko": "검은가죽 건틀릿",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/13258",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:13283",
+    "en": "Magus Ring",
+    "ko": "마법사 반지",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/13283",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:13284",
+    "en": "Swiftdart Battleboots",
+    "ko": "날쌘화살 전투장화",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/13284",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:13314",
+    "en": "Alanna's Embrace",
+    "ko": "알란나의 보살핌",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/13314",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:13340",
+    "en": "Cape of the Black Baron",
+    "ko": "검은 남작의 단망토",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/13340",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:13345",
+    "en": "Seal of Rivendare",
+    "ko": "리븐데어의 문장",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/13345",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:13359",
+    "en": "Crown of Tyranny",
+    "ko": "폭정의 왕관",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/13359",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:13372",
+    "en": "Slavedriver's Cane",
+    "ko": "노예감독의 지팡이",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/13372",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:13374",
+    "en": "Soulstealer Mantle",
+    "ko": "영혼강탈자 어깨보호대",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/13374",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:13376",
+    "en": "Royal Tribunal Cloak",
+    "ko": "왕실법관 망토",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/13376",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:13382",
+    "en": "Cannonball Runner",
+    "ko": "휴대용 대포",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/13382",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:13385",
+    "en": "Tome of Knowledge",
+    "ko": "지식의 고서",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/13385",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:13387",
+    "en": "Foresight Girdle",
+    "ko": "선견지명 벨트",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/13387",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:13390",
+    "en": "The Postmaster's Band",
+    "ko": "우체국장의 머리띠",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/13390",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:13402",
+    "en": "Timmy's Galoshes",
+    "ko": "티미의 장화",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/13402",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:13404",
+    "en": "Mask of the Unforgiven",
+    "ko": "용서받지 못한 자의 복면",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/13404",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:13515",
+    "en": "Ramstein's Lightning Bolts",
+    "ko": "람스타인의 번개 나사",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/13515",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:13524",
+    "en": "Skull of Burning Shadows",
+    "ko": "불타는 어둠의 해골",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/13524",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:13532",
+    "en": "Darkspinner Claws",
+    "ko": "암흑돌기 발톱",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/13532",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:13535",
+    "en": "Coldtouch Phantom Wraps",
+    "ko": "얼음손길의 환영로브",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/13535",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:13956",
+    "en": "Clutch of Andros",
+    "ko": "안드로스의 손아귀",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/13956",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:13957",
+    "en": "Gargoyle Slashers",
+    "ko": "가고일 갈퀴발톱",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/13957",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:13961",
+    "en": "Halycon's Muzzle",
+    "ko": "할리콘의 재갈",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/13961",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:13963",
+    "en": "Voone's Vice Grips",
+    "ko": "부네의 사술 장갑",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/13963",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:13966",
+    "en": "Mark of Tyranny",
+    "ko": "폭정의 징표",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/13966",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:13967",
+    "en": "Windreaver Greaves",
+    "ko": "칼날바람 경갑",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/13967",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:13968",
+    "en": "Eye of the Beast",
+    "ko": "괴수의 눈",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/13968",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:13983",
+    "en": "Gravestone War Axe",
+    "ko": "묘석 전투도끼",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/13983",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:14300",
+    "en": "Bonecaster's Cape",
+    "ko": "해골술사 단망토",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/14300?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:14313",
+    "en": "Celestial Cape",
+    "ko": "천공 단망토",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/14313?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:14321",
+    "en": "Resplendent Cloak",
+    "ko": "눈부신 망토",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/14321?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:14331",
+    "en": "Eternal Cloak",
+    "ko": "무한 망토",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/14331?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:14465",
+    "en": "Elunarian Belt",
+    "ko": "엘루나리안 허리띠",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/14465?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:14503",
+    "en": "Death's Clutch",
+    "ko": "죽음의 손아귀",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/14503",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:14577",
+    "en": "Skullsmoke Pants",
+    "ko": "연기해골 바지",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/14577",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:14612",
+    "en": "Bloodmail Legguards",
+    "ko": "피고리 다리보호대",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/14612",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:14614",
+    "en": "Bloodmail Belt",
+    "ko": "피고리 허리띠",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/14614",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:14615",
+    "en": "Bloodmail Gauntlets",
+    "ko": "피고리 건틀릿",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/14615",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:14930",
+    "en": "Lofty Shield",
+    "ko": "위엄 방패",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/14930?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:14964",
+    "en": "High Chief's Shield",
+    "ko": "대족장 방패",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/14964?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:14973",
+    "en": "Glorious Shield",
+    "ko": "명예 방패",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/14973?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:14982",
+    "en": "Exalted Shield",
+    "ko": "기상 방패",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/14982?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:15171",
+    "en": "Potent Boots",
+    "ko": "강력 장화",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/15171?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:15181",
+    "en": "Praetorian Boots",
+    "ko": "근위병 장화",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/15181?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:15185",
+    "en": "Praetorian Coif",
+    "ko": "근위병 코이프",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/15185?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:15188",
+    "en": "Grand Armguards",
+    "ko": "대용사 손목보호대",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/15188?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:15189",
+    "en": "Grand Boots",
+    "ko": "대용사 장화",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/15189?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:15190",
+    "en": "Grand Cloak",
+    "ko": "대용사 망토",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/15190?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:15191",
+    "en": "Grand Belt",
+    "ko": "대용사 허리띠",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/15191?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:15192",
+    "en": "Grand Gauntlets",
+    "ko": "대용사 건틀릿",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/15192?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:15193",
+    "en": "Grand Crown",
+    "ko": "대용사 왕관",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/15193?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:15194",
+    "en": "Grand Legguards",
+    "ko": "대용사 다리보호대",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/15194?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:15195",
+    "en": "Grand Breastplate",
+    "ko": "대용사 흉갑",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/15195?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:15265",
+    "en": "Painbringer",
+    "ko": "고통 인도자",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/15265?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:15266",
+    "en": "Fierce Mauler",
+    "ko": "섬뜩한 마울",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/15266?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:15267",
+    "en": "Brutehammer",
+    "ko": "투사망치",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/15267?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:15272",
+    "en": "Razor Axe",
+    "ko": "서슬 도끼",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/15272?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:15273",
+    "en": "Death Striker",
+    "ko": "돌개날 도끼",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/15273?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:15276",
+    "en": "Magus Long Staff",
+    "ko": "마도사 지팡이",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/15276?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:15278",
+    "en": "Solstice Staff",
+    "ko": "극점 지팡이",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/15278?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:15389",
+    "en": "Jadefire Sabatons",
+    "ko": "비취불꽃 발덮개",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/15389?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:15391",
+    "en": "Jadefire Cap",
+    "ko": "비취불꽃 모자",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/15391?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:15421",
+    "en": "Shroud of the Exile",
+    "ko": "망명의 외투",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/15421",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:15425",
+    "en": "Peerless Bracers",
+    "ko": "무쌍 팔보호구",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/15425?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:15426",
+    "en": "Peerless Boots",
+    "ko": "무쌍 장화",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/15426?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:15427",
+    "en": "Peerless Cloak",
+    "ko": "무쌍 망토",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/15427?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:15429",
+    "en": "Peerless Gloves",
+    "ko": "무쌍 장갑",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/15429?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:15430",
+    "en": "Peerless Headband",
+    "ko": "무쌍 머리띠",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/15430?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:15431",
+    "en": "Peerless Leggings",
+    "ko": "무쌍 다리보호구",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/15431?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:15433",
+    "en": "Peerless Armor",
+    "ko": "무쌍 갑옷",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/15433?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:15434",
+    "en": "Supreme Sash",
+    "ko": "궁극 장식띠",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/15434?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:15435",
+    "en": "Supreme Shoes",
+    "ko": "궁극 신발",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/15435?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:15436",
+    "en": "Supreme Bracers",
+    "ko": "궁극 팔보호구",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/15436?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:15437",
+    "en": "Supreme Cape",
+    "ko": "궁극 단망토",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/15437?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:15438",
+    "en": "Supreme Gloves",
+    "ko": "궁극 장갑",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/15438?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:15439",
+    "en": "Supreme Crown",
+    "ko": "궁극 왕관",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/15439?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:15440",
+    "en": "Supreme Leggings",
+    "ko": "궁극 다리보호구",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/15440?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:15441",
+    "en": "Supreme Shoulders",
+    "ko": "궁극 어깨보호구",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/15441?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:15442",
+    "en": "Supreme Breastplate",
+    "ko": "궁극 흉갑",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/15442?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:15642",
+    "en": "Ironhide Greaves",
+    "ko": "무쇠가죽 경갑",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/15642?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:15648",
+    "en": "Ironhide Shield",
+    "ko": "무쇠가죽 방패",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/15648?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:15657",
+    "en": "Merciless Shield",
+    "ko": "무자비 방패",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/15657?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:15658",
+    "en": "Impenetrable Sabatons",
+    "ko": "철통 발덮개",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/15658?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:15659",
+    "en": "Impenetrable Bindings",
+    "ko": "철통 손목띠",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/15659?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:15660",
+    "en": "Impenetrable Breastplate",
+    "ko": "철통 흉갑",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/15660?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:15661",
+    "en": "Impenetrable Cloak",
+    "ko": "철통 망토",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/15661?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:15664",
+    "en": "Impenetrable Helmet",
+    "ko": "철통 투구",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/15664?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:15665",
+    "en": "Impenetrable Legguards",
+    "ko": "철통 다리보호대",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/15665?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:15666",
+    "en": "Impenetrable Pauldrons",
+    "ko": "철통 어깨갑옷",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/15666?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:15667",
+    "en": "Impenetrable Wall",
+    "ko": "철통 철벽방패",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/15667?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:15668",
+    "en": "Magnificent Bracers",
+    "ko": "고결 팔보호구",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/15668?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:15669",
+    "en": "Magnificent Breastplate",
+    "ko": "고결 흉갑",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/15669?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:15670",
+    "en": "Magnificent Helmet",
+    "ko": "고결 투구",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/15670?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:15671",
+    "en": "Magnificent Cloak",
+    "ko": "고결 망토",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/15671?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:15672",
+    "en": "Magnificent Gauntlets",
+    "ko": "고결 건틀릿",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/15672?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:15673",
+    "en": "Magnificent Belt",
+    "ko": "고결 허리띠",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/15673?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:15674",
+    "en": "Magnificent Greaves",
+    "ko": "고결 경갑",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/15674?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:15675",
+    "en": "Magnificent Guard",
+    "ko": "고결 수호방패",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/15675?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:15676",
+    "en": "Magnificent Leggings",
+    "ko": "고결 다리보호구",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/15676?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:15677",
+    "en": "Magnificent Shoulders",
+    "ko": "고결 어깨보호구",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/15677?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:15678",
+    "en": "Triumphant Sabatons",
+    "ko": "승전 발덮개",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/15678?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:15679",
+    "en": "Triumphant Bracers",
+    "ko": "승전 팔보호구",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/15679?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:15680",
+    "en": "Triumphant Chestpiece",
+    "ko": "승전 흉갑",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/15680?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:15681",
+    "en": "Triumphant Cloak",
+    "ko": "승전 망토",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/15681?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:15682",
+    "en": "Triumphant Gauntlets",
+    "ko": "승전 건틀릿",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/15682?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:15683",
+    "en": "Triumphant Girdle",
+    "ko": "승전 벨트",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/15683?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:15684",
+    "en": "Triumphant Skullcap",
+    "ko": "승전 투구",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/15684?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:15685",
+    "en": "Triumphant Legplates",
+    "ko": "승전 다리갑옷",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/15685?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:15686",
+    "en": "Triumphant Shoulder Pads",
+    "ko": "승전 어깨보호구",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/15686?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:15687",
+    "en": "Triumphant Shield",
+    "ko": "승전 방패",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/15687?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:15693",
+    "en": "Grand Shoulders",
+    "ko": "대용사 어깨보호구",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/15693?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:15694",
+    "en": "Merciless Greaves",
+    "ko": "무자비 경갑",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/15694?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:15873",
+    "en": "Ragged John's Neverending Cup",
+    "ko": "털보 존의 마법 술잔",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/15873",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:15887",
+    "en": "Heroic Guard",
+    "ko": "영웅 수호방패",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/15887?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:16666",
+    "en": "Vest of Elements",
+    "ko": "정령의 조끼",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/16666?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:16671",
+    "en": "Bindings of Elements",
+    "ko": "정령의 손목띠",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/16671?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:16672",
+    "en": "Gauntlets of Elements",
+    "ko": "정령의 건틀릿",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/16672?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:16673",
+    "en": "Cord of Elements",
+    "ko": "정령의 장식끈",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/16673?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:16674",
+    "en": "Beaststalker's Tunic",
+    "ko": "야수추적자 튜닉",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/16674?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:16678",
+    "en": "Beaststalker's Pants",
+    "ko": "야수추적자 바지",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/16678?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:16680",
+    "en": "Beaststalker's Belt",
+    "ko": "야수추적자 허리띠",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/16680?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:16685",
+    "en": "Magister's Belt",
+    "ko": "원소술사 허리띠",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/16685?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:16686",
+    "en": "Magister's Crown",
+    "ko": "원소술사 관",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/16686?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:16687",
+    "en": "Magister's Leggings",
+    "ko": "원소술사 다리보호구",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/16687?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:16688",
+    "en": "Magister's Robes",
+    "ko": "원소술사 로브",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/16688?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:16689",
+    "en": "Magister's Mantle",
+    "ko": "원소술사 어깨보호대",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/16689?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:16698",
+    "en": "Dreadmist Mask",
+    "ko": "공포의안개 복면",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/16698?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:16705",
+    "en": "Dreadmist Wraps",
+    "ko": "공포의안개 장갑",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/16705?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:16711",
+    "en": "Shadowcraft Boots",
+    "ko": "어둠추적자 장화",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/16711?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:16714",
+    "en": "Wildheart Bracers",
+    "ko": "자연의정수 팔보호구",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/16714?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:16721",
+    "en": "Shadowcraft Tunic",
+    "ko": "어둠추적자 튜닉",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/16721?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:17007",
+    "en": "Stonerender Gauntlets",
+    "ko": "대지진의 건틀릿",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/17007",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:17044",
+    "en": "Will of the Martyr",
+    "ko": "순교자의 결의",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/17044",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:17714",
+    "en": "Bracers of the Stone Princess",
+    "ko": "바위 공주의 팔보호구",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/17714",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:17715",
+    "en": "Eye of Theradras",
+    "ko": "테라드라스의 눈",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/17715",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:17732",
+    "en": "Rotgrip Mantle",
+    "ko": "썩은아귀 어깨보호대",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/17732",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:17737",
+    "en": "Cloud Stone",
+    "ko": "구름 수정구",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/17737",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:18102",
+    "en": "Dragonrider Boots",
+    "ko": "용기사 장화",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/18102",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:18103",
+    "en": "Band of Rumination",
+    "ko": "묵상의 고리",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/18103",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:18314",
+    "en": "Ring of Demonic Guile",
+    "ko": "악령들린 책략의 반지",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/18314",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:18316",
+    "en": "Obsidian Bauble",
+    "ko": "흑요석 구슬",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/18316",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:18317",
+    "en": "Tempest Talisman",
+    "ko": "돌개바람 부적",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/18317",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:18322",
+    "en": "Waterspout Boots",
+    "ko": "용오름 장화",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/18322",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:18324",
+    "en": "Waveslicer",
+    "ko": "서슬물결 도끼",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/18324",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:18349",
+    "en": "Gauntlets of Accuracy",
+    "ko": "적중의 건틀릿",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/18349",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:18367",
+    "en": "Gordok's Gauntlets",
+    "ko": "고르독의 건틀릿",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/18367",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:18368",
+    "en": "Gordok's Gloves",
+    "ko": "고르독의 장갑",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/18368",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:18370",
+    "en": "Vigilance Charm",
+    "ko": "경계의 부적",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/18370",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:18371",
+    "en": "Mindtap Talisman",
+    "ko": "자각의 부적",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/18371",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:18373",
+    "en": "Chestplate of Tranquility",
+    "ko": "평온의 흉갑",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/18373",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:18375",
+    "en": "Bracers of the Eclipse",
+    "ko": "쇠퇴의 팔보호구",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/18375",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:18378",
+    "en": "Silvermoon Leggings",
+    "ko": "실버문 다리보호구",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/18378",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:18387",
+    "en": "Brightspark Gloves",
+    "ko": "섬광의 장갑",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/18387",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:18389",
+    "en": "Cloak of the Cosmos",
+    "ko": "질서의 망토",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/18389",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:18391",
+    "en": "Eyestalk Cord",
+    "ko": "눈자루 장식끈",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/18391",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:18393",
+    "en": "Warpwood Binding",
+    "ko": "굽이나무 허리띠",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/18393",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:18397",
+    "en": "Elder Magus Pendant",
+    "ko": "장로 마법사 펜던트",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/18397",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:18420",
+    "en": "Bonecrusher",
+    "ko": "해골 파쇄기",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/18420",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:18485",
+    "en": "Observer's Shield",
+    "ko": "정찰병의 방패",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/18485",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:18496",
+    "en": "Heliotrope Cloak",
+    "ko": "양꽃마리 망토",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/18496",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:18497",
+    "en": "Sublime Wristguards",
+    "ko": "고귀의 손목보호구",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/18497",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:18500",
+    "en": "Tarnished Elven Ring",
+    "ko": "빛바랜 엘프 반지",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/18500",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:18524",
+    "en": "Leggings of Destruction",
+    "ko": "파괴의 다리보호구",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/18524",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:18530",
+    "en": "Ogre Forged Hauberk",
+    "ko": "오우거가 벼려낸 갑옷",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/18530",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:18534",
+    "en": "Rod of the Ogre Magi",
+    "ko": "오우거 마법사의 지팡이",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/18534",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:18537",
+    "en": "Counterattack Lodestone",
+    "ko": "반격의 자철광",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/18537",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:18681",
+    "en": "Burial Shawl",
+    "ko": "석실 어깨걸이",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/18681",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:18695",
+    "en": "Spellbound Tome",
+    "ko": "마력의 고서",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/18695",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:18709",
+    "en": "Arena Wristguards",
+    "ko": "투기장 손목보호구",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/18709?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:18720",
+    "en": "Shroud of the Nathrezim",
+    "ko": "나스레짐의 견장",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/18720",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:18734",
+    "en": "Pale Moon Cloak",
+    "ko": "잿빛 달망토",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/18734",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:18759",
+    "en": "Malicious Axe",
+    "ko": "악의의 도끼",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/18759",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:20369",
+    "en": "Azurite Fists",
+    "ko": "아주라이트 장갑",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/20369",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:22208",
+    "en": "Lavastone Hammer",
+    "ko": "화산암 망치",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/22208",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:22231",
+    "en": "Kayser's Boots of Precision",
+    "ko": "적중의 케이저 장화",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/22231",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:22232",
+    "en": "Marksman's Girdle",
+    "ko": "명사수의 벨트",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/22232",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:22240",
+    "en": "Greaves of Withering Despair",
+    "ko": "샘솟는 희망의 경갑",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/22240",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:22242",
+    "en": "Verek's Leash",
+    "ko": "베레크의 사슬",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/22242",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:22253",
+    "en": "Tome of the Lost",
+    "ko": "길잃은자의 고서",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/22253",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:22267",
+    "en": "Spellweaver's Turban",
+    "ko": "주문술사의 터번",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/22267",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:22268",
+    "en": "Draconic Infused Emblem",
+    "ko": "용력의 문장",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/22268",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:22275",
+    "en": "Firemoss Boots",
+    "ko": "불꽃이끼 장화",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/22275",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:22321",
+    "en": "Heart of Wyrmthalak",
+    "ko": "웜타라크의 심장",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/22321",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:22395",
+    "en": "Totem of Rage",
+    "ko": "격노의 토템",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/22395",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:22403",
+    "en": "Nacreous Shell Necklace",
+    "ko": "진주 껍질 목걸이",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/22403",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:22409",
+    "en": "Tunic of the Crescent Moon",
+    "ko": "초승달 튜닉",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/22409",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:22412",
+    "en": "Thuzadin Mantle",
+    "ko": "투자딘 어깨보호대",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/22412",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:22433",
+    "en": "Don Mauricio's Band of Domination",
+    "ko": "지배의 돈 마우리쇼 고리",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/22433",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:23200",
+    "en": "Totem of Sustaining",
+    "ko": "지탱의 토템",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/23200",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:260219",
+    "en": "Engraved Band",
+    "ko": "의장 고리",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/260219",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:270125",
+    "en": "Satyrhide Armbands",
+    "ko": "사티로스가죽 완장",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/270125",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:274599",
+    "en": "Oathbound Bracers",
+    "ko": "서약의 결속 팔보호구",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/274599",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:276737",
+    "en": "Cloak of the Tidemistress",
+    "ko": "해일여제의 망토",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/276737",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:276740",
+    "en": "Sentimental Locket",
+    "ko": "추억 어린 목걸이",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/276740",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:276746",
+    "en": "Defias Enforcer's Legguards",
+    "ko": "데피아즈단 집행자의 다리보호대",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/276746",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:277117",
+    "en": "Savage Gladiator Shoulders",
+    "ko": "잔인한 검투사의 어깨보호구",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/277117",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:279833",
+    "en": "Courier's Clasp",
+    "ko": "급사의 죔쇠",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/279833",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:280011",
+    "en": "Deeproar Cord",
+    "ko": "깊은포효 장식끈",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/280011",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:280018",
+    "en": "Hammer of Thundering Hooves",
+    "ko": "우레의 발굽의 망치",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/280018",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:280032",
+    "en": "Bolt's Charged Eyeball",
+    "ko": "쏜살의 전하 눈알",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/280032",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:280056",
+    "en": "Flameslash Crescent",
+    "ko": "불꽃절단 초승달 도끼",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/280056",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:280057",
+    "en": "Robes of Dark Summons",
+    "ko": "암흑 소환의 로브",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/280057",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:280065",
+    "en": "Behemoth Bones",
+    "ko": "거수의 뼈",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/280065",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:280074",
+    "en": "Scalding Flamehoof",
+    "ko": "끓어오르는 불꽃발굽",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/280074",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:280078",
+    "en": "Apprentice's Protective Treads",
+    "ko": "수습생의 보호 발보호대",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/280078",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:280084",
+    "en": "Furbolg Rib Protector",
+    "ko": "펄볼그 갈비뼈 보호대",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/280084",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:282704",
+    "en": "Shadow Council Apprentice's Mantle",
+    "ko": "어둠의 의회 수습생의 어깨덧옷",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/282704",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:284086",
+    "en": "Scarlet Executioner's Guise",
+    "ko": "붉은십자군 사형집행인의 가면",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/284086",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:284097",
+    "en": "Everstaring Abomination Eye",
+    "ko": "늘 응시하는 누더기골렘의 눈",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/284097",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:284257",
+    "en": "Icesworn Decapitator",
+    "ko": "얼음서약 참수도끼",
+    "category": "item",
+    "source": "https://nether.wowhead.com/forever/tooltip/item/284257?locale=1",
+    "method": "Wowhead Forever"
+  },
+  {
+    "key": "item:284866",
+    "en": "Windserpent Scaled Cloak",
+    "ko": "천둥매 비늘 망토",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/284866",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:286989",
+    "en": "Violet Sorcerer's Wraps",
+    "ko": "보랏빛 마술사의 싸개",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/286989",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:287018",
+    "en": "Compound Gloves",
+    "ko": "복합 장갑",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/287018",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:287019",
+    "en": "Defias Enforcer's Mask",
+    "ko": "데피아즈단 집행자의 복면",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/287019",
+    "method": "Forever Assist in-game addon"
+  },
+  {
+    "key": "item:287035",
+    "en": "Demon Worshipper's Necklace",
+    "ko": "악마 숭배자의 목걸이",
+    "category": "item",
+    "source": "https://www.forever-assist.com/items/287035",
+    "method": "Forever Assist in-game addon"
+  }
+]

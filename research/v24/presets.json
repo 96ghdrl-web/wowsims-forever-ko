@@ -1,0 +1,757 @@
+{
+  "presets": 53,
+  "eligible": 220,
+  "alreadyLocalized": 130,
+  "records": [
+    {
+      "key": "item:871",
+      "en": "Flurry Axe",
+      "ko": "질풍의 도끼",
+      "category": "phase1-preset",
+      "method": "Wowhead Forever",
+      "source": "https://www.wowhead.com/forever/ko/item=871",
+      "sourceId": 871
+    },
+    {
+      "key": "item:6622",
+      "en": "Sword of Zeal",
+      "ko": "열정의 검",
+      "category": "phase1-preset",
+      "method": "Wowhead Forever",
+      "source": "https://www.wowhead.com/forever/ko/item=6622",
+      "sourceId": 6622
+    },
+    {
+      "key": "item:9449",
+      "en": "Manual Crowd Pummeler",
+      "ko": "수동 고철 압축기",
+      "category": "phase1-preset",
+      "method": "Wowhead Forever",
+      "source": "https://www.wowhead.com/forever/ko/item=9449",
+      "sourceId": 9449
+    },
+    {
+      "key": "item:11684",
+      "en": "Ironfoe",
+      "category": "phase1-preset",
+      "sourceId": 11684,
+      "ko": "무쇠폭군",
+      "source": "https://www.forever-assist.com/items/11684",
+      "method": "Forever Assist in-game addon"
+    },
+    {
+      "key": "item:11811",
+      "en": "Smoking Heart of the Mountain",
+      "ko": "연기나는 산의 정수",
+      "category": "phase1-preset",
+      "method": "Wowhead Forever",
+      "source": "https://www.wowhead.com/forever/ko/item=11811",
+      "sourceId": 11811
+    },
+    {
+      "key": "item:11815",
+      "en": "Hand of Justice",
+      "category": "phase1-preset",
+      "sourceId": 11815,
+      "ko": "심판의 손길",
+      "source": "https://www.forever-assist.com/items/11815",
+      "method": "Forever Assist in-game addon"
+    },
+    {
+      "key": "item:12590",
+      "en": "Felstriker",
+      "category": "phase1-preset",
+      "sourceId": 12590,
+      "ko": "필살의 비수",
+      "source": "https://www.forever-assist.com/items/12590",
+      "method": "Forever Assist in-game addon"
+    },
+    {
+      "key": "item:12653",
+      "en": "Riphook",
+      "category": "phase1-preset",
+      "sourceId": 12653,
+      "ko": "갈퀴올가미",
+      "source": "https://www.forever-assist.com/items/12653",
+      "method": "Forever Assist in-game addon"
+    },
+    {
+      "key": "item:12936",
+      "en": "Battleborn Armbraces",
+      "category": "phase1-preset",
+      "sourceId": 12936,
+      "ko": "전투판금 손목보호대",
+      "source": "https://www.forever-assist.com/items/12936",
+      "method": "Forever Assist in-game addon"
+    },
+    {
+      "key": "item:13170",
+      "en": "Skyshroud Leggings",
+      "category": "phase1-preset",
+      "sourceId": 13170,
+      "ko": "하늘구름 다리보호구",
+      "source": "https://www.forever-assist.com/items/13170",
+      "method": "Forever Assist in-game addon"
+    },
+    {
+      "key": "item:13285",
+      "en": "The Blackrock Slicer",
+      "category": "phase1-preset",
+      "sourceId": 13285,
+      "ko": "검은바위 학살자",
+      "source": "https://www.forever-assist.com/items/13285",
+      "method": "Forever Assist in-game addon"
+    },
+    {
+      "key": "item:13396",
+      "en": "Skul's Ghastly Touch",
+      "category": "phase1-preset",
+      "sourceId": 13396,
+      "ko": "스컬의 오싹한 손길",
+      "source": "https://www.forever-assist.com/items/13396",
+      "method": "Forever Assist in-game addon"
+    },
+    {
+      "key": "item:13400",
+      "en": "Vambraces of the Sadist",
+      "category": "phase1-preset",
+      "sourceId": 13400,
+      "ko": "학대의 완갑",
+      "source": "https://www.forever-assist.com/items/13400",
+      "method": "Forever Assist in-game addon"
+    },
+    {
+      "key": "item:13409",
+      "en": "Tearfall Bracers",
+      "category": "phase1-preset",
+      "sourceId": 13409,
+      "ko": "눈물바다 팔보호구",
+      "source": "https://www.forever-assist.com/items/13409",
+      "method": "Forever Assist in-game addon"
+    },
+    {
+      "key": "item:13498",
+      "en": "Handcrafted Mastersmith Leggings",
+      "category": "phase1-preset",
+      "sourceId": 13498,
+      "ko": "장인의 수제 다리보호구",
+      "source": "https://www.forever-assist.com/items/13498",
+      "method": "Forever Assist in-game addon"
+    },
+    {
+      "key": "item:13937",
+      "en": "Headmaster's Charge",
+      "category": "phase1-preset",
+      "sourceId": 13937,
+      "ko": "교장의 해골지팡이",
+      "source": "https://www.forever-assist.com/items/13937",
+      "method": "Forever Assist in-game addon"
+    },
+    {
+      "key": "item:13938",
+      "en": "Bonecreeper Stylus",
+      "category": "phase1-preset",
+      "sourceId": 13938,
+      "ko": "가시해골 쐐기",
+      "source": "https://www.forever-assist.com/items/13938",
+      "method": "Forever Assist in-game addon"
+    },
+    {
+      "key": "item:16722",
+      "en": "Lightforge Bracers",
+      "ko": "성전사 팔보호구",
+      "category": "phase1-preset",
+      "method": "Wowhead Forever",
+      "source": "https://www.wowhead.com/forever/ko/item=16722",
+      "sourceId": 16722
+    },
+    {
+      "key": "item:16725",
+      "en": "Lightforge Boots",
+      "ko": "성전사 장화",
+      "category": "phase1-preset",
+      "method": "Wowhead Forever",
+      "source": "https://www.wowhead.com/forever/ko/item=16725",
+      "sourceId": 16725
+    },
+    {
+      "key": "item:16726",
+      "en": "Lightforge Breastplate",
+      "ko": "성전사 흉갑",
+      "category": "phase1-preset",
+      "method": "Wowhead Forever",
+      "source": "https://www.wowhead.com/forever/ko/item=16726",
+      "sourceId": 16726
+    },
+    {
+      "key": "item:16728",
+      "en": "Lightforge Legplates",
+      "ko": "성전사 다리갑옷",
+      "category": "phase1-preset",
+      "method": "Wowhead Forever",
+      "source": "https://www.wowhead.com/forever/ko/item=16728",
+      "sourceId": 16728
+    },
+    {
+      "key": "item:18323",
+      "en": "Satyr's Bow",
+      "category": "phase1-preset",
+      "sourceId": 18323,
+      "ko": "사티로스의 활",
+      "source": "https://www.forever-assist.com/items/18323",
+      "method": "Forever Assist in-game addon"
+    },
+    {
+      "key": "item:18392",
+      "en": "Distracting Dagger",
+      "category": "phase1-preset",
+      "sourceId": 18392,
+      "ko": "혼돈의 단검",
+      "source": "https://www.forever-assist.com/items/18392",
+      "method": "Forever Assist in-game addon"
+    },
+    {
+      "key": "item:18531",
+      "en": "Unyielding Maul",
+      "category": "phase1-preset",
+      "sourceId": 18531,
+      "ko": "단호의 마울",
+      "source": "https://www.forever-assist.com/items/18531",
+      "method": "Forever Assist in-game addon"
+    },
+    {
+      "key": "item:18686",
+      "en": "Bone Golem Shoulders",
+      "category": "phase1-preset",
+      "sourceId": 18686,
+      "ko": "해골 골렘 어깨보호구",
+      "source": "https://www.forever-assist.com/items/18686",
+      "method": "Forever Assist in-game addon"
+    },
+    {
+      "key": "item:18691",
+      "en": "Dark Advisor's Pendant",
+      "category": "phase1-preset",
+      "sourceId": 18691,
+      "ko": "암흑의 조언자 목걸이",
+      "source": "https://www.forever-assist.com/items/18691",
+      "method": "Forever Assist in-game addon"
+    },
+    {
+      "key": "item:22241",
+      "en": "Dark Warder's Pauldrons",
+      "category": "phase1-preset",
+      "sourceId": 22241,
+      "ko": "암흑문지기의 어깨갑옷",
+      "source": "https://www.forever-assist.com/items/22241",
+      "method": "Forever Assist in-game addon"
+    },
+    {
+      "key": "item:22397",
+      "en": "Idol of Ferocity",
+      "category": "phase1-preset",
+      "sourceId": 22397,
+      "ko": "야성의 우상",
+      "source": "https://www.forever-assist.com/items/22397",
+      "method": "Forever Assist in-game addon"
+    },
+    {
+      "key": "item:23198",
+      "en": "Idol of Brutality",
+      "category": "phase1-preset",
+      "sourceId": 23198,
+      "ko": "야성의 우상",
+      "source": "https://www.forever-assist.com/items/23198",
+      "method": "Forever Assist in-game addon"
+    },
+    {
+      "key": "item:226772",
+      "en": "Feralheart Sash",
+      "ko": "야생의정수 장식띠",
+      "category": "phase1-preset",
+      "method": "Wowhead Forever",
+      "source": "https://www.wowhead.com/forever/ko/item=226772",
+      "sourceId": 226772
+    },
+    {
+      "key": "item:226773",
+      "en": "Feralheart Cowl",
+      "ko": "야생의정수 두건",
+      "category": "phase1-preset",
+      "method": "Wowhead Forever",
+      "source": "https://www.wowhead.com/forever/ko/item=226773",
+      "sourceId": 226773
+    },
+    {
+      "key": "item:226774",
+      "en": "Feralheart Galoshes",
+      "ko": "야생의정수 덧장화",
+      "category": "phase1-preset",
+      "method": "Wowhead Forever",
+      "source": "https://www.wowhead.com/forever/ko/item=226774",
+      "sourceId": 226774
+    },
+    {
+      "key": "item:226776",
+      "en": "Feralheart Vest",
+      "ko": "야생의정수 조끼",
+      "category": "phase1-preset",
+      "method": "Wowhead Forever",
+      "source": "https://www.wowhead.com/forever/ko/item=226776",
+      "sourceId": 226776
+    },
+    {
+      "key": "item:226777",
+      "en": "Feralheart Hands",
+      "ko": "야생의정수 손보호구",
+      "category": "phase1-preset",
+      "method": "Wowhead Forever",
+      "source": "https://www.wowhead.com/forever/ko/item=226777",
+      "sourceId": 226777
+    },
+    {
+      "key": "item:226778",
+      "en": "Feralheart Spaulders",
+      "ko": "야생의정수 어깨갑옷",
+      "category": "phase1-preset",
+      "method": "Wowhead Forever",
+      "source": "https://www.wowhead.com/forever/ko/item=226778",
+      "sourceId": 226778
+    },
+    {
+      "key": "item:226788",
+      "en": "Feralheart Bands",
+      "ko": "야생의정수 손목매듭",
+      "category": "phase1-preset",
+      "method": "Wowhead Forever",
+      "source": "https://www.wowhead.com/forever/ko/item=226788",
+      "sourceId": 226788
+    },
+    {
+      "key": "item:226790",
+      "en": "Feralheart Epaulets",
+      "ko": "야생의정수 견장",
+      "category": "phase1-preset",
+      "method": "Wowhead Forever",
+      "source": "https://www.wowhead.com/forever/ko/item=226790",
+      "sourceId": 226790
+    },
+    {
+      "key": "item:226792",
+      "en": "Feralheart Cap",
+      "ko": "야생의정수 모자",
+      "category": "phase1-preset",
+      "method": "Wowhead Forever",
+      "source": "https://www.wowhead.com/forever/ko/item=226792",
+      "sourceId": 226792
+    },
+    {
+      "key": "item:226794",
+      "en": "Feralheart Walkers",
+      "ko": "야생의정수 보행화",
+      "category": "phase1-preset",
+      "method": "Wowhead Forever",
+      "source": "https://www.wowhead.com/forever/ko/item=226794",
+      "sourceId": 226794
+    },
+    {
+      "key": "item:226796",
+      "en": "Feralheart Wristguards",
+      "ko": "야생의정수 손목보호구",
+      "category": "phase1-preset",
+      "method": "Wowhead Forever",
+      "source": "https://www.wowhead.com/forever/ko/item=226796",
+      "sourceId": 226796
+    },
+    {
+      "key": "item:226798",
+      "en": "Feralheart Pauldrons",
+      "ko": "야생의정수 견갑",
+      "category": "phase1-preset",
+      "method": "Wowhead Forever",
+      "source": "https://www.wowhead.com/forever/ko/item=226798",
+      "sourceId": 226798
+    },
+    {
+      "key": "item:226799",
+      "en": "Feralheart Legguards",
+      "ko": "야생의정수 다리보호대",
+      "category": "phase1-preset",
+      "method": "Wowhead Forever",
+      "source": "https://www.wowhead.com/forever/ko/item=226799",
+      "sourceId": 226799
+    },
+    {
+      "key": "item:226801",
+      "en": "Feralheart Faceguard",
+      "ko": "야생의정수 얼굴보호대",
+      "category": "phase1-preset",
+      "method": "Wowhead Forever",
+      "source": "https://www.wowhead.com/forever/ko/item=226801",
+      "sourceId": 226801
+    },
+    {
+      "key": "item:226803",
+      "en": "Feralheart Treads",
+      "ko": "야생의정수 발보호대",
+      "category": "phase1-preset",
+      "method": "Wowhead Forever",
+      "source": "https://www.wowhead.com/forever/ko/item=226803",
+      "sourceId": 226803
+    },
+    {
+      "key": "item:226804",
+      "en": "Feralheart Armor",
+      "ko": "야생의정수 방어구",
+      "category": "phase1-preset",
+      "method": "Wowhead Forever",
+      "source": "https://www.wowhead.com/forever/ko/item=226804",
+      "sourceId": 226804
+    },
+    {
+      "key": "item:226826",
+      "en": "Darkmantle Spaulders",
+      "ko": "검은장막의 어깨갑옷",
+      "category": "phase1-preset",
+      "method": "Wowhead Forever",
+      "source": "https://www.wowhead.com/forever/ko/item=226826",
+      "sourceId": 226826
+    },
+    {
+      "key": "item:226827",
+      "en": "Darkmantle Pants",
+      "ko": "검은장막의 바지",
+      "category": "phase1-preset",
+      "method": "Wowhead Forever",
+      "source": "https://www.wowhead.com/forever/ko/item=226827",
+      "sourceId": 226827
+    },
+    {
+      "key": "item:226829",
+      "en": "Darkmantle Cap",
+      "ko": "검은장막의 모자",
+      "category": "phase1-preset",
+      "method": "Wowhead Forever",
+      "source": "https://www.wowhead.com/forever/ko/item=226829",
+      "sourceId": 226829
+    },
+    {
+      "key": "item:226830",
+      "en": "Darkmantle Bracers",
+      "ko": "검은장막의 팔보호구",
+      "category": "phase1-preset",
+      "method": "Wowhead Forever",
+      "source": "https://www.wowhead.com/forever/ko/item=226830",
+      "sourceId": 226830
+    },
+    {
+      "key": "item:226831",
+      "en": "Darkmantle Footpads",
+      "ko": "검은장막의 발보호구",
+      "category": "phase1-preset",
+      "method": "Wowhead Forever",
+      "source": "https://www.wowhead.com/forever/ko/item=226831",
+      "sourceId": 226831
+    },
+    {
+      "key": "item:226857",
+      "en": "Battleboots of Heroism",
+      "ko": "무용의 전투장화",
+      "category": "phase1-preset",
+      "method": "Wowhead Forever",
+      "source": "https://www.wowhead.com/forever/ko/item=226857",
+      "sourceId": 226857
+    },
+    {
+      "key": "item:226861",
+      "en": "Gauntlets of Heroism",
+      "ko": "무용의 건틀릿",
+      "category": "phase1-preset",
+      "method": "Wowhead Forever",
+      "source": "https://www.wowhead.com/forever/ko/item=226861",
+      "sourceId": 226861
+    },
+    {
+      "key": "item:226862",
+      "en": "Breastplate of Heroism",
+      "ko": "무용의 흉갑",
+      "category": "phase1-preset",
+      "method": "Wowhead Forever",
+      "source": "https://www.wowhead.com/forever/ko/item=226862",
+      "sourceId": 226862
+    },
+    {
+      "key": "item:226865",
+      "en": "Wristguards of Heroism",
+      "ko": "무용의 손목보호구",
+      "category": "phase1-preset",
+      "method": "Wowhead Forever",
+      "source": "https://www.wowhead.com/forever/ko/item=226865",
+      "sourceId": 226865
+    },
+    {
+      "key": "item:226867",
+      "en": "Pauldrons of Heroism",
+      "ko": "무용의 견갑",
+      "category": "phase1-preset",
+      "method": "Wowhead Forever",
+      "source": "https://www.wowhead.com/forever/ko/item=226867",
+      "sourceId": 226867
+    },
+    {
+      "key": "item:226870",
+      "en": "Handguards of Heroism",
+      "ko": "무용의 손보호대",
+      "category": "phase1-preset",
+      "method": "Wowhead Forever",
+      "source": "https://www.wowhead.com/forever/ko/item=226870",
+      "sourceId": 226870
+    },
+    {
+      "key": "item:226881",
+      "en": "Beastmaster's Treads",
+      "ko": "야수왕의 발보호대",
+      "category": "phase1-preset",
+      "method": "Wowhead Forever",
+      "source": "https://www.wowhead.com/forever/ko/item=226881",
+      "sourceId": 226881
+    },
+    {
+      "key": "item:226885",
+      "en": "Beastmaster's Bindings",
+      "ko": "야수왕의 손목띠",
+      "category": "phase1-preset",
+      "method": "Wowhead Forever",
+      "source": "https://www.wowhead.com/forever/ko/item=226885",
+      "sourceId": 226885
+    },
+    {
+      "key": "item:226910",
+      "en": "Deathmist Leggings",
+      "ko": "죽음의안개 다리보호구",
+      "category": "phase1-preset",
+      "method": "Wowhead Forever",
+      "source": "https://www.wowhead.com/forever/ko/item=226910",
+      "sourceId": 226910
+    },
+    {
+      "key": "item:226911",
+      "en": "Deathmist Wraps",
+      "ko": "죽음의안개 장갑",
+      "category": "phase1-preset",
+      "method": "Wowhead Forever",
+      "source": "https://www.wowhead.com/forever/ko/item=226911",
+      "sourceId": 226911
+    },
+    {
+      "key": "item:226929",
+      "en": "Sorcerer's Bindings",
+      "ko": "마술사의 손목띠",
+      "category": "phase1-preset",
+      "method": "Wowhead Forever",
+      "source": "https://www.wowhead.com/forever/ko/item=226929",
+      "sourceId": 226929
+    },
+    {
+      "key": "item:226930",
+      "en": "Sorcerer's Gauntlets",
+      "ko": "마술사의 건틀릿",
+      "category": "phase1-preset",
+      "method": "Wowhead Forever",
+      "source": "https://www.wowhead.com/forever/ko/item=226930",
+      "sourceId": 226930
+    },
+    {
+      "key": "item:226931",
+      "en": "Sorcerer's Sandals",
+      "ko": "마술사의 덧신",
+      "category": "phase1-preset",
+      "method": "Wowhead Forever",
+      "source": "https://www.wowhead.com/forever/ko/item=226931",
+      "sourceId": 226931
+    },
+    {
+      "key": "item:226933",
+      "en": "Sorcerer's Leggings",
+      "ko": "마술사의 다리보호구",
+      "category": "phase1-preset",
+      "method": "Wowhead Forever",
+      "source": "https://www.wowhead.com/forever/ko/item=226933",
+      "sourceId": 226933
+    },
+    {
+      "key": "item:226935",
+      "en": "Sorcerer's Crown",
+      "ko": "마술사의 관",
+      "category": "phase1-preset",
+      "method": "Wowhead Forever",
+      "source": "https://www.wowhead.com/forever/ko/item=226935",
+      "sourceId": 226935
+    },
+    {
+      "key": "item:226936",
+      "en": "Sorcerer's Mantle",
+      "ko": "마술사의 어깨보호대",
+      "category": "phase1-preset",
+      "method": "Wowhead Forever",
+      "source": "https://www.wowhead.com/forever/ko/item=226936",
+      "sourceId": 226936
+    },
+    {
+      "key": "item:226955",
+      "en": "Virtuous Epaulets",
+      "ko": "고결의 견장",
+      "category": "phase1-preset",
+      "method": "Wowhead Forever",
+      "source": "https://www.wowhead.com/forever/ko/item=226955",
+      "sourceId": 226955
+    },
+    {
+      "key": "item:226969",
+      "en": "Soulforge Spaulders",
+      "ko": "성령의 어깨갑옷",
+      "category": "phase1-preset",
+      "method": "Wowhead Forever",
+      "source": "https://www.wowhead.com/forever/ko/item=226969",
+      "sourceId": 226969
+    },
+    {
+      "key": "item:226970",
+      "en": "Soulforge Bracers",
+      "ko": "성령의 팔보호구",
+      "category": "phase1-preset",
+      "method": "Wowhead Forever",
+      "source": "https://www.wowhead.com/forever/ko/item=226970",
+      "sourceId": 226970
+    },
+    {
+      "key": "item:226971",
+      "en": "Soulforge Belt",
+      "ko": "성령의 허리띠",
+      "category": "phase1-preset",
+      "method": "Wowhead Forever",
+      "source": "https://www.wowhead.com/forever/ko/item=226971",
+      "sourceId": 226971
+    },
+    {
+      "key": "item:226973",
+      "en": "Soulforge Breastplate",
+      "ko": "성령의 흉갑",
+      "category": "phase1-preset",
+      "method": "Wowhead Forever",
+      "source": "https://www.wowhead.com/forever/ko/item=226973",
+      "sourceId": 226973
+    },
+    {
+      "key": "item:226974",
+      "en": "Soulforge Warboots",
+      "ko": "성령의 전쟁장화",
+      "category": "phase1-preset",
+      "method": "Wowhead Forever",
+      "source": "https://www.wowhead.com/forever/ko/item=226974",
+      "sourceId": 226974
+    },
+    {
+      "key": "item:226975",
+      "en": "Soulforge Gauntlets",
+      "ko": "성령의 건틀릿",
+      "category": "phase1-preset",
+      "method": "Wowhead Forever",
+      "source": "https://www.wowhead.com/forever/ko/item=226975",
+      "sourceId": 226975
+    },
+    {
+      "key": "item:260216",
+      "en": "Ouroboros Ring",
+      "category": "phase1-preset",
+      "sourceId": 260216,
+      "ko": "우로보로스 반지",
+      "source": "https://www.forever-assist.com/items/260216",
+      "method": "Forever Assist in-game addon"
+    },
+    {
+      "key": "item:279910",
+      "en": "Beastslayer's Trident",
+      "category": "phase1-preset",
+      "sourceId": 279910,
+      "ko": "야수사냥꾼의 삼지창",
+      "source": "https://www.forever-assist.com/items/279910",
+      "method": "Forever Assist in-game addon"
+    },
+    {
+      "key": "item:280020",
+      "en": "Deep Jungle Rifle",
+      "category": "phase1-preset",
+      "sourceId": 280020,
+      "ko": "밀림 소총",
+      "source": "https://www.forever-assist.com/items/280020",
+      "method": "Forever Assist in-game addon"
+    },
+    {
+      "key": "item:287033",
+      "en": "Furbolg Berserker's Boots",
+      "category": "phase1-preset",
+      "sourceId": 287033,
+      "ko": "펄볼그 광전사의 장화",
+      "source": "https://www.forever-assist.com/items/287033",
+      "method": "Forever Assist in-game addon"
+    }
+  ],
+  "missing": [
+    [
+      647,
+      "Destiny"
+    ],
+    [
+      1728,
+      "Teebu's Blazing Longsword"
+    ],
+    [
+      14557,
+      "The Lion Horn of Stormwind"
+    ],
+    [
+      18466,
+      "Royal Seal of Eldre'Thalas"
+    ],
+    [
+      18467,
+      "Royal Seal of Eldre'Thalas"
+    ],
+    [
+      18471,
+      "Royal Seal of Eldre'Thalas"
+    ],
+    [
+      20133,
+      "Skyfury Gauntlets"
+    ],
+    [
+      22339,
+      "Rune Band of Wizardry"
+    ],
+    [
+      22340,
+      "Pendant of Celerity"
+    ],
+    [
+      22342,
+      "Leggings of Torment"
+    ],
+    [
+      276742,
+      "Girdle of Extracted Answers"
+    ],
+    [
+      287022,
+      "Spaulders of Containment"
+    ],
+    [
+      287040,
+      "Dinosaur Hide Belt"
+    ]
+  ],
+  "unmatched": [
+    "horn_of_veho"
+  ]
+}

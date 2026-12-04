@@ -1,7 +1,8 @@
 // ==UserScript==
-// @name         WoWSims Forever 고양 주술사 — 검증된 한국어 명칭
+// @name         WoWSims Forever 인게임 명칭 한글 패치
 // @namespace    local.wowsims.forever.ko
-// @version      2.9.0
+// @version      2.9.2
+// @author       김홍장군
 // @updateURL    https://github.com/96ghdrl-web/wowsims-forever-ko/releases/latest/download/wowsims-forever-ko.user.js
 // @downloadURL  https://github.com/96ghdrl-web/wowsims-forever-ko/releases/latest/download/wowsims-forever-ko.user.js
 // @description  WoWSims 메뉴와 설정을 한국어로 표시하고, 포에버 자료로 확인한 장비·주문·특성·마법부여 이름을 적용합니다.

@@ -1,2 +1,29 @@
 # wowsims-forever-ko
-WoWSims Forever 비공식 한국어 패치
+
+WoWSims Forever 인게임 명칭 한글 패치 · 김홍장군
+
+[최신 한글 패치 설치](https://github.com/96ghdrl-web/wowsims-forever-ko/releases/latest/download/wowsims-forever-ko.user.js) · [변경 내역](CHANGELOG.md)
+
+Tampermonkey에서 설치할 수 있습니다. 공식 WoWSims Forever 페이지와 `localhost`, `127.0.0.1`의 모든 포트에서 실행되는 로컬 WoWSims Forever를 지원합니다.
+
+기존 설치가 있으면 Tampermonkey의 자동 업데이트를 기다리거나, 대시보드에서 기존 패치를 선택하고 **업데이트 → 시작**을 누르세요. 이 경로에서는 이름이 바뀌어도 저장한 설정이 유지됩니다. 설치 링크를 다시 열어 설치하면 구버전과 신버전이 함께 등록될 수 있습니다. 코드를 직접 복사해 설치한 경우 기존 스크립트의 업데이트 주소 설정부터 확인하세요.
+
+## 개발
+
+모든 작업은 GitHub의 최신 `main`에서 시작합니다. 사용자가 설치하는 파일은 저장소 루트의 `wowsims-forever-ko.user.js`입니다. 번역 데이터와 검증 근거는 `research/`, 스크립트 템플릿과 직접 관리하는 번역 및 테스트는 `wowsims-ko/`에 있습니다. `research/v2/*.csv.gz`는 빌드에서 사용하는 Forever DB2 원본 CSV를 그대로 압축한 파일입니다. 데이터 출처는 `wowsims-ko/verified-names.json`에 기록합니다.
+
+1. 번역이나 동작을 바꿀 때는 템플릿과 번역 원본을 수정합니다. 배포용 스크립트의 헤더에서 `@version`을 올리고, `CHANGELOG.md`에 `## vX.Y.Z` 항목을 추가합니다.
+2. 저장소 루트에서 아래 명령을 실행합니다. Node.js 24를 사용합니다. 브라우저 테스트는 끝에 적힌 주소를 열어 결과를 확인합니다.
+
+   ```sh
+   node wowsims-ko/build.mjs
+   node wowsims-ko/build.mjs --check
+   node --check wowsims-forever-ko.user.js
+   node wowsims-ko/tests.origins.mjs
+   node --test wowsims-ko/tests.release.mjs
+   node wowsims-ko/test-server.mjs 8765
+   ```
+
+   브라우저 테스트 주소는 `http://127.0.0.1:8765/forever/shaman/enhancement/?unit=1`입니다. 장비 검색, 한국어 화면과 툴팁, 동일 설정의 시뮬레이션 결과를 웹과 로컬에서도 확인합니다.
+
+3. 변경 내역과 검증 결과를 보고하고, 배포 승인을 받은 뒤에만 GitHub의 `main`에 반영합니다. 패치 파일을 변경한 커밋이 `main`에 반영되면 GitHub Actions가 검증을 시작하고, 통과하면 태그와 릴리스를 만들고 스크립트를 첨부한 후 Latest로 게시합니다.

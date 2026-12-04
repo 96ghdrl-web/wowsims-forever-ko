@@ -1,0 +1,54 @@
+name: Publish userscript
+
+on:
+  push:
+    branches: [main]
+    paths: [wowsims-forever-ko.user.js]
+
+concurrency:
+  group: publish-userscript
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  publish:
+    if: github.repository == '96ghdrl-web/wowsims-forever-ko'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '24'
+      - name: Check syntax, reproducible build, and regressions
+        run: |
+          node --check wowsims-forever-ko.user.js
+          node wowsims-ko/build.mjs --check
+          node wowsims-ko/tests.origins.mjs
+          node --test wowsims-ko/tests.release.mjs
+      - name: Check version and the live update URL
+        id: release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api --paginate --slurp "repos/$GITHUB_REPOSITORY/releases?per_page=100" > "$RUNNER_TEMP/releases.json"
+          gh api "repos/$GITHUB_REPOSITORY/releases/latest" > "$RUNNER_TEMP/latest.json"
+          curl --fail --silent --show-error --location --proto '=https' --proto-redir '=https' \
+            --max-time 60 --retry 3 \
+            "https://github.com/$GITHUB_REPOSITORY/releases/latest/download/wowsims-forever-ko.user.js" \
+            --output "$RUNNER_TEMP/current.user.js"
+          node wowsims-ko/check-release.mjs "$RUNNER_TEMP"
+      - name: Publish verified script
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE_TAG: ${{ steps.release.outputs.tag }}
+        run: |
+          gh release create "$RELEASE_TAG" wowsims-forever-ko.user.js \
+            --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "$RELEASE_TAG" \
+            --notes-file "$RUNNER_TEMP/release-notes.md" --latest

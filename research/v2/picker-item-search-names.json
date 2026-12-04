@@ -1,0 +1,1469 @@
+[
+  {
+    "key": "item:10249",
+    "en": "Master's Cloak",
+    "ko": "지배자 망토",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 10249,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:10264",
+    "en": "Adventurer's Tunic",
+    "ko": "모험가 튜닉",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 10264,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:12624",
+    "en": "Wildthorn Mail",
+    "ko": "찔레가시 사슬갑옷",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 12624,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:12632",
+    "en": "Storm Gauntlets",
+    "ko": "폭풍 건틀릿",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 12632,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:12776",
+    "en": "Enchanted Battlehammer",
+    "ko": "마력 깃든 전투망치",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 12776,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:12784",
+    "en": "Arcanite Reaper",
+    "ko": "아케이나이트 도끼",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 12784,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:12796",
+    "en": "Hammer of the Titans",
+    "ko": "티탄의 망치",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 12796,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:13090",
+    "en": "Breastplate of the Chosen",
+    "ko": "선택받은 자의 흉갑",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 13090,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:15056",
+    "en": "Stormshroud Armor",
+    "ko": "폭풍안개 갑옷",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 15056,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:15057",
+    "en": "Stormshroud Pants",
+    "ko": "폭풍안개 바지",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 15057,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:15062",
+    "en": "Devilsaur Leggings",
+    "ko": "데빌사우루스 다리보호구",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 15062,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:15063",
+    "en": "Devilsaur Gauntlets",
+    "ko": "데빌사우루스 건틀릿",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 15063,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:15065",
+    "en": "Warbear Woolies",
+    "ko": "전투곰 다리보호구",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 15065,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:15067",
+    "en": "Ironfeather Shoulders",
+    "ko": "무쇠깃털 어깨보호구",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 15067,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:15141",
+    "en": "Onyxia Scale Breastplate",
+    "ko": "오닉시아 비늘 흉갑",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 15141,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:15938",
+    "en": "Mystical Orb",
+    "ko": "신비 보주",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 15938,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:15939",
+    "en": "Councillor's Scepter",
+    "ko": "평의원 홀",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 15939,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:15940",
+    "en": "Elegant Scepter",
+    "ko": "우아한 홀",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 15940,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:15941",
+    "en": "High Councillor's Scepter",
+    "ko": "대의원 홀",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 15941,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:15942",
+    "en": "Master's Rod",
+    "ko": "지배자 마법막대",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 15942,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:15984",
+    "en": "Opulent Scepter",
+    "ko": "호화 홀",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 15984,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:15985",
+    "en": "Arachnidian Branch",
+    "ko": "거미아귀 가지",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 15985,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:15986",
+    "en": "Bonecaster's Star",
+    "ko": "해골술사 수정봉",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 15986,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:15987",
+    "en": "Astral Orb",
+    "ko": "성상 보주",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 15987,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:15988",
+    "en": "Resplendent Orb",
+    "ko": "눈부신 보주",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 15988,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:15989",
+    "en": "Eternal Rod",
+    "ko": "무한 마법봉",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 15989,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:16336",
+    "en": "Sergeant Major's Cape",
+    "ko": "선임하사의 망토",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 16336,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:16337",
+    "en": "Sergeant Major's Cape",
+    "ko": "선임하사의 망토",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 16337,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:16521",
+    "en": "Champion's Mail Helm",
+    "ko": "부사령관의 쇠사슬 투구",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 16521,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:16522",
+    "en": "Legionnaire's Mail Chestpiece",
+    "ko": "용사의 쇠사슬 흉갑",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 16522,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:16524",
+    "en": "Champion's Mail Shoulders",
+    "ko": "부사령관의 쇠사슬 어깨보호구",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 16524,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:16575",
+    "en": "General's Mail Waistband",
+    "ko": "전투사령관의 쇠사슬 허리띠",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 16575,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:18405",
+    "en": "Belt of the Archmage",
+    "ko": "대마법사의 허리띠",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 18405,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:18504",
+    "en": "Girdle of Insight",
+    "ko": "통찰의 벨트",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 18504,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:18509",
+    "en": "Chromatic Cloak",
+    "ko": "오색 망토",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 18509,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:18510",
+    "en": "Hide of the Wild",
+    "ko": "야생의 장막",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 18510,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:18807",
+    "en": "Helm of Latent Power",
+    "ko": "잠재력의 투구",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 18807,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:19044",
+    "en": "Might of the Timbermaw",
+    "ko": "나무구렁일족의 힘",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 19044,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:19049",
+    "en": "Timbermaw Brawlers",
+    "ko": "나무구렁일족 장갑",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 19049,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:19050",
+    "en": "Mantle of the Timbermaw",
+    "ko": "나무구렁일족 어깨보호대",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 19050,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:19121",
+    "en": "Deep Woodlands Cloak",
+    "ko": "깊은숲속 망토",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 19121,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:19315",
+    "en": "Therazane's Touch",
+    "ko": "테라제인의 손길",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 19315,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:19323",
+    "en": "The Unstoppable Force",
+    "ko": "단호의 철퇴",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 19323,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:19566",
+    "en": "Advisor's Gnarled Staff",
+    "ko": "조언자의 옹이진 지팡이",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 19566,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:19570",
+    "en": "Lorekeeper's Staff",
+    "ko": "현자의 지팡이",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 19570,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:19582",
+    "en": "Windtalker's Wristguards",
+    "ko": "바람지기의 손목보호대",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 19582,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:19583",
+    "en": "Windtalker's Wristguards",
+    "ko": "바람지기의 손목보호대",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 19583,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:19584",
+    "en": "Windtalker's Wristguards",
+    "ko": "바람지기의 손목보호대",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 19584,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:19587",
+    "en": "Forest Stalker's Bracers",
+    "ko": "숲추적자의 팔보호구",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 19587,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:19589",
+    "en": "Forest Stalker's Bracers",
+    "ko": "숲추적자의 팔보호구",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 19589,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:19590",
+    "en": "Forest Stalker's Bracers",
+    "ko": "숲추적자의 팔보호구",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 19590,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:19595",
+    "en": "Dryad's Wrist Bindings",
+    "ko": "드리아드의 손목띠",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 19595,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:19596",
+    "en": "Dryad's Wrist Bindings",
+    "ko": "드리아드의 손목띠",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 19596,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:20043",
+    "en": "Highlander's Chain Girdle",
+    "ko": "산악연대 사슬 벨트",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 20043,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:20044",
+    "en": "Highlander's Mail Girdle",
+    "ko": "산악연대 쇠사슬 벨트",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 20044,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:20045",
+    "en": "Highlander's Leather Girdle",
+    "ko": "산악연대 가죽 벨트",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 20045,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:20046",
+    "en": "Highlander's Lizardhide Girdle",
+    "ko": "산악연대 도마뱀가죽 벨트",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 20046,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:20047",
+    "en": "Highlander's Cloth Girdle",
+    "ko": "산악연대 헝겊 벨트",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 20047,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:20055",
+    "en": "Highlander's Chain Pauldrons",
+    "ko": "산악연대 사슬 어깨갑옷",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 20055,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:20056",
+    "en": "Highlander's Mail Pauldrons",
+    "ko": "산악연대 쇠사슬 어깨갑옷",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 20056,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:20059",
+    "en": "Highlander's Leather Shoulders",
+    "ko": "산악연대 가죽 어깨보호구",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 20059,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:20060",
+    "en": "Highlander's Lizardhide Shoulders",
+    "ko": "산악연대 도마뱀가죽 어깨보호구",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 20060,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:20069",
+    "en": "Ironbark Staff",
+    "ko": "무쇠껍질 지팡이",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 20069,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:20073",
+    "en": "Cloak of the Honor Guard",
+    "ko": "의장대 망토",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 20073,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:20088",
+    "en": "Highlander's Chain Girdle",
+    "ko": "산악연대 사슬 벨트",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 20088,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:20097",
+    "en": "Highlander's Cloth Girdle",
+    "ko": "산악연대 헝겊 벨트",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 20097,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:20103",
+    "en": "Highlander's Lizardhide Girdle",
+    "ko": "산악연대 도마뱀가죽 벨트",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 20103,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:20115",
+    "en": "Highlander's Leather Girdle",
+    "ko": "산악연대 가죽 벨트",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 20115,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:20118",
+    "en": "Highlander's Mail Girdle",
+    "ko": "산악연대 쇠사슬 벨트",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 20118,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:20479",
+    "en": "Spitfire Breastplate",
+    "ko": "독송곳니 흉갑",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 20479,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:20480",
+    "en": "Spitfire Gauntlets",
+    "ko": "독송곳니 건틀릿",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 20480,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:20481",
+    "en": "Spitfire Bracers",
+    "ko": "독송곳니 팔보호구",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 20481,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:20502",
+    "en": "Ironbark Shield",
+    "ko": "무쇠껍질 방패",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 20502,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:21278",
+    "en": "Stormshroud Gloves",
+    "ko": "폭풍안개 장갑",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 21278,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:22273",
+    "en": "Moonshadow Hood",
+    "ko": "달그림자 두건",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 22273,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:22384",
+    "en": "Persuader",
+    "ko": "강권의 망치",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 22384,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:22673",
+    "en": "Outrider's Chain Leggings",
+    "ko": "수색병의 사슬 다리보호구",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 22673,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:22676",
+    "en": "Outrider's Mail Leggings",
+    "ko": "수색병의 쇠사슬 다리보호구",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 22676,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:22740",
+    "en": "Outrider's Leather Pants",
+    "ko": "수색병의 가죽 바지",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 22740,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:22741",
+    "en": "Outrider's Lizardhide Pants",
+    "ko": "수색병의 도마뱀가죽 바지",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 22741,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:22747",
+    "en": "Outrider's Silk Leggings",
+    "ko": "수색병의 비단 다리보호구",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 22747,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:22748",
+    "en": "Sentinel's Chain Leggings",
+    "ko": "파수꾼의 사슬 다리보호구",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 22748,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:22749",
+    "en": "Sentinel's Leather Pants",
+    "ko": "파수꾼의 가죽 바지",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 22749,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:22750",
+    "en": "Sentinel's Lizardhide Pants",
+    "ko": "파수꾼의 도마뱀가죽 바지",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 22750,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:22752",
+    "en": "Sentinel's Silk Leggings",
+    "ko": "파수꾼의 비단 다리보호구",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 22752,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:250617",
+    "en": "Stormcarver",
+    "ko": "폭풍절단기",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 250617,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:252483",
+    "en": "Dawn Armor",
+    "ko": "여명의 갑옷",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 252483,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:252484",
+    "en": "Timbermaw Tunic",
+    "ko": "나무구렁 튜닉",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 252484,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:252486",
+    "en": "Ironfeather Leggings",
+    "ko": "무쇠깃털 다리보호구",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 252486,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:252539",
+    "en": "Prowler's Leather Bracers",
+    "ko": "배회자의 가죽 팔보호구",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 252539,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:252547",
+    "en": "Prowler's Leather Gauntlets",
+    "ko": "배회자의 가죽 건틀릿",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 252547,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:252561",
+    "en": "Living Crown",
+    "ko": "살아있는 왕관",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 252561,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:252572",
+    "en": "Skirmisher's Mail Bracers",
+    "ko": "척후병의 쇠사슬 팔보호구",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 252572,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:252586",
+    "en": "Skirmisher's Mail Gauntlets",
+    "ko": "척후병의 쇠사슬 건틀릿",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 252586,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:252603",
+    "en": "Red Dragonscale Leggings",
+    "ko": "붉은용비늘 다리보호구",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 252603,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:252604",
+    "en": "Blue Dragonscale Helm",
+    "ko": "푸른용비늘 투구",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 252604,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:252605",
+    "en": "Black Dragonscale Helm",
+    "ko": "검은용비늘 투구",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 252605,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:252606",
+    "en": "Pristine Scorpid Leggings",
+    "ko": "온전한 전갈 다리보호구",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 252606,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:260185",
+    "en": "Hippogryph Hide Boots",
+    "ko": "히포그리프 가죽 장화",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 260185,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:268873",
+    "en": "Defender of the Barkskin",
+    "ko": "나무껍질의 수호자",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 268873,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:271945",
+    "en": "Theramore Handwraps",
+    "ko": "테라모어 손등싸개",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 271945,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:271946",
+    "en": "Theramore Handwraps",
+    "ko": "테라모어 손등싸개",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 271946,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:271955",
+    "en": "Theramore Pauldrons",
+    "ko": "테라모어 견갑",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 271955,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:272399",
+    "en": "Stormseeker's Girdle",
+    "ko": "폭풍파괴자 요대",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 272399,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:272410",
+    "en": "Windseeker's Belt",
+    "ko": "바람추적자의 허리띠",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 272410,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:272538",
+    "en": "Premier Centurion's Linked Boots",
+    "ko": "최고급 백인대장의 사슬매듭 장화",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 272538,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:272539",
+    "en": "Premier Champion's Linked Gauntlets",
+    "ko": "최고급 용사의 사슬매듭 건틀릿",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 272539,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:272540",
+    "en": "Premier Legionnaire's Linked Waistband",
+    "ko": "최고급 군단병의 사슬매듭 허리보호띠",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 272540,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:272541",
+    "en": "Premier Legionnaire's Linked Bracers",
+    "ko": "최고급 군단병의 사슬매듭 팔보호구",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 272541,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:272542",
+    "en": "Premier Warlord's Linked Armor",
+    "ko": "최고급 장군의 사슬매듭 갑옷",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 272542,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:272543",
+    "en": "Premier Warlord's Linked Helm",
+    "ko": "최고급 장군의 사슬매듭 투구",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 272543,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:272545",
+    "en": "Premier General's Linked Spaulders",
+    "ko": "최고급 전투사령관의 사슬매듭 어깨덮개",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 272545,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:272578",
+    "en": "Premier Sergeant's Cloak",
+    "ko": "최고급 수호병의 망토",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 272578,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:272593",
+    "en": "Premier High Warlord's Battle Axe",
+    "ko": "최고급 대장군의 전투도끼",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 272593,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:272601",
+    "en": "Premier High Warlord's Pulverizer",
+    "ko": "최고급 대장군의 분쇄기",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 272601,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:272603",
+    "en": "Premier High Warlord's War Staff",
+    "ko": "최고급 대장군의 전투지팡이",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 272603,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:272682",
+    "en": "Premier High Warlord's Destroyer",
+    "ko": "최고급 대장군의 파괴자",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 272682,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:272685",
+    "en": "Premier High Warlord's Tome of Destruction",
+    "ko": "최고급 대장군의 파괴의 고서",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 272685,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:272686",
+    "en": "Premier High Warlord's Tome of Mending",
+    "ko": "최고급 대장군의 치유의 고서",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 272686,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:272698",
+    "en": "Premier Sergeant's Cloak",
+    "ko": "최고급 수호병의 망토",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 272698,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:272840",
+    "en": "Premier Grand Marshal's Sunderer",
+    "ko": "최고급 최고사령관의 전투도끼",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 272840,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:272848",
+    "en": "Premier Grand Marshal's Battle Hammer",
+    "ko": "최고급 최고사령관의 전투 망치",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 272848,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:272850",
+    "en": "Premier Grand Marshal's Stave",
+    "ko": "최고급 최고사령관의 지팡이",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 272850,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:272858",
+    "en": "Premier Grand Marshal's Demolisher",
+    "ko": "최고급 최고사령관의 파괴자",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 272858,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:273336",
+    "en": "Premier Centurion's Mail Boots",
+    "ko": "최고급 백인대장의 쇠사슬 장화",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 273336,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:273338",
+    "en": "Premier Legionnaire's Mail Waistband",
+    "ko": "최고급 군단병의 쇠사슬 허리보호띠",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 273338,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:273339",
+    "en": "Premier Legionnaire's Mail Bracers",
+    "ko": "최고급 군단병의 쇠사슬 팔보호구",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 273339,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:273340",
+    "en": "Premier Warlord's Mail Armor",
+    "ko": "최고급 장군의 쇠사슬 갑옷",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 273340,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:273341",
+    "en": "Premier Warlord's Mail Helm",
+    "ko": "최고급 장군의 쇠사슬 투구",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 273341,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:273342",
+    "en": "Premier General's Mail Leggings",
+    "ko": "최고급 전투사령관의 쇠사슬 다리보호구",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 273342,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:273348",
+    "en": "Premier Warlord's Ringmail Armor",
+    "ko": "최고급 장군의 고리사슬 갑옷",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 273348,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:273350",
+    "en": "Premier General's Ringmail Leggings",
+    "ko": "최고급 전투사령관의 고리사슬 다리보호구",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 273350,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:274183",
+    "en": "Premier Knight-Champion's Flatmail Boots",
+    "ko": "최고급 기사단장의 평사슬 장화",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 274183,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:274184",
+    "en": "Premier Lieutenant Commander's Flatmail Gauntlets",
+    "ko": "최고급 부사령관의 평사슬 건틀릿",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 274184,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:274185",
+    "en": "Premier Knight-Captain's Flatmail Waistband",
+    "ko": "최고급 기사대장의 평사슬 허리보호띠",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 274185,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:274186",
+    "en": "Premier Knight-Captain's Flatmail Bracers",
+    "ko": "최고급 기사대장의 평사슬 팔보호구",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 274186,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:274187",
+    "en": "Premier Field Marshal's Flatmail Armor",
+    "ko": "최고급 야전사령관의 평사슬 갑옷",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 274187,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:274188",
+    "en": "Premier Field Marshal's Flatmail Helm",
+    "ko": "최고급 야전사령관의 평사슬 투구",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 274188,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:274190",
+    "en": "Premier Marshal's Flatmail Spaulders",
+    "ko": "최고급 작전사령관의 평사슬 어깨덮개",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 274190,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:274198",
+    "en": "Premier Knight-Champion's Scalemail Boots",
+    "ko": "최고급 기사단장의 비늘사슬 장화",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 274198,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:274200",
+    "en": "Premier Knight-Captain's Scalemail Waistband",
+    "ko": "최고급 기사대장의 비늘사슬 허리보호띠",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 274200,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:274202",
+    "en": "Premier Field Marshal's Scalemail Armor",
+    "ko": "최고급 야전사령관의 비늘사슬 갑옷",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 274202,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:274203",
+    "en": "Premier Field Marshal's Scalemail Helm",
+    "ko": "최고급 야전사령관의 비늘사슬 투구",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 274203,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:274204",
+    "en": "Premier Marshal's Scalemail Leggings",
+    "ko": "최고급 작전사령관의 비늘사슬 다리보호구",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 274204,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:274210",
+    "en": "Premier Field Marshal's Linkmail Armor",
+    "ko": "최고급 야전사령관의 연결사슬 갑옷",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 274210,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:274212",
+    "en": "Premier Marshal's Linkmail Leggings",
+    "ko": "최고급 작전사령관의 연결사슬 다리보호구",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 274212,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:275618",
+    "en": "Scalegut Treaders",
+    "ko": "비늘내장 발보호대",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 275618,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:275668",
+    "en": "Summit Drape",
+    "ko": "정상의 외투",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 275668,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:275737",
+    "en": "Hermit's Pauldron",
+    "ko": "은둔자의 견갑",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 275737,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:275741",
+    "en": "Ketharas' Linked Belt",
+    "ko": "케타라스의 사슬매듭 허리띠",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 275741,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:276538",
+    "en": "Spiritcaller Kilt",
+    "ko": "영혼소환사의 킬트",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 276538,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:276539",
+    "en": "Spiritcaller Gloves",
+    "ko": "영혼소환사의 장갑",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 276539,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:276540",
+    "en": "Spiritcaller Mantle",
+    "ko": "영혼소환사의 어깨덧옷",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 276540,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:276541",
+    "en": "Spiritcaller Boots",
+    "ko": "영혼소환사의 장화",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 276541,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:278157",
+    "en": "Premier Grand Marshal's Tome of Restoration",
+    "ko": "최고급 최고사령관의 회복의 고서",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 278157,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:278158",
+    "en": "Premier Grand Marshal's Tome of Power",
+    "ko": "최고급 최고사령관의 마력의 고서",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 278158,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:279253",
+    "en": "Outlaw's Collar",
+    "ko": "무법자의 목장식",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 279253,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:279256",
+    "en": "Tranquil Wristguards",
+    "ko": "고요의 손목보호구",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 279256,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:279257",
+    "en": "Mourning Handguards",
+    "ko": "애도의 손보호대",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 279257,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:279260",
+    "en": "Forest Defender's Axe",
+    "ko": "숲 수호자의 도끼",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 279260,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:279261",
+    "en": "Greenhammer",
+    "ko": "녹지망치",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 279261,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:279262",
+    "en": "Evergreen Shield",
+    "ko": "늘푸른 방패",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 279262,
+    "method": "Forever client DB2"
+  },
+  {
+    "key": "item:279269",
+    "en": "Fel Cape",
+    "ko": "지옥 단망토",
+    "category": "item",
+    "source": "https://wago.tools/db2/ItemSearchName/csv?build=1.60.1.71139&locale=koKR",
+    "sourceId": 279269,
+    "method": "Forever client DB2"
+  }
+]

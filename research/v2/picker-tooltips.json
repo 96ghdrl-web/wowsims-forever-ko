@@ -1,0 +1,2220 @@
+{
+  "coverage": {
+    "reviewed": 158,
+    "localized": 158
+  },
+  "records": [
+    {
+      "key": "item:5421",
+      "target": "item:5421",
+      "name": "Enchant: Fiery Blaze",
+      "effectId": 36,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/5421?locale=1"
+    },
+    {
+      "key": "spell:6296",
+      "target": "spell:6296",
+      "name": "Enchant: Fiery Blaze",
+      "effectId": 36,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/6296?locale=1"
+    },
+    {
+      "key": "item:6041",
+      "target": "item:6041",
+      "name": "Weapon Chain",
+      "effectId": 37,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/6041?locale=1"
+    },
+    {
+      "key": "spell:7220",
+      "target": "spell:7220",
+      "name": "Weapon Chain",
+      "effectId": 37,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/7220?locale=1"
+    },
+    {
+      "key": "item:6042",
+      "target": "item:6042",
+      "name": "Iron Shield Spike",
+      "effectId": 43,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/6042?locale=1"
+    },
+    {
+      "key": "spell:7216",
+      "target": "spell:7216",
+      "name": "Iron Shield Spike",
+      "effectId": 43,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/7216?locale=1"
+    },
+    {
+      "key": "item:6043",
+      "target": "item:6043",
+      "name": "Weapon Counterweight",
+      "effectId": 34,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/6043?locale=1"
+    },
+    {
+      "key": "spell:7218",
+      "target": "spell:7218",
+      "name": "Weapon Counterweight",
+      "effectId": 34,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/7218?locale=1"
+    },
+    {
+      "key": "item:6342",
+      "target": "item:6342",
+      "name": "Enchant Chest - Minor Intellect",
+      "effectId": 24,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/6342?locale=1"
+    },
+    {
+      "key": "spell:7443",
+      "target": "spell:7443",
+      "name": "Enchant Chest - Minor Intellect",
+      "effectId": 24,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/7443?locale=1"
+    },
+    {
+      "key": "item:6344",
+      "target": "item:6344",
+      "name": "Enchant Bracer - Minor Spirit",
+      "effectId": 243,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/6344?locale=1"
+    },
+    {
+      "key": "spell:7766",
+      "target": "spell:7766",
+      "name": "Enchant Bracer - Minor Spirit",
+      "effectId": 243,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/7766?locale=1"
+    },
+    {
+      "key": "item:6346",
+      "target": "item:6346",
+      "name": "Enchant Chest - Lesser Intellect",
+      "effectId": 246,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/6346?locale=1"
+    },
+    {
+      "key": "spell:7776",
+      "target": "spell:7776",
+      "name": "Enchant Chest - Lesser Intellect",
+      "effectId": 246,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/7776?locale=1"
+    },
+    {
+      "key": "item:6347",
+      "target": "item:6347",
+      "name": "Enchant Bracer - Minor Strength",
+      "effectId": 248,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/6347?locale=1"
+    },
+    {
+      "key": "spell:7782",
+      "target": "spell:7782",
+      "name": "Enchant Bracer - Minor Strength",
+      "effectId": 248,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/7782?locale=1"
+    },
+    {
+      "key": "item:6348",
+      "target": "item:6348",
+      "name": "Enchant Weapon - Minor Beastslayer",
+      "effectId": 249,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/6348?locale=1"
+    },
+    {
+      "key": "spell:7786",
+      "target": "spell:7786",
+      "name": "Enchant Weapon - Minor Beastslayer",
+      "effectId": 249,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/7786?locale=1"
+    },
+    {
+      "key": "item:6349",
+      "target": "item:6349",
+      "name": "Enchant 2H Weapon - Lesser Intellect",
+      "effectId": 723,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/6349?locale=1"
+    },
+    {
+      "key": "spell:7793",
+      "target": "spell:7793",
+      "name": "Enchant 2H Weapon - Lesser Intellect",
+      "effectId": 723,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/7793?locale=1"
+    },
+    {
+      "key": "item:6375",
+      "target": "item:6375",
+      "name": "Enchant Bracer - Lesser Spirit",
+      "effectId": 8203,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/6375?locale=1"
+    },
+    {
+      "key": "spell:7859",
+      "target": "spell:7859",
+      "name": "Enchant Bracer - Lesser Spirit",
+      "effectId": 8203,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/7859?locale=1"
+    },
+    {
+      "key": "item:6377",
+      "target": "item:6377",
+      "name": "Enchant Boots - Minor Agility",
+      "effectId": 247,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/6377?locale=1"
+    },
+    {
+      "key": "spell:7867",
+      "target": "spell:7867",
+      "name": "Enchant Boots - Minor Agility",
+      "effectId": 247,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/7867?locale=1"
+    },
+    {
+      "key": "item:7967",
+      "target": "item:7967",
+      "name": "Mithril Shield Spike",
+      "effectId": 463,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/7967?locale=1"
+    },
+    {
+      "key": "spell:9781",
+      "target": "spell:9781",
+      "name": "Mithril Shield Spike",
+      "effectId": 463,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/9781?locale=1"
+    },
+    {
+      "key": "item:7969",
+      "target": "item:7969",
+      "name": "Mithril Spurs",
+      "effectId": 464,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/7969?locale=1"
+    },
+    {
+      "key": "spell:9783",
+      "target": "spell:9783",
+      "name": "Mithril Spurs",
+      "effectId": 464,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/9783?locale=1"
+    },
+    {
+      "key": "item:11038",
+      "target": "item:11038",
+      "name": "Enchant 2H Weapon - Lesser Spirit",
+      "effectId": 851,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/11038?locale=1"
+    },
+    {
+      "key": "spell:13380",
+      "target": "spell:13380",
+      "name": "Enchant 2H Weapon - Lesser Spirit",
+      "effectId": 851,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/13380?locale=1"
+    },
+    {
+      "key": "item:11039",
+      "target": "item:11039",
+      "name": "Enchant Cloak - Minor Agility",
+      "effectId": 247,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/11039?locale=1"
+    },
+    {
+      "key": "spell:13419",
+      "target": "spell:13419",
+      "name": "Enchant Cloak - Minor Agility",
+      "effectId": 247,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/13419?locale=1"
+    },
+    {
+      "key": "item:11081",
+      "target": "item:11081",
+      "name": "Enchant Shield - Lesser Protection",
+      "effectId": 848,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/11081?locale=1"
+    },
+    {
+      "key": "spell:13464",
+      "target": "spell:13464",
+      "name": "Enchant Shield - Lesser Protection",
+      "effectId": 848,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/13464?locale=1"
+    },
+    {
+      "key": "item:11101",
+      "target": "item:11101",
+      "name": "Enchant Bracer - Lesser Strength",
+      "effectId": 823,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/11101?locale=1"
+    },
+    {
+      "key": "spell:13536",
+      "target": "spell:13536",
+      "name": "Enchant Bracer - Lesser Strength",
+      "effectId": 823,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/13536?locale=1"
+    },
+    {
+      "key": "item:11150",
+      "target": "item:11150",
+      "name": "Enchant Gloves - Mining",
+      "effectId": 844,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/11150?locale=1"
+    },
+    {
+      "key": "spell:13612",
+      "target": "spell:13612",
+      "name": "Enchant Gloves - Mining",
+      "effectId": 844,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/13612?locale=1"
+    },
+    {
+      "key": "item:11151",
+      "target": "item:11151",
+      "name": "Enchant Gloves - Herbalism",
+      "effectId": 845,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/11151?locale=1"
+    },
+    {
+      "key": "spell:13617",
+      "target": "spell:13617",
+      "name": "Enchant Gloves - Herbalism",
+      "effectId": 845,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/13617?locale=1"
+    },
+    {
+      "key": "item:11152",
+      "target": "item:11152",
+      "name": "Enchant Gloves - Fishing",
+      "effectId": 846,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/11152?locale=1"
+    },
+    {
+      "key": "spell:13620",
+      "target": "spell:13620",
+      "name": "Enchant Gloves - Fishing",
+      "effectId": 846,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/13620?locale=1"
+    },
+    {
+      "key": "item:11164",
+      "target": "item:11164",
+      "name": "Enchant Weapon - Lesser Beastslayer",
+      "effectId": 853,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/11164?locale=1"
+    },
+    {
+      "key": "spell:13653",
+      "target": "spell:13653",
+      "name": "Enchant Weapon - Lesser Beastslayer",
+      "effectId": 853,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/13653?locale=1"
+    },
+    {
+      "key": "item:11165",
+      "target": "item:11165",
+      "name": "Enchant Weapon - Lesser Elemental Slayer",
+      "effectId": 854,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/11165?locale=1"
+    },
+    {
+      "key": "spell:13655",
+      "target": "spell:13655",
+      "name": "Enchant Weapon - Lesser Elemental Slayer",
+      "effectId": 854,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/13655?locale=1"
+    },
+    {
+      "key": "item:11166",
+      "target": "item:11166",
+      "name": "Enchant Gloves - Skinning",
+      "effectId": 865,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/11166?locale=1"
+    },
+    {
+      "key": "spell:13698",
+      "target": "spell:13698",
+      "name": "Enchant Gloves - Skinning",
+      "effectId": 865,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/13698?locale=1"
+    },
+    {
+      "key": "item:11167",
+      "target": "item:11167",
+      "name": "Enchant Boots - Lesser Spirit",
+      "effectId": 8203,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/11167?locale=1"
+    },
+    {
+      "key": "spell:13687",
+      "target": "spell:13687",
+      "name": "Enchant Boots - Lesser Spirit",
+      "effectId": 8203,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/13687?locale=1"
+    },
+    {
+      "key": "item:11168",
+      "target": "item:11168",
+      "name": "Enchant Shield - Lesser Block",
+      "effectId": 863,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/11168?locale=1"
+    },
+    {
+      "key": "spell:13689",
+      "target": "spell:13689",
+      "name": "Enchant Shield - Lesser Block",
+      "effectId": 863,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/13689?locale=1"
+    },
+    {
+      "key": "item:11202",
+      "target": "item:11202",
+      "name": "Enchant Shield - Stamina",
+      "effectId": 929,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/11202?locale=1"
+    },
+    {
+      "key": "spell:13817",
+      "target": "spell:13817",
+      "name": "Enchant Shield - Stamina",
+      "effectId": 929,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/13817?locale=1"
+    },
+    {
+      "key": "item:11203",
+      "target": "item:11203",
+      "name": "Enchant Gloves - Advanced Mining",
+      "effectId": 906,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/11203?locale=1"
+    },
+    {
+      "key": "spell:13841",
+      "target": "spell:13841",
+      "name": "Enchant Gloves - Advanced Mining",
+      "effectId": 906,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/13841?locale=1"
+    },
+    {
+      "key": "item:11204",
+      "target": "item:11204",
+      "name": "Enchant Bracer - Greater Spirit",
+      "effectId": 907,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/11204?locale=1"
+    },
+    {
+      "key": "spell:13846",
+      "target": "spell:13846",
+      "name": "Enchant Bracer - Greater Spirit",
+      "effectId": 907,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/13846?locale=1"
+    },
+    {
+      "key": "item:11205",
+      "target": "item:11205",
+      "name": "Enchant Gloves - Advanced Herbalism",
+      "effectId": 909,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/11205?locale=1"
+    },
+    {
+      "key": "spell:13868",
+      "target": "spell:13868",
+      "name": "Enchant Gloves - Advanced Herbalism",
+      "effectId": 909,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/13868?locale=1"
+    },
+    {
+      "key": "item:11206",
+      "target": "item:11206",
+      "name": "Enchant Cloak - Lesser Agility",
+      "effectId": 849,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/11206?locale=1"
+    },
+    {
+      "key": "spell:13882",
+      "target": "spell:13882",
+      "name": "Enchant Cloak - Lesser Agility",
+      "effectId": 849,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/13882?locale=1"
+    },
+    {
+      "key": "item:11207",
+      "target": "item:11207",
+      "name": "Enchant Weapon - Fiery Weapon",
+      "effectId": 803,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/11207?locale=1"
+    },
+    {
+      "key": "spell:13898",
+      "target": "spell:13898",
+      "name": "Enchant Weapon - Fiery Weapon",
+      "effectId": 803,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/13898?locale=1"
+    },
+    {
+      "key": "item:11208",
+      "target": "item:11208",
+      "name": "Enchant Weapon - Demonslaying",
+      "effectId": 912,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/11208?locale=1"
+    },
+    {
+      "key": "spell:13915",
+      "target": "spell:13915",
+      "name": "Enchant Weapon - Demonslaying",
+      "effectId": 912,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/13915?locale=1"
+    },
+    {
+      "key": "item:11224",
+      "target": "item:11224",
+      "name": "Enchant Shield - Frost Resistance",
+      "effectId": 926,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/11224?locale=1"
+    },
+    {
+      "key": "spell:13933",
+      "target": "spell:13933",
+      "name": "Enchant Shield - Frost Resistance",
+      "effectId": 926,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/13933?locale=1"
+    },
+    {
+      "key": "item:11226",
+      "target": "item:11226",
+      "name": "Enchant Gloves - Riding Skill",
+      "effectId": 930,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/11226?locale=1"
+    },
+    {
+      "key": "spell:13947",
+      "target": "spell:13947",
+      "name": "Enchant Gloves - Riding Skill",
+      "effectId": 930,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/13947?locale=1"
+    },
+    {
+      "key": "item:11645",
+      "target": "item:11645",
+      "name": "Lesser Arcane Amalgamation",
+      "effectId": 1506,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/11645?locale=1"
+    },
+    {
+      "key": "spell:15397",
+      "target": "spell:15397",
+      "name": "Lesser Arcane Amalgamation",
+      "effectId": 1506,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/15397?locale=1"
+    },
+    {
+      "key": "item:11647",
+      "target": "item:11647",
+      "name": "Lesser Arcane Amalgamation",
+      "effectId": 1508,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/11647?locale=1"
+    },
+    {
+      "key": "spell:15402",
+      "target": "spell:15402",
+      "name": "Lesser Arcane Amalgamation",
+      "effectId": 1508,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/15402?locale=1"
+    },
+    {
+      "key": "item:11648",
+      "target": "item:11648",
+      "name": "Lesser Arcane Amalgamation",
+      "effectId": 1509,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/11648?locale=1"
+    },
+    {
+      "key": "spell:15404",
+      "target": "spell:15404",
+      "name": "Lesser Arcane Amalgamation",
+      "effectId": 1509,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/15404?locale=1"
+    },
+    {
+      "key": "item:11649",
+      "target": "item:11649",
+      "name": "Lesser Arcane Amalgamation",
+      "effectId": 1510,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/11649?locale=1"
+    },
+    {
+      "key": "spell:15406",
+      "target": "spell:15406",
+      "name": "Lesser Arcane Amalgamation",
+      "effectId": 1510,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/15406?locale=1"
+    },
+    {
+      "key": "item:12645",
+      "target": "item:12645",
+      "name": "Thorium Shield Spike",
+      "effectId": 1704,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/12645?locale=1"
+    },
+    {
+      "key": "spell:16623",
+      "target": "spell:16623",
+      "name": "Thorium Shield Spike",
+      "effectId": 1704,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/16623?locale=1"
+    },
+    {
+      "key": "item:16214",
+      "target": "item:16214",
+      "name": "Enchant Bracer - Greater Intellect",
+      "effectId": 1883,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16214?locale=1"
+    },
+    {
+      "key": "spell:20008",
+      "target": "spell:20008",
+      "name": "Enchant Bracer - Greater Intellect",
+      "effectId": 1883,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/20008?locale=1"
+    },
+    {
+      "key": "item:16217",
+      "target": "item:16217",
+      "name": "Enchant Shield - Greater Stamina",
+      "effectId": 1886,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16217?locale=1"
+    },
+    {
+      "key": "spell:20017",
+      "target": "spell:20017",
+      "name": "Enchant Shield - Greater Stamina",
+      "effectId": 1886,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/20017?locale=1"
+    },
+    {
+      "key": "item:16218",
+      "target": "item:16218",
+      "name": "Enchant Bracer - Superior Spirit",
+      "effectId": 1884,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16218?locale=1"
+    },
+    {
+      "key": "spell:20009",
+      "target": "spell:20009",
+      "name": "Enchant Bracer - Superior Spirit",
+      "effectId": 1884,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/20009?locale=1"
+    },
+    {
+      "key": "item:16219",
+      "target": "item:16219",
+      "name": "Enchant Gloves - Greater Agility",
+      "effectId": 8206,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16219?locale=1"
+    },
+    {
+      "key": "spell:20012",
+      "target": "spell:20012",
+      "name": "Enchant Gloves - Greater Agility",
+      "effectId": 8206,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/20012?locale=1"
+    },
+    {
+      "key": "item:16220",
+      "target": "item:16220",
+      "name": "Enchant Boots - Spirit",
+      "effectId": 851,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16220?locale=1"
+    },
+    {
+      "key": "spell:20024",
+      "target": "spell:20024",
+      "name": "Enchant Boots - Spirit",
+      "effectId": 851,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/20024?locale=1"
+    },
+    {
+      "key": "item:16222",
+      "target": "item:16222",
+      "name": "Enchant Shield - Superior Spirit",
+      "effectId": 1890,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16222?locale=1"
+    },
+    {
+      "key": "spell:20016",
+      "target": "spell:20016",
+      "name": "Enchant Shield - Superior Spirit",
+      "effectId": 1890,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/20016?locale=1"
+    },
+    {
+      "key": "item:16223",
+      "target": "item:16223",
+      "name": "Enchant Weapon - Icy Chill",
+      "effectId": 1894,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16223?locale=1"
+    },
+    {
+      "key": "spell:20029",
+      "target": "spell:20029",
+      "name": "Enchant Weapon - Icy Chill",
+      "effectId": 1894,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/20029?locale=1"
+    },
+    {
+      "key": "item:16242",
+      "target": "item:16242",
+      "name": "Enchant Chest - Major Intellect",
+      "effectId": 1893,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16242?locale=1"
+    },
+    {
+      "key": "spell:20028",
+      "target": "spell:20028",
+      "name": "Enchant Chest - Major Intellect",
+      "effectId": 1893,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/20028?locale=1"
+    },
+    {
+      "key": "item:16244",
+      "target": "item:16244",
+      "name": "Enchant Gloves - Greater Strength",
+      "effectId": 8207,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16244?locale=1"
+    },
+    {
+      "key": "spell:20013",
+      "target": "spell:20013",
+      "name": "Enchant Gloves - Greater Strength",
+      "effectId": 8207,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/20013?locale=1"
+    },
+    {
+      "key": "item:16245",
+      "target": "item:16245",
+      "name": "Enchant Boots - Greater Agility",
+      "effectId": 1887,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16245?locale=1"
+    },
+    {
+      "key": "spell:20023",
+      "target": "spell:20023",
+      "name": "Enchant Boots - Greater Agility",
+      "effectId": 1887,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/20023?locale=1"
+    },
+    {
+      "key": "item:16246",
+      "target": "item:16246",
+      "name": "Enchant Bracer - Superior Strength",
+      "effectId": 1885,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16246?locale=1"
+    },
+    {
+      "key": "spell:20010",
+      "target": "spell:20010",
+      "name": "Enchant Bracer - Superior Strength",
+      "effectId": 1885,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/20010?locale=1"
+    },
+    {
+      "key": "item:16247",
+      "target": "item:16247",
+      "name": "Enchant 2H Weapon - Superior Impact",
+      "effectId": 1896,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16247?locale=1"
+    },
+    {
+      "key": "spell:20030",
+      "target": "spell:20030",
+      "name": "Enchant 2H Weapon - Superior Impact",
+      "effectId": 1896,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/20030?locale=1"
+    },
+    {
+      "key": "item:16248",
+      "target": "item:16248",
+      "name": "Enchant Weapon - Unholy Weapon",
+      "effectId": 1899,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16248?locale=1"
+    },
+    {
+      "key": "spell:20033",
+      "target": "spell:20033",
+      "name": "Enchant Weapon - Unholy Weapon",
+      "effectId": 1899,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/20033?locale=1"
+    },
+    {
+      "key": "item:16249",
+      "target": "item:16249",
+      "name": "Enchant 2H Weapon - Major Intellect",
+      "effectId": 1904,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16249?locale=1"
+    },
+    {
+      "key": "spell:20036",
+      "target": "spell:20036",
+      "name": "Enchant 2H Weapon - Major Intellect",
+      "effectId": 1904,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/20036?locale=1"
+    },
+    {
+      "key": "item:16250",
+      "target": "item:16250",
+      "name": "Enchant Weapon - Superior Striking",
+      "effectId": 1897,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16250?locale=1"
+    },
+    {
+      "key": "spell:20031",
+      "target": "spell:20031",
+      "name": "Enchant Weapon - Superior Striking",
+      "effectId": 1897,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/20031?locale=1"
+    },
+    {
+      "key": "item:16252",
+      "target": "item:16252",
+      "name": "Enchant Weapon - Crusader",
+      "effectId": 1900,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16252?locale=1"
+    },
+    {
+      "key": "spell:20034",
+      "target": "spell:20034",
+      "name": "Enchant Weapon - Crusader",
+      "effectId": 1900,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/20034?locale=1"
+    },
+    {
+      "key": "item:16253",
+      "target": "item:16253",
+      "name": "Enchant Chest - Greater Stats",
+      "effectId": 1891,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16253?locale=1"
+    },
+    {
+      "key": "spell:20025",
+      "target": "spell:20025",
+      "name": "Enchant Chest - Greater Stats",
+      "effectId": 1891,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/20025?locale=1"
+    },
+    {
+      "key": "item:16254",
+      "target": "item:16254",
+      "name": "Enchant Weapon - Lifestealing",
+      "effectId": 1898,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16254?locale=1"
+    },
+    {
+      "key": "spell:20032",
+      "target": "spell:20032",
+      "name": "Enchant Weapon - Lifestealing",
+      "effectId": 1898,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/20032?locale=1"
+    },
+    {
+      "key": "item:16255",
+      "target": "item:16255",
+      "name": "Enchant 2H Weapon - Major Spirit",
+      "effectId": 1903,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16255?locale=1"
+    },
+    {
+      "key": "spell:20035",
+      "target": "spell:20035",
+      "name": "Enchant 2H Weapon - Major Spirit",
+      "effectId": 1903,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/20035?locale=1"
+    },
+    {
+      "key": "item:17725",
+      "target": "item:17725",
+      "name": "Enchant Weapon - Winter's Might",
+      "effectId": 2443,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/17725?locale=1"
+    },
+    {
+      "key": "spell:21931",
+      "target": "spell:21931",
+      "name": "Enchant Weapon - Winter's Might",
+      "effectId": 2443,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/21931?locale=1"
+    },
+    {
+      "key": "item:18329",
+      "target": "item:18329",
+      "name": "Arcanum of Rapidity",
+      "effectId": 2543,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/18329?locale=1"
+    },
+    {
+      "key": "spell:22840",
+      "target": "spell:22840",
+      "name": "Arcanum of Rapidity",
+      "effectId": 2543,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/22840?locale=1"
+    },
+    {
+      "key": "item:18330",
+      "target": "item:18330",
+      "name": "Arcanum of Focus",
+      "effectId": 2544,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/18330?locale=1"
+    },
+    {
+      "key": "spell:22844",
+      "target": "spell:22844",
+      "name": "Arcanum of Focus",
+      "effectId": 2544,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/22844?locale=1"
+    },
+    {
+      "key": "item:19444",
+      "target": "item:19444",
+      "name": "Enchant Weapon - Strength",
+      "effectId": 2563,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19444?locale=1"
+    },
+    {
+      "key": "spell:23799",
+      "target": "spell:23799",
+      "name": "Enchant Weapon - Strength",
+      "effectId": 2563,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23799?locale=1"
+    },
+    {
+      "key": "item:19445",
+      "target": "item:19445",
+      "name": "Enchant Weapon - Agility",
+      "effectId": 2564,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19445?locale=1"
+    },
+    {
+      "key": "spell:23800",
+      "target": "spell:23800",
+      "name": "Enchant Weapon - Agility",
+      "effectId": 2564,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23800?locale=1"
+    },
+    {
+      "key": "item:19447",
+      "target": "item:19447",
+      "name": "Enchant Bracer - Healing Power",
+      "effectId": 2566,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19447?locale=1"
+    },
+    {
+      "key": "spell:23802",
+      "target": "spell:23802",
+      "name": "Enchant Bracer - Healing Power",
+      "effectId": 2566,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23802?locale=1"
+    },
+    {
+      "key": "item:19448",
+      "target": "item:19448",
+      "name": "Enchant Weapon - Mighty Spirit",
+      "effectId": 2567,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19448?locale=1"
+    },
+    {
+      "key": "spell:23803",
+      "target": "spell:23803",
+      "name": "Enchant Weapon - Mighty Spirit",
+      "effectId": 2567,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23803?locale=1"
+    },
+    {
+      "key": "item:19449",
+      "target": "item:19449",
+      "name": "Enchant Weapon - Mighty Intellect",
+      "effectId": 2568,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19449?locale=1"
+    },
+    {
+      "key": "spell:23804",
+      "target": "spell:23804",
+      "name": "Enchant Weapon - Mighty Intellect",
+      "effectId": 2568,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/23804?locale=1"
+    },
+    {
+      "key": "item:19971",
+      "target": "item:19971",
+      "name": "Eternium Fishing Line",
+      "effectId": 2603,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19971?locale=1"
+    },
+    {
+      "key": "spell:24302",
+      "target": "spell:24302",
+      "name": "Eternium Fishing Line",
+      "effectId": 2603,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/24302?locale=1"
+    },
+    {
+      "key": "item:20729",
+      "target": "item:20729",
+      "name": "Enchant Gloves - Fire Power",
+      "effectId": 2616,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/20729?locale=1"
+    },
+    {
+      "key": "spell:25078",
+      "target": "spell:25078",
+      "name": "Enchant Gloves - Fire Power",
+      "effectId": 2616,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/25078?locale=1"
+    },
+    {
+      "key": "item:20730",
+      "target": "item:20730",
+      "name": "Enchant Gloves - Healing Power",
+      "effectId": 2617,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/20730?locale=1"
+    },
+    {
+      "key": "spell:25079",
+      "target": "spell:25079",
+      "name": "Enchant Gloves - Healing Power",
+      "effectId": 2617,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/25079?locale=1"
+    },
+    {
+      "key": "item:20731",
+      "target": "item:20731",
+      "name": "Enchant Gloves - Superior Agility",
+      "effectId": 2564,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/20731?locale=1"
+    },
+    {
+      "key": "spell:25080",
+      "target": "spell:25080",
+      "name": "Enchant Gloves - Superior Agility",
+      "effectId": 2564,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/25080?locale=1"
+    },
+    {
+      "key": "item:20734",
+      "target": "item:20734",
+      "name": "Enchant Cloak - Stealth",
+      "effectId": 910,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/20734?locale=1"
+    },
+    {
+      "key": "spell:25083",
+      "target": "spell:25083",
+      "name": "Enchant Cloak - Stealth",
+      "effectId": 910,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/25083?locale=1"
+    },
+    {
+      "key": "item:22392",
+      "target": "item:22392",
+      "name": "Enchant 2H Weapon - Agility",
+      "effectId": 2646,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22392?locale=1"
+    },
+    {
+      "key": "spell:27837",
+      "target": "spell:27837",
+      "name": "Enchant 2H Weapon - Agility",
+      "effectId": 2646,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/27837?locale=1"
+    },
+    {
+      "key": "item:249474",
+      "target": "item:249474",
+      "name": "Enchant Bracer - Minor Intellect",
+      "effectId": 246,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/249474?locale=1"
+    },
+    {
+      "key": "spell:1248458",
+      "target": "spell:1248458",
+      "name": "Enchant Bracer - Minor Intellect",
+      "effectId": 246,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1248458?locale=1"
+    },
+    {
+      "key": "item:249475",
+      "target": "item:249475",
+      "name": "Enchant Bracer - Minor Healing Power",
+      "effectId": 8208,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/249475?locale=1"
+    },
+    {
+      "key": "spell:1248459",
+      "target": "spell:1248459",
+      "name": "Enchant Bracer - Minor Healing Power",
+      "effectId": 8208,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1248459?locale=1"
+    },
+    {
+      "key": "item:249479",
+      "target": "item:249479",
+      "name": "Enchant Weapon - Insight",
+      "effectId": 8216,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/249479?locale=1"
+    },
+    {
+      "key": "spell:1248757",
+      "target": "spell:1248757",
+      "name": "Enchant Weapon - Insight",
+      "effectId": 8216,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1248757?locale=1"
+    },
+    {
+      "key": "item:249480",
+      "target": "item:249480",
+      "name": "Enchant Weapon - Recovery",
+      "effectId": 8721,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/249480?locale=1"
+    },
+    {
+      "key": "spell:1248760",
+      "target": "spell:1248760",
+      "name": "Enchant Weapon - Recovery",
+      "effectId": 8721,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1248760?locale=1"
+    },
+    {
+      "key": "item:249481",
+      "target": "item:249481",
+      "name": "Enchant Weapon - Revelation",
+      "effectId": 8217,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/249481?locale=1"
+    },
+    {
+      "key": "spell:1248805",
+      "target": "spell:1248805",
+      "name": "Enchant Weapon - Revelation",
+      "effectId": 8217,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1248805?locale=1"
+    },
+    {
+      "key": "item:249486",
+      "target": "item:249486",
+      "name": "Enchant Bracer - Lesser Agility",
+      "effectId": 8204,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/249486?locale=1"
+    },
+    {
+      "key": "spell:1248460",
+      "target": "spell:1248460",
+      "name": "Enchant Bracer - Lesser Agility",
+      "effectId": 8204,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1248460?locale=1"
+    },
+    {
+      "key": "item:249488",
+      "target": "item:249488",
+      "name": "Enchant Bracer - Agility",
+      "effectId": 904,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/249488?locale=1"
+    },
+    {
+      "key": "spell:1248497",
+      "target": "spell:1248497",
+      "name": "Enchant Bracer - Agility",
+      "effectId": 904,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1248497?locale=1"
+    },
+    {
+      "key": "item:249489",
+      "target": "item:249489",
+      "name": "Enchant Bracer - Lesser Healing Power",
+      "effectId": 8209,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/249489?locale=1"
+    },
+    {
+      "key": "spell:1248498",
+      "target": "spell:1248498",
+      "name": "Enchant Bracer - Lesser Healing Power",
+      "effectId": 8209,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1248498?locale=1"
+    },
+    {
+      "key": "item:249496",
+      "target": "item:249496",
+      "name": "Enchant Necklace - Strength",
+      "effectId": 856,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/249496?locale=1"
+    },
+    {
+      "key": "spell:1249019",
+      "target": "spell:1249019",
+      "name": "Enchant Necklace - Strength",
+      "effectId": 856,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1249019?locale=1"
+    },
+    {
+      "key": "item:249502",
+      "target": "item:249502",
+      "name": "Enchant Necklace - Spell Power",
+      "effectId": 8218,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/249502?locale=1"
+    },
+    {
+      "key": "spell:1249057",
+      "target": "spell:1249057",
+      "name": "Enchant Necklace - Spell Power",
+      "effectId": 8218,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1249057?locale=1"
+    },
+    {
+      "key": "item:249503",
+      "target": "item:249503",
+      "name": "Enchant Necklace - Healing Power",
+      "effectId": 8219,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/249503?locale=1"
+    },
+    {
+      "key": "spell:1249058",
+      "target": "spell:1249058",
+      "name": "Enchant Necklace - Healing Power",
+      "effectId": 8219,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1249058?locale=1"
+    },
+    {
+      "key": "item:249504",
+      "target": "item:249504",
+      "name": "Enchant Necklace - Agility",
+      "effectId": 904,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/249504?locale=1"
+    },
+    {
+      "key": "spell:1249059",
+      "target": "spell:1249059",
+      "name": "Enchant Necklace - Agility",
+      "effectId": 904,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1249059?locale=1"
+    },
+    {
+      "key": "item:249510",
+      "target": "item:249510",
+      "name": "Enchant Chest - Absorption",
+      "effectId": 8220,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/249510?locale=1"
+    },
+    {
+      "key": "spell:1249071",
+      "target": "spell:1249071",
+      "name": "Enchant Chest - Absorption",
+      "effectId": 8220,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1249071?locale=1"
+    },
+    {
+      "key": "item:249511",
+      "target": "item:249511",
+      "name": "Enchant 2H Weapon - Lesser Agility",
+      "effectId": 2618,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/249511?locale=1"
+    },
+    {
+      "key": "spell:1248510",
+      "target": "spell:1248510",
+      "name": "Enchant 2H Weapon - Lesser Agility",
+      "effectId": 2618,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1248510?locale=1"
+    },
+    {
+      "key": "item:249513",
+      "target": "item:249513",
+      "name": "Enchant 2H Weapon - Lesser Strength",
+      "effectId": 2563,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/249513?locale=1"
+    },
+    {
+      "key": "spell:1248511",
+      "target": "spell:1248511",
+      "name": "Enchant 2H Weapon - Lesser Strength",
+      "effectId": 2563,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1248511?locale=1"
+    },
+    {
+      "key": "item:249514",
+      "target": "item:249514",
+      "name": "Enchant Bracer - Greater Agility",
+      "effectId": 1887,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/249514?locale=1"
+    },
+    {
+      "key": "spell:1248500",
+      "target": "spell:1248500",
+      "name": "Enchant Bracer - Greater Agility",
+      "effectId": 1887,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1248500?locale=1"
+    },
+    {
+      "key": "item:249516",
+      "target": "item:249516",
+      "name": "Enchant Gloves - Advanced Skinning",
+      "effectId": 8210,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/249516?locale=1"
+    },
+    {
+      "key": "spell:1248528",
+      "target": "spell:1248528",
+      "name": "Enchant Gloves - Advanced Skinning",
+      "effectId": 8210,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1248528?locale=1"
+    },
+    {
+      "key": "item:249523",
+      "target": "item:249523",
+      "name": "Enchant 2H Weapon - Strength",
+      "effectId": 8215,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/249523?locale=1"
+    },
+    {
+      "key": "spell:1248668",
+      "target": "spell:1248668",
+      "name": "Enchant 2H Weapon - Strength",
+      "effectId": 8215,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1248668?locale=1"
+    },
+    {
+      "key": "item:249524",
+      "target": "item:249524",
+      "name": "Enchant Bracer - Superior Agility",
+      "effectId": 7656,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/249524?locale=1"
+    },
+    {
+      "key": "spell:1248599",
+      "target": "spell:1248599",
+      "name": "Enchant Bracer - Superior Agility",
+      "effectId": 7656,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1248599?locale=1"
+    },
+    {
+      "key": "item:249525",
+      "target": "item:249525",
+      "name": "Enchant 2H Weapon - Mighty Spell Power",
+      "effectId": 8211,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/249525?locale=1"
+    },
+    {
+      "key": "spell:1248607",
+      "target": "spell:1248607",
+      "name": "Enchant 2H Weapon - Mighty Spell Power",
+      "effectId": 8211,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1248607?locale=1"
+    },
+    {
+      "key": "item:249526",
+      "target": "item:249526",
+      "name": "Enchant 2H Weapon - Mighty Healing Power",
+      "effectId": 8212,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/249526?locale=1"
+    },
+    {
+      "key": "spell:1248636",
+      "target": "spell:1248636",
+      "name": "Enchant 2H Weapon - Mighty Healing Power",
+      "effectId": 8212,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1248636?locale=1"
+    },
+    {
+      "key": "item:249535",
+      "target": "item:249535",
+      "name": "Enchant Gloves - Natural Power",
+      "effectId": 8213,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/249535?locale=1"
+    },
+    {
+      "key": "spell:1248645",
+      "target": "spell:1248645",
+      "name": "Enchant Gloves - Natural Power",
+      "effectId": 8213,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1248645?locale=1"
+    },
+    {
+      "key": "item:249538",
+      "target": "item:249538",
+      "name": "Enchant Bracer - Superior Intellect",
+      "effectId": 1901,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/249538?locale=1"
+    },
+    {
+      "key": "spell:1248661",
+      "target": "spell:1248661",
+      "name": "Enchant Bracer - Superior Intellect",
+      "effectId": 1901,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1248661?locale=1"
+    },
+    {
+      "key": "item:252436",
+      "target": "item:252436",
+      "name": "Mystic Medium Armor Kit",
+      "effectId": 8482,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/252436?locale=1"
+    },
+    {
+      "key": "spell:1254742",
+      "target": "spell:1254742",
+      "name": "Mystic Medium Armor Kit",
+      "effectId": 8482,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1254742?locale=1"
+    },
+    {
+      "key": "item:252437",
+      "target": "item:252437",
+      "name": "Forceful Medium Armor Kit",
+      "effectId": 8483,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/252437?locale=1"
+    },
+    {
+      "key": "spell:1254740",
+      "target": "spell:1254740",
+      "name": "Forceful Medium Armor Kit",
+      "effectId": 8483,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1254740?locale=1"
+    },
+    {
+      "key": "item:252452",
+      "target": "item:252452",
+      "name": "Mystic Heavy Armor Kit",
+      "effectId": 8485,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/252452?locale=1"
+    },
+    {
+      "key": "spell:1254750",
+      "target": "spell:1254750",
+      "name": "Mystic Heavy Armor Kit",
+      "effectId": 8485,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1254750?locale=1"
+    },
+    {
+      "key": "item:252453",
+      "target": "item:252453",
+      "name": "Forceful Heavy Armor Kit",
+      "effectId": 8486,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/252453?locale=1"
+    },
+    {
+      "key": "spell:1254748",
+      "target": "spell:1254748",
+      "name": "Forceful Heavy Armor Kit",
+      "effectId": 8486,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1254748?locale=1"
+    },
+    {
+      "key": "item:252462",
+      "target": "item:252462",
+      "name": "Mystic Thick Armor Kit",
+      "effectId": 8489,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/252462?locale=1"
+    },
+    {
+      "key": "spell:1254767",
+      "target": "spell:1254767",
+      "name": "Mystic Thick Armor Kit",
+      "effectId": 8489,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1254767?locale=1"
+    },
+    {
+      "key": "item:252463",
+      "target": "item:252463",
+      "name": "Forceful Thick Armor Kit",
+      "effectId": 8488,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/252463?locale=1"
+    },
+    {
+      "key": "spell:1254768",
+      "target": "spell:1254768",
+      "name": "Forceful Thick Armor Kit",
+      "effectId": 8488,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1254768?locale=1"
+    },
+    {
+      "key": "item:252487",
+      "target": "item:252487",
+      "name": "Mystic Rugged Armor Kit",
+      "effectId": 8492,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/252487?locale=1"
+    },
+    {
+      "key": "spell:1254770",
+      "target": "spell:1254770",
+      "name": "Mystic Rugged Armor Kit",
+      "effectId": 8492,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1254770?locale=1"
+    },
+    {
+      "key": "item:252488",
+      "target": "item:252488",
+      "name": "Forceful Rugged Armor Kit",
+      "effectId": 8491,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/252488?locale=1"
+    },
+    {
+      "key": "spell:1254772",
+      "target": "spell:1254772",
+      "name": "Forceful Rugged Armor Kit",
+      "effectId": 8491,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1254772?locale=1"
+    },
+    {
+      "key": "item:273460",
+      "target": "item:273460",
+      "name": "Enchant Chest - Minor Absorption",
+      "effectId": 44,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273460?locale=1"
+    },
+    {
+      "key": "spell:7426",
+      "target": "spell:7426",
+      "name": "Enchant Chest - Minor Absorption",
+      "effectId": 44,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/7426?locale=1"
+    },
+    {
+      "key": "item:273465",
+      "target": "item:273465",
+      "name": "Enchant 2H Weapon - Minor Impact",
+      "effectId": 805,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273465?locale=1"
+    },
+    {
+      "key": "spell:7745",
+      "target": "spell:7745",
+      "name": "Enchant 2H Weapon - Minor Impact",
+      "effectId": 805,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/7745?locale=1"
+    },
+    {
+      "key": "item:273470",
+      "target": "item:273470",
+      "name": "Enchant Bracer - Minor Agility",
+      "effectId": 247,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273470?locale=1"
+    },
+    {
+      "key": "spell:7779",
+      "target": "spell:7779",
+      "name": "Enchant Bracer - Minor Agility",
+      "effectId": 247,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/7779?locale=1"
+    },
+    {
+      "key": "item:273473",
+      "target": "item:273473",
+      "name": "Enchant Weapon - Minor Striking",
+      "effectId": 250,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273473?locale=1"
+    },
+    {
+      "key": "spell:7788",
+      "target": "spell:7788",
+      "name": "Enchant Weapon - Minor Striking",
+      "effectId": 250,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/7788?locale=1"
+    },
+    {
+      "key": "item:273485",
+      "target": "item:273485",
+      "name": "Enchant Shield - Lesser Spirit",
+      "effectId": 255,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273485?locale=1"
+    },
+    {
+      "key": "spell:13485",
+      "target": "spell:13485",
+      "name": "Enchant Shield - Lesser Spirit",
+      "effectId": 255,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/13485?locale=1"
+    },
+    {
+      "key": "item:273487",
+      "target": "item:273487",
+      "name": "Enchant Weapon - Lesser Striking",
+      "effectId": 241,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273487?locale=1"
+    },
+    {
+      "key": "spell:13503",
+      "target": "spell:13503",
+      "name": "Enchant Weapon - Lesser Striking",
+      "effectId": 241,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/13503?locale=1"
+    },
+    {
+      "key": "item:273489",
+      "target": "item:273489",
+      "name": "Enchant 2H Weapon - Lesser Impact",
+      "effectId": 1897,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273489?locale=1"
+    },
+    {
+      "key": "spell:13529",
+      "target": "spell:13529",
+      "name": "Enchant 2H Weapon - Lesser Impact",
+      "effectId": 1897,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/13529?locale=1"
+    },
+    {
+      "key": "item:273491",
+      "target": "item:273491",
+      "name": "Enchant Chest - Lesser Absorption",
+      "effectId": 63,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273491?locale=1"
+    },
+    {
+      "key": "spell:13538",
+      "target": "spell:13538",
+      "name": "Enchant Chest - Lesser Absorption",
+      "effectId": 63,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/13538?locale=1"
+    },
+    {
+      "key": "item:273492",
+      "target": "item:273492",
+      "name": "Enchant Chest - Intellect",
+      "effectId": 843,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273492?locale=1"
+    },
+    {
+      "key": "spell:13607",
+      "target": "spell:13607",
+      "name": "Enchant Chest - Intellect",
+      "effectId": 843,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/13607?locale=1"
+    },
+    {
+      "key": "item:273496",
+      "target": "item:273496",
+      "name": "Enchant Bracer - Lesser Intellect",
+      "effectId": 8734,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273496?locale=1"
+    },
+    {
+      "key": "spell:13622",
+      "target": "spell:13622",
+      "name": "Enchant Bracer - Lesser Intellect",
+      "effectId": 8734,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/13622?locale=1"
+    },
+    {
+      "key": "item:273497",
+      "target": "item:273497",
+      "name": "Enchant Chest - Minor Stats",
+      "effectId": 847,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273497?locale=1"
+    },
+    {
+      "key": "spell:13626",
+      "target": "spell:13626",
+      "name": "Enchant Chest - Minor Stats",
+      "effectId": 847,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/13626?locale=1"
+    },
+    {
+      "key": "item:273498",
+      "target": "item:273498",
+      "name": "Enchant Shield - Lesser Stamina",
+      "effectId": 852,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273498?locale=1"
+    },
+    {
+      "key": "spell:13631",
+      "target": "spell:13631",
+      "name": "Enchant Shield - Lesser Stamina",
+      "effectId": 852,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/13631?locale=1"
+    },
+    {
+      "key": "item:273500",
+      "target": "item:273500",
+      "name": "Enchant Boots - Lesser Agility",
+      "effectId": 8204,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273500?locale=1"
+    },
+    {
+      "key": "spell:13637",
+      "target": "spell:13637",
+      "name": "Enchant Boots - Lesser Agility",
+      "effectId": 8204,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/13637?locale=1"
+    },
+    {
+      "key": "item:273502",
+      "target": "item:273502",
+      "name": "Enchant Bracer - Spirit",
+      "effectId": 851,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273502?locale=1"
+    },
+    {
+      "key": "spell:13642",
+      "target": "spell:13642",
+      "name": "Enchant Bracer - Spirit",
+      "effectId": 851,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/13642?locale=1"
+    },
+    {
+      "key": "item:273509",
+      "target": "item:273509",
+      "name": "Enchant Shield - Spirit",
+      "effectId": 851,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273509?locale=1"
+    },
+    {
+      "key": "spell:13659",
+      "target": "spell:13659",
+      "name": "Enchant Shield - Spirit",
+      "effectId": 851,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/13659?locale=1"
+    },
+    {
+      "key": "item:273510",
+      "target": "item:273510",
+      "name": "Enchant Bracer - Strength",
+      "effectId": 856,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273510?locale=1"
+    },
+    {
+      "key": "spell:13661",
+      "target": "spell:13661",
+      "name": "Enchant Bracer - Strength",
+      "effectId": 856,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/13661?locale=1"
+    },
+    {
+      "key": "item:273511",
+      "target": "item:273511",
+      "name": "Enchant Chest - Greater Intellect",
+      "effectId": 857,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273511?locale=1"
+    },
+    {
+      "key": "spell:13663",
+      "target": "spell:13663",
+      "name": "Enchant Chest - Greater Intellect",
+      "effectId": 857,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/13663?locale=1"
+    },
+    {
+      "key": "item:273514",
+      "target": "item:273514",
+      "name": "Enchant Weapon - Striking",
+      "effectId": 943,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273514?locale=1"
+    },
+    {
+      "key": "spell:13693",
+      "target": "spell:13693",
+      "name": "Enchant Weapon - Striking",
+      "effectId": 943,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/13693?locale=1"
+    },
+    {
+      "key": "item:273515",
+      "target": "item:273515",
+      "name": "Enchant 2H Weapon - Impact",
+      "effectId": 8205,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273515?locale=1"
+    },
+    {
+      "key": "spell:13695",
+      "target": "spell:13695",
+      "name": "Enchant 2H Weapon - Impact",
+      "effectId": 8205,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/13695?locale=1"
+    },
+    {
+      "key": "item:273517",
+      "target": "item:273517",
+      "name": "Enchant Chest - Lesser Stats",
+      "effectId": 866,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273517?locale=1"
+    },
+    {
+      "key": "spell:13700",
+      "target": "spell:13700",
+      "name": "Enchant Chest - Lesser Stats",
+      "effectId": 866,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/13700?locale=1"
+    },
+    {
+      "key": "item:273520",
+      "target": "item:273520",
+      "name": "Enchant Gloves - Agility",
+      "effectId": 1887,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273520?locale=1"
+    },
+    {
+      "key": "spell:13815",
+      "target": "spell:13815",
+      "name": "Enchant Gloves - Agility",
+      "effectId": 1887,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/13815?locale=1"
+    },
+    {
+      "key": "item:273522",
+      "target": "item:273522",
+      "name": "Enchant Bracer - Intellect",
+      "effectId": 905,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273522?locale=1"
+    },
+    {
+      "key": "spell:13822",
+      "target": "spell:13822",
+      "name": "Enchant Bracer - Intellect",
+      "effectId": 905,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/13822?locale=1"
+    },
+    {
+      "key": "item:273529",
+      "target": "item:273529",
+      "name": "Enchant Gloves - Strength",
+      "effectId": 927,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273529?locale=1"
+    },
+    {
+      "key": "spell:13887",
+      "target": "spell:13887",
+      "name": "Enchant Gloves - Strength",
+      "effectId": 927,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/13887?locale=1"
+    },
+    {
+      "key": "item:273530",
+      "target": "item:273530",
+      "name": "Enchant Boots - Minor Speed",
+      "effectId": 911,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273530?locale=1"
+    },
+    {
+      "key": "spell:13890",
+      "target": "spell:13890",
+      "name": "Enchant Boots - Minor Speed",
+      "effectId": 911,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/13890?locale=1"
+    },
+    {
+      "key": "item:273532",
+      "target": "item:273532",
+      "name": "Enchant Shield - Greater Spirit",
+      "effectId": 907,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273532?locale=1"
+    },
+    {
+      "key": "spell:13905",
+      "target": "spell:13905",
+      "name": "Enchant Shield - Greater Spirit",
+      "effectId": 907,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/13905?locale=1"
+    },
+    {
+      "key": "item:273534",
+      "target": "item:273534",
+      "name": "Enchant Chest - Superior Intellect",
+      "effectId": 913,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273534?locale=1"
+    },
+    {
+      "key": "spell:13917",
+      "target": "spell:13917",
+      "name": "Enchant Chest - Superior Intellect",
+      "effectId": 913,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/13917?locale=1"
+    },
+    {
+      "key": "item:273537",
+      "target": "item:273537",
+      "name": "Enchant Boots - Agility",
+      "effectId": 904,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273537?locale=1"
+    },
+    {
+      "key": "spell:13935",
+      "target": "spell:13935",
+      "name": "Enchant Boots - Agility",
+      "effectId": 904,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/13935?locale=1"
+    },
+    {
+      "key": "item:273538",
+      "target": "item:273538",
+      "name": "Enchant 2H Weapon - Greater Impact",
+      "effectId": 963,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273538?locale=1"
+    },
+    {
+      "key": "spell:13937",
+      "target": "spell:13937",
+      "name": "Enchant 2H Weapon - Greater Impact",
+      "effectId": 963,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/13937?locale=1"
+    },
+    {
+      "key": "item:273539",
+      "target": "item:273539",
+      "name": "Enchant Bracer - Greater Strength",
+      "effectId": 927,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273539?locale=1"
+    },
+    {
+      "key": "spell:13939",
+      "target": "spell:13939",
+      "name": "Enchant Bracer - Greater Strength",
+      "effectId": 927,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/13939?locale=1"
+    },
+    {
+      "key": "item:273540",
+      "target": "item:273540",
+      "name": "Enchant Chest - Stats",
+      "effectId": 928,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273540?locale=1"
+    },
+    {
+      "key": "spell:13941",
+      "target": "spell:13941",
+      "name": "Enchant Chest - Stats",
+      "effectId": 928,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/13941?locale=1"
+    },
+    {
+      "key": "item:273541",
+      "target": "item:273541",
+      "name": "Enchant Weapon - Greater Striking",
+      "effectId": 805,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273541?locale=1"
+    },
+    {
+      "key": "spell:13943",
+      "target": "spell:13943",
+      "name": "Enchant Weapon - Greater Striking",
+      "effectId": 805,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/13943?locale=1"
+    },
+    {
+      "key": "item:273544",
+      "target": "item:273544",
+      "name": "Enchant Gloves - Minor Haste",
+      "effectId": 931,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273544?locale=1"
+    },
+    {
+      "key": "spell:13948",
+      "target": "spell:13948",
+      "name": "Enchant Gloves - Minor Haste",
+      "effectId": 931,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/13948?locale=1"
+    },
+    {
+      "key": "item:273590",
+      "target": "item:273590",
+      "name": "Enchant Weapon - Dismantle",
+      "effectId": 7210,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273590?locale=1"
+    },
+    {
+      "key": "spell:435481",
+      "target": "spell:435481",
+      "name": "Enchant Weapon - Dismantle",
+      "effectId": 7210,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/435481?locale=1"
+    },
+    {
+      "key": "item:273591",
+      "target": "item:273591",
+      "name": "Enchant Chest - Retricutioner",
+      "effectId": 7223,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273591?locale=1"
+    },
+    {
+      "key": "spell:435903",
+      "target": "spell:435903",
+      "name": "Enchant Chest - Retricutioner",
+      "effectId": 7223,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/435903?locale=1"
+    },
+    {
+      "key": "item:273592",
+      "target": "item:273592",
+      "name": "Enchant Shield - Law of Nature",
+      "effectId": 7603,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273592?locale=1"
+    },
+    {
+      "key": "spell:463871",
+      "target": "spell:463871",
+      "name": "Enchant Shield - Law of Nature",
+      "effectId": 7603,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/463871?locale=1"
+    },
+    {
+      "key": "item:273593",
+      "target": "item:273593",
+      "name": "Enchant Chest - Living Stats",
+      "effectId": 7645,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273593?locale=1"
+    },
+    {
+      "key": "spell:1213616",
+      "target": "spell:1213616",
+      "name": "Enchant Chest - Living Stats",
+      "effectId": 7645,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1213616?locale=1"
+    },
+    {
+      "key": "item:273596",
+      "target": "item:273596",
+      "name": "Enchant Bracer - Spell Power",
+      "effectId": 7655,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273596?locale=1"
+    },
+    {
+      "key": "spell:1217189",
+      "target": "spell:1217189",
+      "name": "Enchant Bracer - Spell Power",
+      "effectId": 7655,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1217189?locale=1"
+    },
+    {
+      "key": "item:273597",
+      "target": "item:273597",
+      "name": "Enchant Bracer - Agility",
+      "effectId": 7656,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273597?locale=1"
+    },
+    {
+      "key": "spell:1217203",
+      "target": "spell:1217203",
+      "name": "Enchant Bracer - Agility",
+      "effectId": 7656,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1217203?locale=1"
+    },
+    {
+      "key": "item:273598",
+      "target": "item:273598",
+      "name": "Enchant Off-Hand - Superior Intellect",
+      "effectId": 7659,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273598?locale=1"
+    },
+    {
+      "key": "spell:1219577",
+      "target": "spell:1219577",
+      "name": "Enchant Off-Hand - Superior Intellect",
+      "effectId": 7659,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1219577?locale=1"
+    },
+    {
+      "key": "item:273599",
+      "target": "item:273599",
+      "name": "Enchant Off-Hand - Excellent Spirit",
+      "effectId": 7660,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273599?locale=1"
+    },
+    {
+      "key": "spell:1219578",
+      "target": "spell:1219578",
+      "name": "Enchant Off-Hand - Excellent Spirit",
+      "effectId": 7660,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1219578?locale=1"
+    },
+    {
+      "key": "item:273600",
+      "target": "item:273600",
+      "name": "Enchant Off-Hand - Wisdom",
+      "effectId": 7661,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273600?locale=1"
+    },
+    {
+      "key": "spell:1219579",
+      "target": "spell:1219579",
+      "name": "Enchant Off-Hand - Wisdom",
+      "effectId": 7661,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1219579?locale=1"
+    },
+    {
+      "key": "item:273601",
+      "target": "item:273601",
+      "name": "Enchant 2H Weapon - Spellblasting",
+      "effectId": 7662,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273601?locale=1"
+    },
+    {
+      "key": "spell:1219580",
+      "target": "spell:1219580",
+      "name": "Enchant 2H Weapon - Spellblasting",
+      "effectId": 7662,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1219580?locale=1"
+    },
+    {
+      "key": "item:273602",
+      "target": "item:273602",
+      "name": "Enchant Shield - Excellent Stamina",
+      "effectId": 7663,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273602?locale=1"
+    },
+    {
+      "key": "spell:1219581",
+      "target": "spell:1219581",
+      "name": "Enchant Shield - Excellent Stamina",
+      "effectId": 7663,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1219581?locale=1"
+    },
+    {
+      "key": "item:273604",
+      "target": "item:273604",
+      "name": "Enchant Cloak - Agility",
+      "effectId": 7667,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273604?locale=1"
+    },
+    {
+      "key": "spell:1219587",
+      "target": "spell:1219587",
+      "name": "Enchant Cloak - Agility",
+      "effectId": 7667,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1219587?locale=1"
+    },
+    {
+      "key": "item:273605",
+      "target": "item:273605",
+      "name": "Enchant Shield - Critical Strike",
+      "effectId": 7664,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273605?locale=1"
+    },
+    {
+      "key": "spell:1220623",
+      "target": "spell:1220623",
+      "name": "Enchant Shield - Critical Strike",
+      "effectId": 7664,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1220623?locale=1"
+    },
+    {
+      "key": "item:273606",
+      "target": "item:273606",
+      "name": "Enchant Bracer - Greater Spellpower",
+      "effectId": 7665,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273606?locale=1"
+    },
+    {
+      "key": "spell:1220624",
+      "target": "spell:1220624",
+      "name": "Enchant Bracer - Greater Spellpower",
+      "effectId": 7665,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1220624?locale=1"
+    },
+    {
+      "key": "item:273607",
+      "target": "item:273607",
+      "name": "Enchant Weapon - Grand Crusader",
+      "effectId": 7940,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273607?locale=1"
+    },
+    {
+      "key": "spell:1231128",
+      "target": "spell:1231128",
+      "name": "Enchant Weapon - Grand Crusader",
+      "effectId": 7940,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1231128?locale=1"
+    },
+    {
+      "key": "item:273608",
+      "target": "item:273608",
+      "name": "Enchant 2H Weapon - Grand Arcanist",
+      "effectId": 7941,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273608?locale=1"
+    },
+    {
+      "key": "spell:1231139",
+      "target": "spell:1231139",
+      "name": "Enchant 2H Weapon - Grand Arcanist",
+      "effectId": 7941,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1231139?locale=1"
+    },
+    {
+      "key": "item:273609",
+      "target": "item:273609",
+      "name": "Enchant Weapon - Grand Sorcerer",
+      "effectId": 7942,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273609?locale=1"
+    },
+    {
+      "key": "spell:1231164",
+      "target": "spell:1231164",
+      "name": "Enchant Weapon - Grand Sorcerer",
+      "effectId": 7942,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1231164?locale=1"
+    },
+    {
+      "key": "item:273610",
+      "target": "item:273610",
+      "name": "Enchant 2H Weapon - Grand Inquisitor",
+      "effectId": 7943,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273610?locale=1"
+    },
+    {
+      "key": "spell:1232172",
+      "target": "spell:1232172",
+      "name": "Enchant 2H Weapon - Grand Inquisitor",
+      "effectId": 7943,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1232172?locale=1"
+    },
+    {
+      "key": "item:273623",
+      "target": "item:273623",
+      "name": "Enchant Gloves - Superior Strength",
+      "effectId": 2563,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273623?locale=1"
+    },
+    {
+      "key": "spell:1248640",
+      "target": "spell:1248640",
+      "name": "Enchant Gloves - Superior Strength",
+      "effectId": 2563,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1248640?locale=1"
+    },
+    {
+      "key": "item:274424",
+      "target": "item:274424",
+      "name": "Enchant Gloves - Lotus Claw",
+      "effectId": 8695,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/274424?locale=1"
+    },
+    {
+      "key": "spell:1294054",
+      "target": "spell:1294054",
+      "name": "Enchant Gloves - Lotus Claw",
+      "effectId": 8695,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1294054?locale=1"
+    },
+    {
+      "key": "item:282707",
+      "target": "item:282707",
+      "name": "Arcanum of Binding",
+      "effectId": 8726,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/282707?locale=1"
+    },
+    {
+      "key": "spell:1314331",
+      "target": "spell:1314331",
+      "name": "Arcanum of Binding",
+      "effectId": 8726,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1314331?locale=1"
+    },
+    {
+      "key": "item:289559",
+      "target": "item:289559",
+      "name": "Enchant Boots - Speed",
+      "effectId": 8737,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/289559?locale=1"
+    },
+    {
+      "key": "spell:1328948",
+      "target": "spell:1328948",
+      "name": "Enchant Boots - Speed",
+      "effectId": 8737,
+      "source": "https://nether.wowhead.com/forever/tooltip/spell/1328948?locale=1"
+    }
+  ]
+}

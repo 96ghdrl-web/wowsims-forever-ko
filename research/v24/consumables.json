@@ -1,0 +1,6149 @@
+{
+  "names": [
+    {
+      "key": "item:118",
+      "en": "Minor Healing Potion",
+      "ko": "최하급 치유 물약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 118
+    },
+    {
+      "key": "item:724",
+      "en": "Goretusk Liver Pie",
+      "ko": "뿔엄니멧돼지 간 파이",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 724
+    },
+    {
+      "key": "item:787",
+      "en": "Slitherskin Mackerel",
+      "ko": "줄무늬고등어 구이",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 787
+    },
+    {
+      "key": "item:858",
+      "en": "Lesser Healing Potion",
+      "ko": "하급 치유 물약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 858
+    },
+    {
+      "key": "item:929",
+      "en": "Healing Potion",
+      "ko": "치유 물약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 929
+    },
+    {
+      "key": "item:954",
+      "en": "Scroll of Strength",
+      "ko": "힘의 두루마리",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 954
+    },
+    {
+      "key": "item:955",
+      "en": "Scroll of Intellect",
+      "ko": "지능의 두루마리",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 955
+    },
+    {
+      "key": "item:1017",
+      "en": "Seasoned Wolf Kabob",
+      "ko": "양념 늑대 케밥",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 1017
+    },
+    {
+      "key": "item:1072",
+      "en": "Full Moonshine",
+      "ko": "버본 위스키",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 1072
+    },
+    {
+      "key": "item:1082",
+      "en": "Redridge Goulash",
+      "ko": "붉은마루산 굴라시 스튜",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 1082
+    },
+    {
+      "key": "item:1127",
+      "en": "Flash Bundle",
+      "ko": "섬광탄 다발",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 1127
+    },
+    {
+      "key": "item:1177",
+      "en": "Oil of Olaf",
+      "ko": "올라프 기름",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 1177
+    },
+    {
+      "key": "item:1178",
+      "en": "Explosive Rocket",
+      "ko": "폭탄 로켓",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 1178
+    },
+    {
+      "key": "item:1180",
+      "en": "Scroll of Stamina",
+      "ko": "체력의 두루마리",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 1180
+    },
+    {
+      "key": "item:1181",
+      "en": "Scroll of Spirit",
+      "ko": "정신력의 두루마리",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 1181
+    },
+    {
+      "key": "item:1254",
+      "en": "Lesser Firestone",
+      "ko": "하급 화염석",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 1254
+    },
+    {
+      "key": "item:1262",
+      "en": "Keg of Thunderbrew",
+      "ko": "썬더브루 맥주통",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 1262
+    },
+    {
+      "key": "item:1322",
+      "en": "Fishliver Oil",
+      "ko": "물고기간 기름",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 1322
+    },
+    {
+      "key": "item:1399",
+      "en": "Magic Candle",
+      "ko": "마법 양초",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 1399
+    },
+    {
+      "key": "item:1400",
+      "en": "Swiftfeather Token",
+      "ko": "날쌘깃털 징표",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 1400
+    },
+    {
+      "key": "item:1402",
+      "en": "Brimstone",
+      "ko": "유황",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 1402
+    },
+    {
+      "key": "item:1477",
+      "en": "Scroll of Agility II",
+      "ko": "민첩성의 두루마리 II",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 1477
+    },
+    {
+      "key": "item:1478",
+      "en": "Scroll of Protection II",
+      "ko": "보호의 두루마리 II",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 1478
+    },
+    {
+      "key": "item:1703",
+      "en": "Crystal Basilisk Spine",
+      "ko": "수정 바실리스크의 등뼈",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 1703
+    },
+    {
+      "key": "item:1710",
+      "en": "Greater Healing Potion",
+      "ko": "상급 치유 물약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 1710
+    },
+    {
+      "key": "item:1711",
+      "en": "Scroll of Stamina II",
+      "ko": "체력의 두루마리 II",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 1711
+    },
+    {
+      "key": "item:1712",
+      "en": "Scroll of Spirit II",
+      "ko": "정신력의 두루마리 II",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 1712
+    },
+    {
+      "key": "item:2289",
+      "en": "Scroll of Strength II",
+      "ko": "힘의 두루마리 II",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 2289
+    },
+    {
+      "key": "item:2290",
+      "en": "Scroll of Intellect II",
+      "ko": "지능의 두루마리 II",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 2290
+    },
+    {
+      "key": "item:2454",
+      "en": "Elixir of Minor Strength",
+      "ko": "최하급 힘의 비약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 2454
+    },
+    {
+      "key": "item:2455",
+      "en": "Minor Mana Potion",
+      "ko": "최하급 마나 물약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 2455
+    },
+    {
+      "key": "item:2456",
+      "en": "Minor Rejuvenation Potion",
+      "ko": "최하급 회복 물약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 2456
+    },
+    {
+      "key": "item:2457",
+      "en": "Elixir of Minor Agility",
+      "ko": "최하급 민첩의 비약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 2457
+    },
+    {
+      "key": "item:2458",
+      "en": "Elixir of Minor Fortitude",
+      "ko": "최하급 인내의 비약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 2458
+    },
+    {
+      "key": "item:2680",
+      "en": "Spiced Wolf Meat",
+      "ko": "늑대 양념 구이",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 2680
+    },
+    {
+      "key": "item:2681",
+      "en": "Roasted Boar Meat",
+      "ko": "멧돼지 숯불구이",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 2681
+    },
+    {
+      "key": "item:2682",
+      "en": "Cooked Crab Claw",
+      "ko": "집게발 요리",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 2682
+    },
+    {
+      "key": "item:2683",
+      "en": "Crab Cake",
+      "ko": "게살 케이크",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 2683
+    },
+    {
+      "key": "item:2684",
+      "en": "Coyote Steak",
+      "ko": "코요테 스테이크",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 2684
+    },
+    {
+      "key": "item:2685",
+      "en": "Succulent Pork Ribs",
+      "ko": "육즙이 많은 돼지 갈비",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 2685
+    },
+    {
+      "key": "item:2687",
+      "en": "Dry Pork Ribs",
+      "ko": "말린 돼지 갈비",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 2687
+    },
+    {
+      "key": "item:2862",
+      "en": "Rough Sharpening Stone",
+      "ko": "조잡한 숫돌",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 2862
+    },
+    {
+      "key": "item:2863",
+      "en": "Coarse Sharpening Stone",
+      "ko": "일반 숫돌",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 2863
+    },
+    {
+      "key": "item:2871",
+      "en": "Heavy Sharpening Stone",
+      "ko": "단단한 숫돌",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 2871
+    },
+    {
+      "key": "item:2888",
+      "en": "Beer Basted Boar Ribs",
+      "ko": "맥주로 양념한 멧돼지 갈비",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 2888
+    },
+    {
+      "key": "item:2892",
+      "en": "Deadly Poison",
+      "ko": "맹독",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 2892
+    },
+    {
+      "key": "item:2893",
+      "en": "Deadly Poison II",
+      "ko": "맹독 II",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 2893
+    },
+    {
+      "key": "item:3012",
+      "en": "Scroll of Agility",
+      "ko": "민첩성의 두루마리",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 3012
+    },
+    {
+      "key": "item:3013",
+      "en": "Scroll of Protection",
+      "ko": "보호의 두루마리",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 3013
+    },
+    {
+      "key": "item:3087",
+      "en": "Mug of Shimmer Stout",
+      "ko": "쉼머 스타우트 맥주잔",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 3087
+    },
+    {
+      "key": "item:3220",
+      "en": "Blood Sausage",
+      "ko": "선지 소시지",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 3220
+    },
+    {
+      "key": "item:3239",
+      "en": "Rough Weightstone",
+      "ko": "가벼운 무게추",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 3239
+    },
+    {
+      "key": "item:3240",
+      "en": "Coarse Weightstone",
+      "ko": "일반 무게추",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 3240
+    },
+    {
+      "key": "item:3241",
+      "en": "Heavy Weightstone",
+      "ko": "무거운 무게추",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 3241
+    },
+    {
+      "key": "item:3382",
+      "en": "Minor Troll's Blood Elixir",
+      "ko": "최하급 트롤의 피 비약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 3382
+    },
+    {
+      "key": "item:3383",
+      "en": "Elixir of Wisdom",
+      "ko": "지혜의 비약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 3383
+    },
+    {
+      "key": "item:3384",
+      "en": "Minor Magic Resistance Potion",
+      "ko": "최하급 마법 저항 물약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 3384
+    },
+    {
+      "key": "item:3385",
+      "en": "Lesser Mana Potion",
+      "ko": "하급 마나 물약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 3385
+    },
+    {
+      "key": "item:3388",
+      "en": "Lesser Troll's Blood Elixir",
+      "ko": "하급 트롤의 피 비약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 3388
+    },
+    {
+      "key": "item:3389",
+      "en": "Elixir of Lesser Defense",
+      "ko": "하급 방어의 비약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 3389
+    },
+    {
+      "key": "item:3390",
+      "en": "Elixir of Lesser Agility",
+      "ko": "하급 민첩의 비약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 3390
+    },
+    {
+      "key": "item:3391",
+      "en": "Elixir of Ogre Strength",
+      "ko": "오우거 힘의 비약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 3391
+    },
+    {
+      "key": "item:3662",
+      "en": "Crocolisk Steak",
+      "ko": "악어 스테이크",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 3662
+    },
+    {
+      "key": "item:3663",
+      "en": "Murloc Fin Soup",
+      "ko": "멀록 지느러미 수프",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 3663
+    },
+    {
+      "key": "item:3664",
+      "en": "Crocolisk Gumbo",
+      "ko": "악어 검보 스튜",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 3664
+    },
+    {
+      "key": "item:3665",
+      "en": "Curiously Tasty Omelet",
+      "ko": "진기한 맛의 오믈렛",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 3665
+    },
+    {
+      "key": "item:3666",
+      "en": "Gooey Spider Cake",
+      "ko": "쫄깃쫄깃한 거미 케이크",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 3666
+    },
+    {
+      "key": "item:3726",
+      "en": "Big Bear Steak",
+      "ko": "큰 곰 스테이크",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 3726
+    },
+    {
+      "key": "item:3727",
+      "en": "Hot Lion Chops",
+      "ko": "매운 사자 고기",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 3727
+    },
+    {
+      "key": "item:3728",
+      "en": "Tasty Lion Steak",
+      "ko": "맛있는 사자 스테이크",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 3728
+    },
+    {
+      "key": "item:3729",
+      "en": "Soothing Turtle Bisque",
+      "ko": "독특한 거북이 비스크",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 3729
+    },
+    {
+      "key": "item:3824",
+      "en": "Shadow Oil",
+      "ko": "암흑 오일",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 3824
+    },
+    {
+      "key": "item:3825",
+      "en": "Elixir of Lesser Fortitude",
+      "ko": "하급 인내의 비약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 3825
+    },
+    {
+      "key": "item:3826",
+      "en": "Troll's Blood Elixir",
+      "ko": "트롤의 피 비약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 3826
+    },
+    {
+      "key": "item:3827",
+      "en": "Mana Potion",
+      "ko": "마나 물약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 3827
+    },
+    {
+      "key": "item:3829",
+      "en": "Frost Oil",
+      "ko": "냉기 오일",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 3829
+    },
+    {
+      "key": "item:3928",
+      "en": "Superior Healing Potion",
+      "ko": "최상급 치유 물약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 3928
+    },
+    {
+      "key": "item:4358",
+      "en": "Rough Dynamite",
+      "ko": "천연 다이너마이트",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 4358
+    },
+    {
+      "key": "item:4360",
+      "en": "Rough Copper Bomb",
+      "ko": "천연 구리 폭탄",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 4360
+    },
+    {
+      "key": "item:4365",
+      "en": "Coarse Dynamite",
+      "ko": "일반 다이너마이트",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 4365
+    },
+    {
+      "key": "item:4370",
+      "en": "Large Copper Bomb",
+      "ko": "대형 구리 폭탄",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 4370
+    },
+    {
+      "key": "item:4374",
+      "en": "Small Bronze Bomb",
+      "ko": "소형 청동 폭탄",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 4374
+    },
+    {
+      "key": "item:4376",
+      "en": "Flame Deflector",
+      "ko": "화염 반사장치",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 4376
+    },
+    {
+      "key": "item:4378",
+      "en": "Heavy Dynamite",
+      "ko": "강한 다이너마이트",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 4378
+    },
+    {
+      "key": "item:4380",
+      "en": "Big Bronze Bomb",
+      "ko": "대형 청동 폭탄",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 4380
+    },
+    {
+      "key": "item:4386",
+      "en": "Ice Deflector",
+      "ko": "냉기 반사장치",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 4386
+    },
+    {
+      "key": "item:4390",
+      "en": "Iron Grenade",
+      "ko": "철제 수류탄",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 4390
+    },
+    {
+      "key": "item:4394",
+      "en": "Big Iron Bomb",
+      "ko": "대형 철제 폭탄",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 4394
+    },
+    {
+      "key": "item:4403",
+      "en": "Portable Bronze Mortar",
+      "ko": "휴대용 청동 박격포",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 4403
+    },
+    {
+      "key": "item:4419",
+      "en": "Scroll of Intellect III",
+      "ko": "지능의 두루마리 III",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 4419
+    },
+    {
+      "key": "item:4421",
+      "en": "Scroll of Protection III",
+      "ko": "보호의 두루마리 III",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 4421
+    },
+    {
+      "key": "item:4422",
+      "en": "Scroll of Stamina III",
+      "ko": "체력의 두루마리 III",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 4422
+    },
+    {
+      "key": "item:4424",
+      "en": "Scroll of Spirit III",
+      "ko": "정신력의 두루마리 III",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 4424
+    },
+    {
+      "key": "item:4425",
+      "en": "Scroll of Agility III",
+      "ko": "민첩성의 두루마리 III",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 4425
+    },
+    {
+      "key": "item:4426",
+      "en": "Scroll of Strength III",
+      "ko": "힘의 두루마리 III",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 4426
+    },
+    {
+      "key": "item:4457",
+      "en": "Barbecued Buzzard Wing",
+      "ko": "대머리수리 날개 구이",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 4457
+    },
+    {
+      "key": "item:4546",
+      "en": "Call of the Raptor",
+      "ko": "랩터의 뿔나팔",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 4546
+    },
+    {
+      "key": "item:4592",
+      "en": "Longjaw Mud Snapper",
+      "ko": "긴주둥이진흙퉁돔 구이",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 4592
+    },
+    {
+      "key": "item:4598",
+      "en": "Goblin Fishing Pole",
+      "ko": "고블린 낚시도구",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 4598
+    },
+    {
+      "key": "item:4623",
+      "en": "Lesser Stoneshield Potion",
+      "ko": "하급 돌방패 물약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 4623
+    },
+    {
+      "key": "item:4945",
+      "en": "Faintly Glowing Skull",
+      "ko": "희미하게 빛나는 해골",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 4945
+    },
+    {
+      "key": "item:4952",
+      "en": "Stormstout",
+      "ko": "스톰스타우트 맥주",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 4952
+    },
+    {
+      "key": "item:5013",
+      "en": "Fertile Bulb",
+      "ko": "결실의 줄기",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 5013
+    },
+    {
+      "key": "item:5095",
+      "en": "Rainbow Fin Albacore",
+      "ko": "무지개날개다랑어 구이",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 5095
+    },
+    {
+      "key": "item:5206",
+      "en": "Bogling Root",
+      "ko": "늪괴물 뿌리",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 5206
+    },
+    {
+      "key": "item:5342",
+      "en": "Raptor Punch",
+      "ko": "랩터 펀치",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 5342
+    },
+    {
+      "key": "item:5472",
+      "en": "Kaldorei Spider Kabob",
+      "ko": "칼도레이 거미 케밥",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 5472
+    },
+    {
+      "key": "item:5474",
+      "en": "Roasted Kodo Meat",
+      "ko": "코도 숯불구이",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 5474
+    },
+    {
+      "key": "item:5477",
+      "en": "Strider Stew",
+      "ko": "타조 스튜",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 5477
+    },
+    {
+      "key": "item:5479",
+      "en": "Crispy Lizard Tail",
+      "ko": "바삭바삭한 도마뱀 꼬리",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 5479
+    },
+    {
+      "key": "item:5480",
+      "en": "Lean Venison",
+      "ko": "사슴 살코기 구이",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 5480
+    },
+    {
+      "key": "item:5509",
+      "en": "Healthstone",
+      "ko": "생명석",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 5509
+    },
+    {
+      "key": "item:5510",
+      "en": "Greater Healthstone",
+      "ko": "상급 생명석",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 5510
+    },
+    {
+      "key": "item:5511",
+      "en": "Lesser Healthstone",
+      "ko": "하급 생명석",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 5511
+    },
+    {
+      "key": "item:5512",
+      "en": "Minor Healthstone",
+      "ko": "최하급 생명석",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 5512
+    },
+    {
+      "key": "item:5513",
+      "en": "Mana Jade",
+      "ko": "마나 비취",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 5513
+    },
+    {
+      "key": "item:5522",
+      "en": "Spellstone",
+      "ko": "주문석",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 5522
+    },
+    {
+      "key": "item:5525",
+      "en": "Boiled Clams",
+      "ko": "삶은 조개",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 5525
+    },
+    {
+      "key": "item:5526",
+      "en": "Clam Chowder",
+      "ko": "조개 수프",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 5526
+    },
+    {
+      "key": "item:5527",
+      "en": "Goblin Deviled Clams",
+      "ko": "고블린식 매운 조개 요리",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 5527
+    },
+    {
+      "key": "item:5631",
+      "en": "Rage Potion",
+      "ko": "분노의 물약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 5631
+    },
+    {
+      "key": "item:5633",
+      "en": "Great Rage Potion",
+      "ko": "상급 분노의 물약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 5633
+    },
+    {
+      "key": "item:5654",
+      "en": "Instant Toxin",
+      "ko": "순간 효과 독소",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 5654
+    },
+    {
+      "key": "item:5997",
+      "en": "Elixir of Minor Defense",
+      "ko": "최하급 방어의 비약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 5997
+    },
+    {
+      "key": "item:6038",
+      "en": "Giant Clam Scorcho",
+      "ko": "대합 구이",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 6038
+    },
+    {
+      "key": "item:6048",
+      "en": "Shadow Protection Potion",
+      "ko": "암흑 보호 물약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 6048
+    },
+    {
+      "key": "item:6049",
+      "en": "Fire Protection Potion",
+      "ko": "화염 보호 물약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 6049
+    },
+    {
+      "key": "item:6050",
+      "en": "Frost Protection Potion",
+      "ko": "냉기 보호 물약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 6050
+    },
+    {
+      "key": "item:6051",
+      "en": "Holy Protection Potion",
+      "ko": "신성 보호 물약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 6051
+    },
+    {
+      "key": "item:6052",
+      "en": "Nature Protection Potion",
+      "ko": "자연 보호 물약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 6052
+    },
+    {
+      "key": "item:6149",
+      "en": "Greater Mana Potion",
+      "ko": "상급 마나 물약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 6149
+    },
+    {
+      "key": "item:6290",
+      "en": "Brilliant Smallfish",
+      "ko": "비단잉어 구이",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 6290
+    },
+    {
+      "key": "item:6373",
+      "en": "Elixir of Fire Power",
+      "ko": "화염 강화의 비약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 6373
+    },
+    {
+      "key": "item:6662",
+      "en": "Elixir of Giant Growth",
+      "ko": "성장의 비약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 6662
+    },
+    {
+      "key": "item:6714",
+      "en": "Ez-Thro Dynamite",
+      "ko": "초보자용 다이너마이트",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 6714
+    },
+    {
+      "key": "item:6887",
+      "en": "Spotted Yellowtail",
+      "ko": "점박이놀래기 구이",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 6887
+    },
+    {
+      "key": "item:6888",
+      "en": "Herb Baked Egg",
+      "ko": "알 약초구이",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 6888
+    },
+    {
+      "key": "item:6890",
+      "en": "Smoked Bear Meat",
+      "ko": "곰고기 숯불구이",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 6890
+    },
+    {
+      "key": "item:6947",
+      "en": "Instant Poison",
+      "ko": "순간 효과 독",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 6947
+    },
+    {
+      "key": "item:6949",
+      "en": "Instant Poison II",
+      "ko": "순간 효과 독 II",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 6949
+    },
+    {
+      "key": "item:6950",
+      "en": "Instant Poison III",
+      "ko": "순간 효과 독 III",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 6950
+    },
+    {
+      "key": "item:7676",
+      "en": "Thistle Tea",
+      "ko": "엉겅퀴 차",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 7676
+    },
+    {
+      "key": "item:7806",
+      "en": "Lollipop",
+      "ko": "막대사탕",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 7806
+    },
+    {
+      "key": "item:7807",
+      "en": "Candy Bar",
+      "ko": "캔디바",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 7807
+    },
+    {
+      "key": "item:7808",
+      "en": "Chocolate Square",
+      "ko": "초콜릿",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 7808
+    },
+    {
+      "key": "item:7964",
+      "en": "Solid Sharpening Stone",
+      "ko": "견고한 숫돌",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 7964
+    },
+    {
+      "key": "item:7965",
+      "en": "Solid Weightstone",
+      "ko": "견고한 무게추",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 7965
+    },
+    {
+      "key": "item:8007",
+      "en": "Mana Citrine",
+      "ko": "마나 황수정",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 8007
+    },
+    {
+      "key": "item:8008",
+      "en": "Mana Ruby",
+      "ko": "마나 루비",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 8008
+    },
+    {
+      "key": "item:8364",
+      "en": "Mithril Head Trout",
+      "ko": "미스릴송어 구이",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 8364
+    },
+    {
+      "key": "item:8410",
+      "en": "R.O.I.D.S.",
+      "ko": "근육 촉진제",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 8410
+    },
+    {
+      "key": "item:8411",
+      "en": "Lung Juice Cocktail",
+      "ko": "허파즙 칵테일",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 8411
+    },
+    {
+      "key": "item:8412",
+      "en": "Ground Scorpok Assay",
+      "ko": "스콜포크 가루약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 8412
+    },
+    {
+      "key": "item:8423",
+      "en": "Cerebral Cortex Compound",
+      "ko": "대뇌 피질 혼합물",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 8423
+    },
+    {
+      "key": "item:8424",
+      "en": "Gizzard Gum",
+      "ko": "모래주머니 껌",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 8424
+    },
+    {
+      "key": "item:8926",
+      "en": "Instant Poison IV",
+      "ko": "순간 효과 독 IV",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 8926
+    },
+    {
+      "key": "item:8927",
+      "en": "Instant Poison V",
+      "ko": "순간 효과 독 V",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 8927
+    },
+    {
+      "key": "item:8928",
+      "en": "Instant Poison VI",
+      "ko": "순간 효과 독 VI",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 8928
+    },
+    {
+      "key": "item:8949",
+      "en": "Elixir of Agility",
+      "ko": "민첩의 비약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 8949
+    },
+    {
+      "key": "item:8951",
+      "en": "Elixir of Defense",
+      "ko": "방어의 비약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 8951
+    },
+    {
+      "key": "item:8984",
+      "en": "Deadly Poison III",
+      "ko": "맹독 III",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 8984
+    },
+    {
+      "key": "item:8985",
+      "en": "Deadly Poison IV",
+      "ko": "맹독 IV",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 8985
+    },
+    {
+      "key": "item:9036",
+      "en": "Magic Resistance Potion",
+      "ko": "마법 저항 물약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 9036
+    },
+    {
+      "key": "item:9088",
+      "en": "Gift of Arthas",
+      "ko": "아서스의 선물",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 9088
+    },
+    {
+      "key": "item:9144",
+      "en": "Wildvine Potion",
+      "ko": "야생덩굴 물약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 9144
+    },
+    {
+      "key": "item:9155",
+      "en": "Arcane Elixir",
+      "ko": "신비의 비약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 9155
+    },
+    {
+      "key": "item:9179",
+      "en": "Elixir of Greater Intellect",
+      "ko": "상급 지능의 비약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 9179
+    },
+    {
+      "key": "item:9187",
+      "en": "Elixir of Greater Agility",
+      "ko": "상급 민첩의 비약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 9187
+    },
+    {
+      "key": "item:9206",
+      "en": "Elixir of Greater Strength",
+      "ko": "상급 힘의 비약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 9206
+    },
+    {
+      "key": "item:9224",
+      "en": "Potion of Demon Slaying",
+      "ko": "악마 사냥의 물약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 9224
+    },
+    {
+      "key": "item:9264",
+      "en": "Elixir of Shadow Power",
+      "ko": "암흑 강화의 비약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 9264
+    },
+    {
+      "key": "item:9421",
+      "en": "Major Healthstone",
+      "ko": "최상급 생명석",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 9421
+    },
+    {
+      "key": "item:10305",
+      "en": "Scroll of Protection IV",
+      "ko": "보호의 두루마리 IV",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 10305
+    },
+    {
+      "key": "item:10306",
+      "en": "Scroll of Spirit IV",
+      "ko": "정신력의 두루마리 IV",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 10306
+    },
+    {
+      "key": "item:10307",
+      "en": "Scroll of Stamina IV",
+      "ko": "체력의 두루마리 IV",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 10307
+    },
+    {
+      "key": "item:10308",
+      "en": "Scroll of Intellect IV",
+      "ko": "지능의 두루마리 IV",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 10308
+    },
+    {
+      "key": "item:10309",
+      "en": "Scroll of Agility IV",
+      "ko": "민첩성의 두루마리 IV",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 10309
+    },
+    {
+      "key": "item:10310",
+      "en": "Scroll of Strength IV",
+      "ko": "힘의 두루마리 IV",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 10310
+    },
+    {
+      "key": "item:10507",
+      "en": "Solid Dynamite",
+      "ko": "조밀한 다이너마이트",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 10507
+    },
+    {
+      "key": "item:10514",
+      "en": "Mithril Frag Bomb",
+      "ko": "미스릴 파편 폭탄",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 10514
+    },
+    {
+      "key": "item:10562",
+      "en": "Hi-Explosive Bomb",
+      "ko": "고폭탄",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 10562
+    },
+    {
+      "key": "item:10586",
+      "en": "The Big One",
+      "ko": "왕폭탄",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 10586
+    },
+    {
+      "key": "item:10646",
+      "en": "Goblin Sapper Charge",
+      "ko": "고블린 공병 폭탄",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 10646
+    },
+    {
+      "key": "item:10830",
+      "en": "M73 Frag Grenade",
+      "ko": "M73 수류탄",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 10830
+    },
+    {
+      "key": "item:11566",
+      "en": "Crystal Charge",
+      "ko": "발화의 수정",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 11566
+    },
+    {
+      "key": "item:11584",
+      "en": "Cactus Apple Surprise",
+      "ko": "선인장 사과 별미",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 11584
+    },
+    {
+      "key": "item:11950",
+      "en": "Windblossom Berries",
+      "ko": "바람꽃 열매",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 11950
+    },
+    {
+      "key": "item:11951",
+      "en": "Whipper Root Tuber",
+      "ko": "채찍뿌리 줄기",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 11951
+    },
+    {
+      "key": "item:11952",
+      "en": "Night Dragon's Breath",
+      "ko": "어둠용의 숨결",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 11952
+    },
+    {
+      "key": "item:12209",
+      "en": "Lean Wolf Steak",
+      "ko": "늑대 살코기 스테이크",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 12209
+    },
+    {
+      "key": "item:12210",
+      "en": "Roast Raptor",
+      "ko": "랩터 숯불구이",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 12210
+    },
+    {
+      "key": "item:12212",
+      "en": "Jungle Stew",
+      "ko": "밀림 스튜",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 12212
+    },
+    {
+      "key": "item:12213",
+      "en": "Carrion Surprise",
+      "ko": "고기말이 별미",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 12213
+    },
+    {
+      "key": "item:12214",
+      "en": "Mystery Stew",
+      "ko": "신비의 스튜",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 12214
+    },
+    {
+      "key": "item:12215",
+      "en": "Heavy Kodo Stew",
+      "ko": "코도 고기 스튜",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 12215
+    },
+    {
+      "key": "item:12216",
+      "en": "Spiced Chili Crab",
+      "ko": "매콤한 칠리 게요리",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 12216
+    },
+    {
+      "key": "item:12217",
+      "en": "Dragonbreath Chili",
+      "ko": "용숨결 칠리",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 12217
+    },
+    {
+      "key": "item:12218",
+      "en": "Monster Omelet",
+      "ko": "괴물 오믈렛",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 12218
+    },
+    {
+      "key": "item:12224",
+      "en": "Crispy Bat Wing",
+      "ko": "바삭바삭한 박쥐 날개",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 12224
+    },
+    {
+      "key": "item:12404",
+      "en": "Dense Sharpening Stone",
+      "ko": "강도 높은 숫돌",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 12404
+    },
+    {
+      "key": "item:12451",
+      "en": "Juju Power",
+      "ko": "마력의 부적",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 12451
+    },
+    {
+      "key": "item:12460",
+      "en": "Juju Might",
+      "ko": "힘의 부적",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 12460
+    },
+    {
+      "key": "item:12643",
+      "en": "Dense Weightstone",
+      "ko": "강도 높은 무게추",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 12643
+    },
+    {
+      "key": "item:12662",
+      "en": "Demonic Rune",
+      "ko": "악마의 룬",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 12662
+    },
+    {
+      "key": "item:12820",
+      "en": "Winterfall Firewater",
+      "ko": "눈사태일족 화주",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 12820
+    },
+    {
+      "key": "item:13180",
+      "en": "Stratholme Holy Water",
+      "ko": "스트라솔름 성수",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 13180
+    },
+    {
+      "key": "item:13442",
+      "en": "Mighty Rage Potion",
+      "ko": "강력한 분노의 물약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 13442
+    },
+    {
+      "key": "item:13443",
+      "en": "Superior Mana Potion",
+      "ko": "최상급 마나 물약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 13443
+    },
+    {
+      "key": "item:13444",
+      "en": "Major Mana Potion",
+      "ko": "일급 마나 물약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 13444
+    },
+    {
+      "key": "item:13445",
+      "en": "Elixir of Greater Defense",
+      "ko": "상급 방어의 비약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 13445
+    },
+    {
+      "key": "item:13446",
+      "en": "Major Healing Potion",
+      "ko": "일급 치유 물약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 13446
+    },
+    {
+      "key": "item:13447",
+      "en": "Elixir of the Sages",
+      "ko": "현인의 비약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 13447
+    },
+    {
+      "key": "item:13452",
+      "en": "Elixir of the Mongoose",
+      "ko": "살쾡이의 비약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 13452
+    },
+    {
+      "key": "item:13453",
+      "en": "Elixir of Brute Force",
+      "ko": "야수 힘의 비약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 13453
+    },
+    {
+      "key": "item:13454",
+      "en": "Greater Arcane Elixir",
+      "ko": "상급 신비의 비약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 13454
+    },
+    {
+      "key": "item:13455",
+      "en": "Greater Stoneshield Potion",
+      "ko": "상급 돌방패 물약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 13455
+    },
+    {
+      "key": "item:13456",
+      "en": "Greater Frost Protection Potion",
+      "ko": "상급 냉기 보호 물약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 13456
+    },
+    {
+      "key": "item:13457",
+      "en": "Greater Fire Protection Potion",
+      "ko": "상급 화염 보호 물약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 13457
+    },
+    {
+      "key": "item:13458",
+      "en": "Greater Nature Protection Potion",
+      "ko": "상급 자연 보호 물약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 13458
+    },
+    {
+      "key": "item:13459",
+      "en": "Greater Shadow Protection Potion",
+      "ko": "상급 암흑 보호 물약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 13459
+    },
+    {
+      "key": "item:13460",
+      "en": "Greater Holy Protection Potion",
+      "ko": "상급 신성 보호 물약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 13460
+    },
+    {
+      "key": "item:13461",
+      "en": "Greater Arcane Protection Potion",
+      "ko": "상급 비전 보호 물약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 13461
+    },
+    {
+      "key": "item:13510",
+      "en": "Flask of the Titans",
+      "ko": "티탄의 영약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 13510
+    },
+    {
+      "key": "item:13511",
+      "en": "Flask of Distilled Wisdom",
+      "ko": "순수한 지혜의 영약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 13511
+    },
+    {
+      "key": "item:13512",
+      "en": "Flask of Supreme Power",
+      "ko": "강력한 마력의 영약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 13512
+    },
+    {
+      "key": "item:13513",
+      "en": "Flask of Chromatic Resistance",
+      "ko": "마력 저항의 영약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 13513
+    },
+    {
+      "key": "item:13602",
+      "en": "Greater Spellstone",
+      "ko": "상급 주문석",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 13602
+    },
+    {
+      "key": "item:13603",
+      "en": "Major Spellstone",
+      "ko": "최상급 주문석",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 13603
+    },
+    {
+      "key": "item:13699",
+      "en": "Firestone",
+      "ko": "화염석",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 13699
+    },
+    {
+      "key": "item:13700",
+      "en": "Greater Firestone",
+      "ko": "상급 화염석",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 13700
+    },
+    {
+      "key": "item:13701",
+      "en": "Major Firestone",
+      "ko": "최상급 화염석",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 13701
+    },
+    {
+      "key": "item:13810",
+      "en": "Blessed Sunfruit",
+      "ko": "축복받은 해과일",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 13810
+    },
+    {
+      "key": "item:13813",
+      "en": "Blessed Sunfruit Juice",
+      "ko": "축복받은 해과일 주스",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 13813
+    },
+    {
+      "key": "item:13851",
+      "en": "Hot Wolf Ribs",
+      "ko": "늑대 양념 갈비",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 13851
+    },
+    {
+      "key": "item:13927",
+      "en": "Cooked Glossy Mightfish",
+      "ko": "빛깔좋은 망둥어 요리",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 13927
+    },
+    {
+      "key": "item:13928",
+      "en": "Grilled Squid",
+      "ko": "오징어 구이",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 13928
+    },
+    {
+      "key": "item:13929",
+      "en": "Hot Smoked Bass",
+      "ko": "농어 훈제",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 13929
+    },
+    {
+      "key": "item:13931",
+      "en": "Nightfin Soup",
+      "ko": "밤비늘퉁돔 수프",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 13931
+    },
+    {
+      "key": "item:13932",
+      "en": "Poached Sunscale Salmon",
+      "ko": "삶은 해비늘연어",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 13932
+    },
+    {
+      "key": "item:13933",
+      "en": "Lobster Stew",
+      "ko": "바닷가재 스튜",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 13933
+    },
+    {
+      "key": "item:13934",
+      "en": "Mightfish Steak",
+      "ko": "망둥어 스테이크",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 13934
+    },
+    {
+      "key": "item:13935",
+      "en": "Baked Salmon",
+      "ko": "훈제 연어",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 13935
+    },
+    {
+      "key": "item:14894",
+      "en": "Lily Root",
+      "ko": "백합 뿌리",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 14894
+    },
+    {
+      "key": "item:15723",
+      "en": "Tea with Sugar",
+      "ko": "감미로운 차",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 15723
+    },
+    {
+      "key": "item:15993",
+      "en": "Thorium Grenade",
+      "ko": "토륨 수류탄",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 15993
+    },
+    {
+      "key": "item:16005",
+      "en": "Dark Iron Bomb",
+      "ko": "검은무쇠 폭탄",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 16005
+    },
+    {
+      "key": "item:16766",
+      "en": "Undermine Clam Chowder",
+      "ko": "언더마인 조개 수프",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 16766
+    },
+    {
+      "key": "item:16971",
+      "en": "Clamlette Surprise",
+      "ko": "조개 별미",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 16971
+    },
+    {
+      "key": "item:17048",
+      "en": "Rumsey Rum",
+      "ko": "럼지 럼주",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 17048
+    },
+    {
+      "key": "item:17197",
+      "en": "Gingerbread Cookie",
+      "ko": "생강 과자빵",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 17197
+    },
+    {
+      "key": "item:17198",
+      "en": "Egg Nog",
+      "ko": "에그노그",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 17198
+    },
+    {
+      "key": "item:17222",
+      "en": "Spider Sausage",
+      "ko": "거미 소시지",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 17222
+    },
+    {
+      "key": "item:17348",
+      "en": "Major Healing Draught",
+      "ko": "일급 치유 비약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 17348
+    },
+    {
+      "key": "item:17349",
+      "en": "Superior Healing Draught",
+      "ko": "최상급 치유 비약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 17349
+    },
+    {
+      "key": "item:17351",
+      "en": "Major Mana Draught",
+      "ko": "일급 마나 비약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 17351
+    },
+    {
+      "key": "item:17352",
+      "en": "Superior Mana Draught",
+      "ko": "최상급 마나 비약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 17352
+    },
+    {
+      "key": "item:17708",
+      "en": "Elixir of Frost Power",
+      "ko": "냉기 강화의 비약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 17708
+    },
+    {
+      "key": "item:17747",
+      "en": "Razorlash Root",
+      "ko": "칼날채찍 뿌리",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 17747
+    },
+    {
+      "key": "item:18045",
+      "en": "Tender Wolf Steak",
+      "ko": "연한 늑대 스테이크",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 18045
+    },
+    {
+      "key": "item:18253",
+      "en": "Major Rejuvenation Potion",
+      "ko": "일급 회복 물약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 18253
+    },
+    {
+      "key": "item:18254",
+      "en": "Runn Tum Tuber Surprise",
+      "ko": "룬툼 줄기 별미",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 18254
+    },
+    {
+      "key": "item:18262",
+      "en": "Elemental Sharpening Stone",
+      "ko": "원소 숫돌",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 18262
+    },
+    {
+      "key": "item:18269",
+      "en": "Gordok Green Grog",
+      "ko": "고르독 그린그로그주",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 18269
+    },
+    {
+      "key": "item:18284",
+      "en": "Kreeg's Stout Beatdown",
+      "ko": "크리그의 스타우트 맥주",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 18284
+    },
+    {
+      "key": "item:18588",
+      "en": "Ez-Thro Dynamite II",
+      "ko": "초보자용 다이너마이트 II",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 18588
+    },
+    {
+      "key": "item:18641",
+      "en": "Dense Dynamite",
+      "ko": "강도 높은 다이너마이트",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 18641
+    },
+    {
+      "key": "item:18839",
+      "en": "Combat Healing Potion",
+      "ko": "전투 치유 물약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 18839
+    },
+    {
+      "key": "item:18841",
+      "en": "Combat Mana Potion",
+      "ko": "전투 마나 물약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 18841
+    },
+    {
+      "key": "item:19004",
+      "en": "Minor Healthstone",
+      "ko": "최하급 생명석",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 19004
+    },
+    {
+      "key": "item:19005",
+      "en": "Minor Healthstone",
+      "ko": "최하급 생명석",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 19005
+    },
+    {
+      "key": "item:19006",
+      "en": "Lesser Healthstone",
+      "ko": "하급 생명석",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 19006
+    },
+    {
+      "key": "item:19007",
+      "en": "Lesser Healthstone",
+      "ko": "하급 생명석",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 19007
+    },
+    {
+      "key": "item:19008",
+      "en": "Healthstone",
+      "ko": "생명석",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 19008
+    },
+    {
+      "key": "item:19009",
+      "en": "Healthstone",
+      "ko": "생명석",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 19009
+    },
+    {
+      "key": "item:19010",
+      "en": "Greater Healthstone",
+      "ko": "상급 생명석",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 19010
+    },
+    {
+      "key": "item:19011",
+      "en": "Greater Healthstone",
+      "ko": "상급 생명석",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 19011
+    },
+    {
+      "key": "item:19012",
+      "en": "Major Healthstone",
+      "ko": "최상급 생명석",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 19012
+    },
+    {
+      "key": "item:19013",
+      "en": "Major Healthstone",
+      "ko": "최상급 생명석",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 19013
+    },
+    {
+      "key": "item:19318",
+      "en": "Bottled Alterac Spring Water",
+      "ko": "알터랙 샘물",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 19318
+    },
+    {
+      "key": "item:20004",
+      "en": "Major Troll's Blood Elixir",
+      "ko": "일급 트롤의 피 비약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 20004
+    },
+    {
+      "key": "item:20007",
+      "en": "Mageblood Elixir",
+      "ko": "마법사의 피 비약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 20007
+    },
+    {
+      "key": "item:20074",
+      "en": "Heavy Crocolisk Stew",
+      "ko": "푸짐한 악어 스튜",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 20074
+    },
+    {
+      "key": "item:20079",
+      "en": "Spirit of Zanza",
+      "ko": "잔자의 기백",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 20079
+    },
+    {
+      "key": "item:20452",
+      "en": "Smoked Desert Dumplings",
+      "ko": "훈제 사막 경단",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 20452
+    },
+    {
+      "key": "item:20709",
+      "en": "Rumsey Rum Light",
+      "ko": "순한 럼지 럼주",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 20709
+    },
+    {
+      "key": "item:20744",
+      "en": "Minor Wizard Oil",
+      "ko": "최하급 마술사 오일",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 20744
+    },
+    {
+      "key": "item:20745",
+      "en": "Minor Mana Oil",
+      "ko": "최하급 마나 오일",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 20745
+    },
+    {
+      "key": "item:20746",
+      "en": "Lesser Wizard Oil",
+      "ko": "하급 마술사 오일",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 20746
+    },
+    {
+      "key": "item:20747",
+      "en": "Lesser Mana Oil",
+      "ko": "하급 마나 오일",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 20747
+    },
+    {
+      "key": "item:20748",
+      "en": "Brilliant Mana Oil",
+      "ko": "반짝이는 마나 오일",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 20748
+    },
+    {
+      "key": "item:20749",
+      "en": "Brilliant Wizard Oil",
+      "ko": "반짝이는 마술사 오일",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 20749
+    },
+    {
+      "key": "item:20750",
+      "en": "Wizard Oil",
+      "ko": "마술사 오일",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 20750
+    },
+    {
+      "key": "item:20844",
+      "en": "Deadly Poison V",
+      "ko": "맹독 V",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 20844
+    },
+    {
+      "key": "item:21023",
+      "en": "Dirge's Kickin' Chimaerok Chops",
+      "ko": "더지의 기똥찬 키메로크 찹스테이크",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 21023
+    },
+    {
+      "key": "item:21072",
+      "en": "Smoked Sagefish",
+      "ko": "훈제 총명어",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 21072
+    },
+    {
+      "key": "item:21114",
+      "en": "Rumsey Rum Dark",
+      "ko": "진한 럼지 럼주",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 21114
+    },
+    {
+      "key": "item:21151",
+      "en": "Rumsey Rum Black Label",
+      "ko": "럼지 럼주 블랙 라벨",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 21151
+    },
+    {
+      "key": "item:21217",
+      "en": "Sagefish Delight",
+      "ko": "총명어 별미",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 21217
+    },
+    {
+      "key": "item:21546",
+      "en": "Elixir of Holy Power",
+      "ko": "신성 강화의 비약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 21546
+    },
+    {
+      "key": "item:22151",
+      "en": "Anthion's Holy Water",
+      "ko": "안시온의 성수",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 22151
+    },
+    {
+      "key": "item:22192",
+      "en": "Bloodkelp Elixir of Dodging",
+      "ko": "붉은물풀 회피의 비약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 22192
+    },
+    {
+      "key": "item:22193",
+      "en": "Bloodkelp Elixir of Resistance",
+      "ko": "붉은물풀 저항의 비약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 22193
+    },
+    {
+      "key": "item:22236",
+      "en": "Buttermilk Delight",
+      "ko": "천사의 유혹",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 22236
+    },
+    {
+      "key": "item:22237",
+      "en": "Dark Desire",
+      "ko": "광란의 욕망",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 22237
+    },
+    {
+      "key": "item:22238",
+      "en": "Very Berry Cream",
+      "ko": "진한 산딸기 크림",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 22238
+    },
+    {
+      "key": "item:22239",
+      "en": "Sweet Surprise",
+      "ko": "달콤한 속삭임",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 22239
+    },
+    {
+      "key": "item:23194",
+      "en": "Lesser Mark of the Dawn",
+      "ko": "하급 여명회 징표",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 23194
+    },
+    {
+      "key": "item:23195",
+      "en": "Mark of the Dawn",
+      "ko": "여명회 징표",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 23195
+    },
+    {
+      "key": "item:23196",
+      "en": "Greater Mark of the Dawn",
+      "ko": "상급 여명회 징표",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 23196
+    },
+    {
+      "key": "item:23211",
+      "en": "Toasted Smorc",
+      "ko": "불에 구운 스모크",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 23211
+    },
+    {
+      "key": "item:23326",
+      "en": "Midsummer Sausage",
+      "ko": "한여름 소시지",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 23326
+    },
+    {
+      "key": "item:23327",
+      "en": "Fire-toasted Bun",
+      "ko": "불에 구운 빵",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 23327
+    },
+    {
+      "key": "item:23435",
+      "en": "Elderberry Pie",
+      "ko": "엘더베리 파이",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 23435
+    },
+    {
+      "key": "item:215168",
+      "en": "Ez-Thro Radiation Bomb",
+      "ko": "초보자용 방사능 폭탄",
+      "category": "consumable",
+      "method": "Wowhead Forever",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/215168?locale=1"
+    },
+    {
+      "key": "item:246948",
+      "en": "Distilled Firewater",
+      "ko": "증류된 화주",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 246948
+    },
+    {
+      "key": "item:247754",
+      "en": "Minor Arcane Elixir",
+      "ko": "최하급 신비의 비약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 247754
+    },
+    {
+      "key": "item:247755",
+      "en": "Elixir of Minor Force",
+      "ko": "최하급 완력의 비약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 247755
+    },
+    {
+      "key": "item:249865",
+      "en": "Peace Tea",
+      "ko": "평화의 차",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 249865
+    },
+    {
+      "key": "item:249866",
+      "en": "Royal Tea",
+      "ko": "왕실 차",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 249866
+    },
+    {
+      "key": "item:249867",
+      "en": "Root Tea",
+      "ko": "뿌리 차",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 249867
+    },
+    {
+      "key": "item:249868",
+      "en": "Triage Tea",
+      "ko": "구호의 차",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 249868
+    },
+    {
+      "key": "item:249869",
+      "en": "Sunny Tea",
+      "ko": "햇살 차",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 249869
+    },
+    {
+      "key": "item:249870",
+      "en": "Sage's Tea",
+      "ko": "현자의 차",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 249870
+    },
+    {
+      "key": "item:249871",
+      "en": "Venomous Smoothie",
+      "ko": "맹독 스무디",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 249871
+    },
+    {
+      "key": "item:249872",
+      "en": "Slimy Smoothie",
+      "ko": "끈적한 스무디",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 249872
+    },
+    {
+      "key": "item:249873",
+      "en": "Mrrggl Smrrthle",
+      "ko": "므르그옳 스므디",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 249873
+    },
+    {
+      "key": "item:249874",
+      "en": "Calcified Smoothie",
+      "ko": "석회질 스무디",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 249874
+    },
+    {
+      "key": "item:249875",
+      "en": "Spicy Smoothie",
+      "ko": "매운 스무디",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 249875
+    },
+    {
+      "key": "item:249876",
+      "en": "Wicked Smoothie",
+      "ko": "사악한 스무디",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 249876
+    },
+    {
+      "key": "item:250065",
+      "en": "Savory Stag Sliders",
+      "ko": "맛 좋은 수사슴 슬라이더",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 250065
+    },
+    {
+      "key": "item:250066",
+      "en": "Soaring Pamplona",
+      "ko": "치솟는 팜플로나",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 250066
+    },
+    {
+      "key": "item:250067",
+      "en": "Bat Hachee",
+      "ko": "박쥐 아셰",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 250067
+    },
+    {
+      "key": "item:250068",
+      "en": "Savory Turtle Stew",
+      "ko": "맛 좋은 거북이 스튜",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 250068
+    },
+    {
+      "key": "item:250069",
+      "en": "Flank au Poivre",
+      "ko": "후추 양념 옆구리살",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 250069
+    },
+    {
+      "key": "item:250070",
+      "en": "Bear Bruscitti",
+      "ko": "곰 브루스케타",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 250070
+    },
+    {
+      "key": "item:250071",
+      "en": "Steaming Stag Steak",
+      "ko": "김이 피어오르는 수사슴 스테이크",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 250071
+    },
+    {
+      "key": "item:250072",
+      "en": "Swiftstrike Steak",
+      "ko": "신속 타격 스테이크",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 250072
+    },
+    {
+      "key": "item:250073",
+      "en": "Raging Raptor Ribs",
+      "ko": "성난 랩터 갈비",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 250073
+    },
+    {
+      "key": "item:250074",
+      "en": "Bear Brisket",
+      "ko": "곰 브리스켓",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 250074
+    },
+    {
+      "key": "item:250075",
+      "en": "Prehistoric Pulled Raptor",
+      "ko": "태고의 랩터 고기찜",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 250075
+    },
+    {
+      "key": "item:250076",
+      "en": "Raptor Rouladen",
+      "ko": "랩터 고기말이",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 250076
+    },
+    {
+      "key": "item:250077",
+      "en": "Twice-Spiced Raptor Slice",
+      "ko": "두 번 양념한 랩터 조각",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 250077
+    },
+    {
+      "key": "item:250078",
+      "en": "Giant Scrambled Eggs",
+      "ko": "거대한 스크램블드 에그",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 250078
+    },
+    {
+      "key": "item:250079",
+      "en": "Tasty Raptor Bites",
+      "ko": "맛있는 랩터 한입요리",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 250079
+    },
+    {
+      "key": "item:250080",
+      "en": "Breakfast Omelette",
+      "ko": "아침 오믈렛",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 250080
+    },
+    {
+      "key": "item:250081",
+      "en": "Clam Linguine",
+      "ko": "조개 링귀니",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 250081
+    },
+    {
+      "key": "item:250328",
+      "en": "Elixir of Cunning",
+      "ko": "교활의 비약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 250328
+    },
+    {
+      "key": "item:250329",
+      "en": "Elixir of the Phalanx",
+      "ko": "결사단원의 비약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 250329
+    },
+    {
+      "key": "item:250330",
+      "en": "Minor Cleric's Elixir",
+      "ko": "최하급 성직자의 비약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 250330
+    },
+    {
+      "key": "item:250331",
+      "en": "Lesser Cleric's Elixir",
+      "ko": "하급 성직자의 비약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 250331
+    },
+    {
+      "key": "item:250332",
+      "en": "Cleric's Elixir",
+      "ko": "성직자의 비약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 250332
+    },
+    {
+      "key": "item:250333",
+      "en": "Greater Cleric's Elixir",
+      "ko": "상급 성직자의 비약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 250333
+    },
+    {
+      "key": "item:250334",
+      "en": "Elixir of Fortitude",
+      "ko": "인내의 비약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 250334
+    },
+    {
+      "key": "item:250335",
+      "en": "Elixir of Greater Fortitude",
+      "ko": "상급 인내의 비약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 250335
+    },
+    {
+      "key": "item:250336",
+      "en": "Elixir of Wicked Regeneration",
+      "ko": "사악한 재생의 비약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 250336
+    },
+    {
+      "key": "item:250337",
+      "en": "Elixir of the Owl",
+      "ko": "올빼미의 비약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 250337
+    },
+    {
+      "key": "item:250338",
+      "en": "Elixir of Sages",
+      "ko": "현자의 비약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 250338
+    },
+    {
+      "key": "item:250339",
+      "en": "Minor Mageblood Elixir",
+      "ko": "최하급 마법사의 피 비약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 250339
+    },
+    {
+      "key": "item:250340",
+      "en": "Lesser Mageblood Elixir",
+      "ko": "하급 마법사의 피 비약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 250340
+    },
+    {
+      "key": "item:250341",
+      "en": "Greater Mageblood Elixir",
+      "ko": "상급 마법사의 피 비약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 250341
+    },
+    {
+      "key": "item:250342",
+      "en": "Lesser Arcane Elixir",
+      "ko": "하급 신비의 비약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 250342
+    },
+    {
+      "key": "item:250343",
+      "en": "Elixir of Nature Power",
+      "ko": "자연 강화의 비약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 250343
+    },
+    {
+      "key": "item:250344",
+      "en": "Elixir of Minor Spirit",
+      "ko": "최하급 정신력의 비약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 250344
+    },
+    {
+      "key": "item:250345",
+      "en": "Elixir of Lesser Spirit",
+      "ko": "하급 정신력의 비약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 250345
+    },
+    {
+      "key": "item:250346",
+      "en": "Elixir of Spirit",
+      "ko": "정신력의 비약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 250346
+    },
+    {
+      "key": "item:250347",
+      "en": "Elixir of Greater Spirit",
+      "ko": "상급 정신력의 비약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 250347
+    },
+    {
+      "key": "item:250348",
+      "en": "Elixir of the Whale",
+      "ko": "고래의 비약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 250348
+    },
+    {
+      "key": "item:250349",
+      "en": "Elixir of Strength",
+      "ko": "힘의 비약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 250349
+    },
+    {
+      "key": "item:250350",
+      "en": "Elixir of Ferocity",
+      "ko": "야성의 비약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 250350
+    },
+    {
+      "key": "item:250351",
+      "en": "Elixir of the Grizzly",
+      "ko": "회색곰의 비약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 250351
+    },
+    {
+      "key": "item:250353",
+      "en": "Elixir of Lesser Intellect",
+      "ko": "하급 지능의 비약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 250353
+    },
+    {
+      "key": "item:250354",
+      "en": "Elixir of Intellect",
+      "ko": "지능의 비약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 250354
+    },
+    {
+      "key": "item:250932",
+      "en": "Minor Spellblasting Potion",
+      "ko": "최하급 주문 작렬 물약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 250932
+    },
+    {
+      "key": "item:250933",
+      "en": "Lesser Spellblasting Potion",
+      "ko": "하급 주문 작렬 물약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 250933
+    },
+    {
+      "key": "item:250934",
+      "en": "Spellblasting Potion",
+      "ko": "주문 작렬 물약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 250934
+    },
+    {
+      "key": "item:250935",
+      "en": "Greater Spellblasting Potion",
+      "ko": "상급 주문 작렬 물약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 250935
+    },
+    {
+      "key": "item:250936",
+      "en": "Superior Spellblasting Potion",
+      "ko": "최상급 주문 작렬 물약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 250936
+    },
+    {
+      "key": "item:250937",
+      "en": "Major Spellblasting Potion",
+      "ko": "일급 주문 작렬 물약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 250937
+    },
+    {
+      "key": "item:250938",
+      "en": "Minor Frenzy Potion",
+      "ko": "최하급 광기의 물약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 250938
+    },
+    {
+      "key": "item:250939",
+      "en": "Lesser Frenzy Potion",
+      "ko": "하급 광기의 물약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 250939
+    },
+    {
+      "key": "item:250940",
+      "en": "Frenzy Potion",
+      "ko": "광기의 물약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 250940
+    },
+    {
+      "key": "item:250941",
+      "en": "Greater Frenzy Potion",
+      "ko": "상급 광기의 물약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 250941
+    },
+    {
+      "key": "item:250942",
+      "en": "Superior Frenzy Potion",
+      "ko": "최상급 광기의 물약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 250942
+    },
+    {
+      "key": "item:250943",
+      "en": "Major Frenzy Potion",
+      "ko": "일급 광기의 물약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 250943
+    },
+    {
+      "key": "item:250944",
+      "en": "Minor Mender's Potion",
+      "ko": "최하급 치유사의 물약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 250944
+    },
+    {
+      "key": "item:250945",
+      "en": "Lesser Mender's Potion",
+      "ko": "하급 치유사의 물약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 250945
+    },
+    {
+      "key": "item:250946",
+      "en": "Mender's Potion",
+      "ko": "치유사의 물약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 250946
+    },
+    {
+      "key": "item:250947",
+      "en": "Greater Mender's Potion",
+      "ko": "상급 치유사의 물약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 250947
+    },
+    {
+      "key": "item:250948",
+      "en": "Superior Mender's Potion",
+      "ko": "최상급 치유사의 물약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 250948
+    },
+    {
+      "key": "item:250949",
+      "en": "Major Mender's Potion",
+      "ko": "일급 치유사의 물약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 250949
+    },
+    {
+      "key": "item:250951",
+      "en": "Caustic Smog Potion",
+      "ko": "부식성 매연 물약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 250951
+    },
+    {
+      "key": "item:250953",
+      "en": "Dragonfire Potion",
+      "ko": "용불꽃 물약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 250953
+    },
+    {
+      "key": "item:250954",
+      "en": "Potion of Elemental Purging",
+      "ko": "정기 정화의 물약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 250954
+    },
+    {
+      "key": "item:250955",
+      "en": "Potion of Beast Slaying",
+      "ko": "야수 사냥의 물약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 250955
+    },
+    {
+      "key": "item:255663",
+      "en": "Windstone",
+      "ko": "바람석",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 255663
+    },
+    {
+      "key": "item:260792",
+      "en": "SAF-T Dynamite",
+      "ko": "안전-제일 다이너마이트",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 260792
+    },
+    {
+      "key": "item:260793",
+      "en": "SAF-T Copper Bomb",
+      "ko": "안전-제일 구리 폭탄",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 260793
+    },
+    {
+      "key": "item:260795",
+      "en": "EZ-Thro Copper Bomb XL",
+      "ko": "초보자용 구리 폭탄 XL",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 260795
+    },
+    {
+      "key": "item:260797",
+      "en": "SAF-T Bronze Bomb",
+      "ko": "안전-제일 청동 폭탄",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 260797
+    },
+    {
+      "key": "item:260798",
+      "en": "SAF-T Jumbo Dynamite",
+      "ko": "안전-제일 대형 다이너마이트",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 260798
+    },
+    {
+      "key": "item:260803",
+      "en": "EZ-Thro Grenade",
+      "ko": "초보자용 수류탄",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 260803
+    },
+    {
+      "key": "item:260805",
+      "en": "SAF-T Bomb",
+      "ko": "안전-제일 폭탄",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 260805
+    },
+    {
+      "key": "item:260809",
+      "en": "Tru-Trigger Frag Bomb",
+      "ko": "정밀격발 파편 폭탄",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 260809
+    },
+    {
+      "key": "item:260814",
+      "en": "SAF-T Clever Dynamite",
+      "ko": "안전-제일 총명 다이너마이트",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 260814
+    },
+    {
+      "key": "item:260816",
+      "en": "EZ-Thro Thorium Grenade",
+      "ko": "초보자용 토륨 수류탄",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 260816
+    },
+    {
+      "key": "item:260817",
+      "en": "EZ-Thro Dark Bomb",
+      "ko": "초보자용 암흑 폭탄",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 260817
+    },
+    {
+      "key": "item:263509",
+      "en": "Skywall Souffle",
+      "ko": "하늘담 수플레",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 263509
+    },
+    {
+      "key": "item:263512",
+      "en": "Pincer Bites",
+      "ko": "집게 한입요리",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 263512
+    },
+    {
+      "key": "item:268881",
+      "en": "Perishable Minor Healing Potion",
+      "ko": "최하급 부패하기 쉬운 치유 물약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 268881
+    },
+    {
+      "key": "item:268882",
+      "en": "Perishable Lesser Healing Potion",
+      "ko": "하급 부패하기 쉬운 치유 물약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 268882
+    },
+    {
+      "key": "item:268883",
+      "en": "Perishable Healing Potion",
+      "ko": "부패하기 쉬운 치유 물약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 268883
+    },
+    {
+      "key": "item:268912",
+      "en": "Expiring Crab Cake",
+      "ko": "유통기한 임박한 게살 케이크",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 268912
+    },
+    {
+      "key": "item:268913",
+      "en": "Expiring Crocolisk Steak",
+      "ko": "유통기한 임박한 악어 스테이크",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 268913
+    },
+    {
+      "key": "item:274273",
+      "en": "Flask of Natural Accuracy",
+      "ko": "자연의 정확성 영약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 274273
+    },
+    {
+      "key": "item:274274",
+      "en": "Flask of Natural Aggression",
+      "ko": "자연의 공격성 영약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 274274
+    },
+    {
+      "key": "item:274275",
+      "en": "Flask of Natural Precision",
+      "ko": "자연의 정밀함 영약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 274275
+    },
+    {
+      "key": "item:274276",
+      "en": "Flask of Natural Swiftness",
+      "ko": "자연의 신속함 영약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 274276
+    },
+    {
+      "key": "item:274935",
+      "en": "Tessa's Tonic",
+      "ko": "테사의 강장제",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 274935
+    },
+    {
+      "key": "item:274947",
+      "en": "Scroll of Imbue Lesser Flame",
+      "ko": "하급 불꽃 주입의 두루마리",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 274947
+    },
+    {
+      "key": "item:274971",
+      "en": "Briny Seafood Stew",
+      "ko": "짭짤한 해산물 스튜",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 274971
+    },
+    {
+      "key": "item:274976",
+      "en": "Plain Ol' Paletusk",
+      "ko": "평범한 창백엄니",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 274976
+    },
+    {
+      "key": "item:276145",
+      "en": "Explosive Runeshard",
+      "ko": "폭발성 룬파편",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 276145
+    },
+    {
+      "key": "item:277485",
+      "en": "Scroll of Imbue Frost",
+      "ko": "냉기 주입의 두루마리",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 277485
+    },
+    {
+      "key": "item:277487",
+      "en": "Scroll of Imbue Baleflame",
+      "ko": "뭉치화염 주입의 두루마리",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 277487
+    },
+    {
+      "key": "item:277489",
+      "en": "Scroll of Imbue Spark",
+      "ko": "전기 불꽃 주입의 두루마리",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 277489
+    },
+    {
+      "key": "item:277494",
+      "en": "Scroll of Imbue Accuracy",
+      "ko": "정확도 주입의 두루마리",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 277494
+    },
+    {
+      "key": "item:277496",
+      "en": "Scroll of Imbue Balefrost",
+      "ko": "뭉치서리 주입의 두루마리",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 277496
+    },
+    {
+      "key": "item:277497",
+      "en": "Scroll of Imbue Flame",
+      "ko": "불꽃 주입의 두루마리",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 277497
+    },
+    {
+      "key": "item:277498",
+      "en": "Scroll of Imbue Manablade",
+      "ko": "마나검 주입의 두루마리",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 277498
+    },
+    {
+      "key": "item:277499",
+      "en": "Scroll of Greater Cryoblast",
+      "ko": "상급 냉동 작렬의 두루마리",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 277499
+    },
+    {
+      "key": "item:277500",
+      "en": "Scroll of Imbue Greater Flame",
+      "ko": "상급 불꽃 주입의 두루마리",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 277500
+    },
+    {
+      "key": "item:277501",
+      "en": "Scroll of Imbue Greater Frost",
+      "ko": "상급 냉기 주입의 두루마리",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 277501
+    },
+    {
+      "key": "item:277502",
+      "en": "Scroll of Imbue Precision",
+      "ko": "정밀함 주입의 두루마리",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 277502
+    },
+    {
+      "key": "item:277503",
+      "en": "Scroll of Imbue Spellbreak",
+      "ko": "주문 파괴 주입의 두루마리",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 277503
+    },
+    {
+      "key": "item:282011",
+      "en": "Restored Healing Potion",
+      "ko": "복원된 치유 물약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 282011
+    },
+    {
+      "key": "item:282013",
+      "en": "Restored Mana Potion",
+      "ko": "복원된 마나 물약",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 282013
+    },
+    {
+      "key": "item:284868",
+      "en": "Holy Hand Grenade of Alterac",
+      "ko": "알테락의 성스러운 수류탄",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 284868
+    },
+    {
+      "key": "item:286152",
+      "en": "Plated Armorfish",
+      "ko": "무쇠비늘 철갑어",
+      "category": "consumable",
+      "method": "Forever client DB2",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71139&locale=koKR",
+      "sourceId": 286152
+    }
+  ],
+  "tooltips": [
+    {
+      "key": "item:118",
+      "target": "item:118",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/118?locale=1"
+    },
+    {
+      "key": "item:724",
+      "target": "item:724",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/724?locale=1"
+    },
+    {
+      "key": "item:787",
+      "target": "item:787",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/787?locale=1"
+    },
+    {
+      "key": "item:858",
+      "target": "item:858",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/858?locale=1"
+    },
+    {
+      "key": "item:929",
+      "target": "item:929",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/929?locale=1"
+    },
+    {
+      "key": "item:954",
+      "target": "item:954",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/954?locale=1"
+    },
+    {
+      "key": "item:955",
+      "target": "item:955",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/955?locale=1"
+    },
+    {
+      "key": "item:1017",
+      "target": "item:1017",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/1017?locale=1"
+    },
+    {
+      "key": "item:1072",
+      "target": "item:1072",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/1072?locale=1"
+    },
+    {
+      "key": "item:1082",
+      "target": "item:1082",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/1082?locale=1"
+    },
+    {
+      "key": "item:1127",
+      "target": "item:1127",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/1127?locale=1"
+    },
+    {
+      "key": "item:1177",
+      "target": "item:1177",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/1177?locale=1"
+    },
+    {
+      "key": "item:1178",
+      "target": "item:1178",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/1178?locale=1"
+    },
+    {
+      "key": "item:1180",
+      "target": "item:1180",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/1180?locale=1"
+    },
+    {
+      "key": "item:1181",
+      "target": "item:1181",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/1181?locale=1"
+    },
+    {
+      "key": "item:1254",
+      "target": "item:1254",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/1254?locale=1"
+    },
+    {
+      "key": "item:1262",
+      "target": "item:1262",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/1262?locale=1"
+    },
+    {
+      "key": "item:1322",
+      "target": "item:1322",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/1322?locale=1"
+    },
+    {
+      "key": "item:1399",
+      "target": "item:1399",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/1399?locale=1"
+    },
+    {
+      "key": "item:1400",
+      "target": "item:1400",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/1400?locale=1"
+    },
+    {
+      "key": "item:1402",
+      "target": "item:1402",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/1402?locale=1"
+    },
+    {
+      "key": "item:1477",
+      "target": "item:1477",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/1477?locale=1"
+    },
+    {
+      "key": "item:1478",
+      "target": "item:1478",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/1478?locale=1"
+    },
+    {
+      "key": "item:1703",
+      "target": "item:1703",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/1703?locale=1"
+    },
+    {
+      "key": "item:1710",
+      "target": "item:1710",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/1710?locale=1"
+    },
+    {
+      "key": "item:1711",
+      "target": "item:1711",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/1711?locale=1"
+    },
+    {
+      "key": "item:1712",
+      "target": "item:1712",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/1712?locale=1"
+    },
+    {
+      "key": "item:2289",
+      "target": "item:2289",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/2289?locale=1"
+    },
+    {
+      "key": "item:2290",
+      "target": "item:2290",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/2290?locale=1"
+    },
+    {
+      "key": "item:2454",
+      "target": "item:2454",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/2454?locale=1"
+    },
+    {
+      "key": "item:2455",
+      "target": "item:2455",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/2455?locale=1"
+    },
+    {
+      "key": "item:2456",
+      "target": "item:2456",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/2456?locale=1"
+    },
+    {
+      "key": "item:2457",
+      "target": "item:2457",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/2457?locale=1"
+    },
+    {
+      "key": "item:2458",
+      "target": "item:2458",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/2458?locale=1"
+    },
+    {
+      "key": "item:2680",
+      "target": "item:2680",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/2680?locale=1"
+    },
+    {
+      "key": "item:2681",
+      "target": "item:2681",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/2681?locale=1"
+    },
+    {
+      "key": "item:2682",
+      "target": "item:2682",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/2682?locale=1"
+    },
+    {
+      "key": "item:2683",
+      "target": "item:2683",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/2683?locale=1"
+    },
+    {
+      "key": "item:2684",
+      "target": "item:2684",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/2684?locale=1"
+    },
+    {
+      "key": "item:2685",
+      "target": "item:2685",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/2685?locale=1"
+    },
+    {
+      "key": "item:2687",
+      "target": "item:2687",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/2687?locale=1"
+    },
+    {
+      "key": "item:2862",
+      "target": "item:2862",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/2862?locale=1"
+    },
+    {
+      "key": "item:2863",
+      "target": "item:2863",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/2863?locale=1"
+    },
+    {
+      "key": "item:2871",
+      "target": "item:2871",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/2871?locale=1"
+    },
+    {
+      "key": "item:2888",
+      "target": "item:2888",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/2888?locale=1"
+    },
+    {
+      "key": "item:2892",
+      "target": "item:2892",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/2892?locale=1"
+    },
+    {
+      "key": "item:2893",
+      "target": "item:2893",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/2893?locale=1"
+    },
+    {
+      "key": "item:3012",
+      "target": "item:3012",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/3012?locale=1"
+    },
+    {
+      "key": "item:3013",
+      "target": "item:3013",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/3013?locale=1"
+    },
+    {
+      "key": "item:3087",
+      "target": "item:3087",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/3087?locale=1"
+    },
+    {
+      "key": "item:3220",
+      "target": "item:3220",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/3220?locale=1"
+    },
+    {
+      "key": "item:3239",
+      "target": "item:3239",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/3239?locale=1"
+    },
+    {
+      "key": "item:3240",
+      "target": "item:3240",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/3240?locale=1"
+    },
+    {
+      "key": "item:3241",
+      "target": "item:3241",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/3241?locale=1"
+    },
+    {
+      "key": "item:3382",
+      "target": "item:3382",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/3382?locale=1"
+    },
+    {
+      "key": "item:3383",
+      "target": "item:3383",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/3383?locale=1"
+    },
+    {
+      "key": "item:3384",
+      "target": "item:3384",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/3384?locale=1"
+    },
+    {
+      "key": "item:3385",
+      "target": "item:3385",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/3385?locale=1"
+    },
+    {
+      "key": "item:3388",
+      "target": "item:3388",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/3388?locale=1"
+    },
+    {
+      "key": "item:3389",
+      "target": "item:3389",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/3389?locale=1"
+    },
+    {
+      "key": "item:3390",
+      "target": "item:3390",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/3390?locale=1"
+    },
+    {
+      "key": "item:3391",
+      "target": "item:3391",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/3391?locale=1"
+    },
+    {
+      "key": "item:3662",
+      "target": "item:3662",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/3662?locale=1"
+    },
+    {
+      "key": "item:3663",
+      "target": "item:3663",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/3663?locale=1"
+    },
+    {
+      "key": "item:3664",
+      "target": "item:3664",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/3664?locale=1"
+    },
+    {
+      "key": "item:3665",
+      "target": "item:3665",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/3665?locale=1"
+    },
+    {
+      "key": "item:3666",
+      "target": "item:3666",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/3666?locale=1"
+    },
+    {
+      "key": "item:3726",
+      "target": "item:3726",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/3726?locale=1"
+    },
+    {
+      "key": "item:3727",
+      "target": "item:3727",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/3727?locale=1"
+    },
+    {
+      "key": "item:3728",
+      "target": "item:3728",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/3728?locale=1"
+    },
+    {
+      "key": "item:3729",
+      "target": "item:3729",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/3729?locale=1"
+    },
+    {
+      "key": "item:3824",
+      "target": "item:3824",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/3824?locale=1"
+    },
+    {
+      "key": "item:3825",
+      "target": "item:3825",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/3825?locale=1"
+    },
+    {
+      "key": "item:3826",
+      "target": "item:3826",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/3826?locale=1"
+    },
+    {
+      "key": "item:3827",
+      "target": "item:3827",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/3827?locale=1"
+    },
+    {
+      "key": "item:3829",
+      "target": "item:3829",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/3829?locale=1"
+    },
+    {
+      "key": "item:3928",
+      "target": "item:3928",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/3928?locale=1"
+    },
+    {
+      "key": "item:4358",
+      "target": "item:4358",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/4358?locale=1"
+    },
+    {
+      "key": "item:4360",
+      "target": "item:4360",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/4360?locale=1"
+    },
+    {
+      "key": "item:4365",
+      "target": "item:4365",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/4365?locale=1"
+    },
+    {
+      "key": "item:4370",
+      "target": "item:4370",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/4370?locale=1"
+    },
+    {
+      "key": "item:4374",
+      "target": "item:4374",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/4374?locale=1"
+    },
+    {
+      "key": "item:4376",
+      "target": "item:4376",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/4376?locale=1"
+    },
+    {
+      "key": "item:4378",
+      "target": "item:4378",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/4378?locale=1"
+    },
+    {
+      "key": "item:4380",
+      "target": "item:4380",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/4380?locale=1"
+    },
+    {
+      "key": "item:4386",
+      "target": "item:4386",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/4386?locale=1"
+    },
+    {
+      "key": "item:4390",
+      "target": "item:4390",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/4390?locale=1"
+    },
+    {
+      "key": "item:4394",
+      "target": "item:4394",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/4394?locale=1"
+    },
+    {
+      "key": "item:4403",
+      "target": "item:4403",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/4403?locale=1"
+    },
+    {
+      "key": "item:4419",
+      "target": "item:4419",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/4419?locale=1"
+    },
+    {
+      "key": "item:4421",
+      "target": "item:4421",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/4421?locale=1"
+    },
+    {
+      "key": "item:4422",
+      "target": "item:4422",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/4422?locale=1"
+    },
+    {
+      "key": "item:4424",
+      "target": "item:4424",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/4424?locale=1"
+    },
+    {
+      "key": "item:4425",
+      "target": "item:4425",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/4425?locale=1"
+    },
+    {
+      "key": "item:4426",
+      "target": "item:4426",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/4426?locale=1"
+    },
+    {
+      "key": "item:4457",
+      "target": "item:4457",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/4457?locale=1"
+    },
+    {
+      "key": "item:4546",
+      "target": "item:4546",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/4546?locale=1"
+    },
+    {
+      "key": "item:4592",
+      "target": "item:4592",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/4592?locale=1"
+    },
+    {
+      "key": "item:4598",
+      "target": "item:4598",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/4598?locale=1"
+    },
+    {
+      "key": "item:4623",
+      "target": "item:4623",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/4623?locale=1"
+    },
+    {
+      "key": "item:4945",
+      "target": "item:4945",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/4945?locale=1"
+    },
+    {
+      "key": "item:4952",
+      "target": "item:4952",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/4952?locale=1"
+    },
+    {
+      "key": "item:5013",
+      "target": "item:5013",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/5013?locale=1"
+    },
+    {
+      "key": "item:5095",
+      "target": "item:5095",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/5095?locale=1"
+    },
+    {
+      "key": "item:5206",
+      "target": "item:5206",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/5206?locale=1"
+    },
+    {
+      "key": "item:5342",
+      "target": "item:5342",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/5342?locale=1"
+    },
+    {
+      "key": "item:5472",
+      "target": "item:5472",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/5472?locale=1"
+    },
+    {
+      "key": "item:5474",
+      "target": "item:5474",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/5474?locale=1"
+    },
+    {
+      "key": "item:5477",
+      "target": "item:5477",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/5477?locale=1"
+    },
+    {
+      "key": "item:5479",
+      "target": "item:5479",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/5479?locale=1"
+    },
+    {
+      "key": "item:5480",
+      "target": "item:5480",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/5480?locale=1"
+    },
+    {
+      "key": "item:5509",
+      "target": "item:5509",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/5509?locale=1"
+    },
+    {
+      "key": "item:5510",
+      "target": "item:5510",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/5510?locale=1"
+    },
+    {
+      "key": "item:5511",
+      "target": "item:5511",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/5511?locale=1"
+    },
+    {
+      "key": "item:5512",
+      "target": "item:5512",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/5512?locale=1"
+    },
+    {
+      "key": "item:5513",
+      "target": "item:5513",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/5513?locale=1"
+    },
+    {
+      "key": "item:5522",
+      "target": "item:5522",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/5522?locale=1"
+    },
+    {
+      "key": "item:5525",
+      "target": "item:5525",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/5525?locale=1"
+    },
+    {
+      "key": "item:5526",
+      "target": "item:5526",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/5526?locale=1"
+    },
+    {
+      "key": "item:5527",
+      "target": "item:5527",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/5527?locale=1"
+    },
+    {
+      "key": "item:5631",
+      "target": "item:5631",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/5631?locale=1"
+    },
+    {
+      "key": "item:5633",
+      "target": "item:5633",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/5633?locale=1"
+    },
+    {
+      "key": "item:5654",
+      "target": "item:5654",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/5654?locale=1"
+    },
+    {
+      "key": "item:5997",
+      "target": "item:5997",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/5997?locale=1"
+    },
+    {
+      "key": "item:6038",
+      "target": "item:6038",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/6038?locale=1"
+    },
+    {
+      "key": "item:6048",
+      "target": "item:6048",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/6048?locale=1"
+    },
+    {
+      "key": "item:6049",
+      "target": "item:6049",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/6049?locale=1"
+    },
+    {
+      "key": "item:6050",
+      "target": "item:6050",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/6050?locale=1"
+    },
+    {
+      "key": "item:6051",
+      "target": "item:6051",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/6051?locale=1"
+    },
+    {
+      "key": "item:6052",
+      "target": "item:6052",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/6052?locale=1"
+    },
+    {
+      "key": "item:6149",
+      "target": "item:6149",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/6149?locale=1"
+    },
+    {
+      "key": "item:6290",
+      "target": "item:6290",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/6290?locale=1"
+    },
+    {
+      "key": "item:6373",
+      "target": "item:6373",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/6373?locale=1"
+    },
+    {
+      "key": "item:6662",
+      "target": "item:6662",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/6662?locale=1"
+    },
+    {
+      "key": "item:6714",
+      "target": "item:6714",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/6714?locale=1"
+    },
+    {
+      "key": "item:6887",
+      "target": "item:6887",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/6887?locale=1"
+    },
+    {
+      "key": "item:6888",
+      "target": "item:6888",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/6888?locale=1"
+    },
+    {
+      "key": "item:6890",
+      "target": "item:6890",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/6890?locale=1"
+    },
+    {
+      "key": "item:6947",
+      "target": "item:6947",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/6947?locale=1"
+    },
+    {
+      "key": "item:6949",
+      "target": "item:6949",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/6949?locale=1"
+    },
+    {
+      "key": "item:6950",
+      "target": "item:6950",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/6950?locale=1"
+    },
+    {
+      "key": "item:7676",
+      "target": "item:7676",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/7676?locale=1"
+    },
+    {
+      "key": "item:7806",
+      "target": "item:7806",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/7806?locale=1"
+    },
+    {
+      "key": "item:7807",
+      "target": "item:7807",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/7807?locale=1"
+    },
+    {
+      "key": "item:7808",
+      "target": "item:7808",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/7808?locale=1"
+    },
+    {
+      "key": "item:7964",
+      "target": "item:7964",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/7964?locale=1"
+    },
+    {
+      "key": "item:7965",
+      "target": "item:7965",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/7965?locale=1"
+    },
+    {
+      "key": "item:8007",
+      "target": "item:8007",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/8007?locale=1"
+    },
+    {
+      "key": "item:8008",
+      "target": "item:8008",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/8008?locale=1"
+    },
+    {
+      "key": "item:8364",
+      "target": "item:8364",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/8364?locale=1"
+    },
+    {
+      "key": "item:8410",
+      "target": "item:8410",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/8410?locale=1"
+    },
+    {
+      "key": "item:8411",
+      "target": "item:8411",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/8411?locale=1"
+    },
+    {
+      "key": "item:8412",
+      "target": "item:8412",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/8412?locale=1"
+    },
+    {
+      "key": "item:8423",
+      "target": "item:8423",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/8423?locale=1"
+    },
+    {
+      "key": "item:8424",
+      "target": "item:8424",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/8424?locale=1"
+    },
+    {
+      "key": "item:8926",
+      "target": "item:8926",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/8926?locale=1"
+    },
+    {
+      "key": "item:8927",
+      "target": "item:8927",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/8927?locale=1"
+    },
+    {
+      "key": "item:8928",
+      "target": "item:8928",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/8928?locale=1"
+    },
+    {
+      "key": "item:8949",
+      "target": "item:8949",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/8949?locale=1"
+    },
+    {
+      "key": "item:8951",
+      "target": "item:8951",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/8951?locale=1"
+    },
+    {
+      "key": "item:8984",
+      "target": "item:8984",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/8984?locale=1"
+    },
+    {
+      "key": "item:8985",
+      "target": "item:8985",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/8985?locale=1"
+    },
+    {
+      "key": "item:9036",
+      "target": "item:9036",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/9036?locale=1"
+    },
+    {
+      "key": "item:9088",
+      "target": "item:9088",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/9088?locale=1"
+    },
+    {
+      "key": "item:9144",
+      "target": "item:9144",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/9144?locale=1"
+    },
+    {
+      "key": "item:9155",
+      "target": "item:9155",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/9155?locale=1"
+    },
+    {
+      "key": "item:9179",
+      "target": "item:9179",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/9179?locale=1"
+    },
+    {
+      "key": "item:9187",
+      "target": "item:9187",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/9187?locale=1"
+    },
+    {
+      "key": "item:9206",
+      "target": "item:9206",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/9206?locale=1"
+    },
+    {
+      "key": "item:9224",
+      "target": "item:9224",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/9224?locale=1"
+    },
+    {
+      "key": "item:9264",
+      "target": "item:9264",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/9264?locale=1"
+    },
+    {
+      "key": "item:9421",
+      "target": "item:9421",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/9421?locale=1"
+    },
+    {
+      "key": "item:10305",
+      "target": "item:10305",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/10305?locale=1"
+    },
+    {
+      "key": "item:10306",
+      "target": "item:10306",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/10306?locale=1"
+    },
+    {
+      "key": "item:10307",
+      "target": "item:10307",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/10307?locale=1"
+    },
+    {
+      "key": "item:10308",
+      "target": "item:10308",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/10308?locale=1"
+    },
+    {
+      "key": "item:10309",
+      "target": "item:10309",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/10309?locale=1"
+    },
+    {
+      "key": "item:10310",
+      "target": "item:10310",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/10310?locale=1"
+    },
+    {
+      "key": "item:10507",
+      "target": "item:10507",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/10507?locale=1"
+    },
+    {
+      "key": "item:10514",
+      "target": "item:10514",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/10514?locale=1"
+    },
+    {
+      "key": "item:10562",
+      "target": "item:10562",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/10562?locale=1"
+    },
+    {
+      "key": "item:10586",
+      "target": "item:10586",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/10586?locale=1"
+    },
+    {
+      "key": "item:10646",
+      "target": "item:10646",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/10646?locale=1"
+    },
+    {
+      "key": "item:10830",
+      "target": "item:10830",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/10830?locale=1"
+    },
+    {
+      "key": "item:11566",
+      "target": "item:11566",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/11566?locale=1"
+    },
+    {
+      "key": "item:11584",
+      "target": "item:11584",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/11584?locale=1"
+    },
+    {
+      "key": "item:11950",
+      "target": "item:11950",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/11950?locale=1"
+    },
+    {
+      "key": "item:11951",
+      "target": "item:11951",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/11951?locale=1"
+    },
+    {
+      "key": "item:11952",
+      "target": "item:11952",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/11952?locale=1"
+    },
+    {
+      "key": "item:12209",
+      "target": "item:12209",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/12209?locale=1"
+    },
+    {
+      "key": "item:12210",
+      "target": "item:12210",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/12210?locale=1"
+    },
+    {
+      "key": "item:12212",
+      "target": "item:12212",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/12212?locale=1"
+    },
+    {
+      "key": "item:12213",
+      "target": "item:12213",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/12213?locale=1"
+    },
+    {
+      "key": "item:12214",
+      "target": "item:12214",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/12214?locale=1"
+    },
+    {
+      "key": "item:12215",
+      "target": "item:12215",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/12215?locale=1"
+    },
+    {
+      "key": "item:12216",
+      "target": "item:12216",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/12216?locale=1"
+    },
+    {
+      "key": "item:12217",
+      "target": "item:12217",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/12217?locale=1"
+    },
+    {
+      "key": "item:12218",
+      "target": "item:12218",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/12218?locale=1"
+    },
+    {
+      "key": "item:12224",
+      "target": "item:12224",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/12224?locale=1"
+    },
+    {
+      "key": "item:12404",
+      "target": "item:12404",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/12404?locale=1"
+    },
+    {
+      "key": "item:12451",
+      "target": "item:12451",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/12451?locale=1"
+    },
+    {
+      "key": "item:12460",
+      "target": "item:12460",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/12460?locale=1"
+    },
+    {
+      "key": "item:12643",
+      "target": "item:12643",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/12643?locale=1"
+    },
+    {
+      "key": "item:12662",
+      "target": "item:12662",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/12662?locale=1"
+    },
+    {
+      "key": "item:12820",
+      "target": "item:12820",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/12820?locale=1"
+    },
+    {
+      "key": "item:13180",
+      "target": "item:13180",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/13180?locale=1"
+    },
+    {
+      "key": "item:13442",
+      "target": "item:13442",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/13442?locale=1"
+    },
+    {
+      "key": "item:13443",
+      "target": "item:13443",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/13443?locale=1"
+    },
+    {
+      "key": "item:13444",
+      "target": "item:13444",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/13444?locale=1"
+    },
+    {
+      "key": "item:13445",
+      "target": "item:13445",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/13445?locale=1"
+    },
+    {
+      "key": "item:13446",
+      "target": "item:13446",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/13446?locale=1"
+    },
+    {
+      "key": "item:13447",
+      "target": "item:13447",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/13447?locale=1"
+    },
+    {
+      "key": "item:13452",
+      "target": "item:13452",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/13452?locale=1"
+    },
+    {
+      "key": "item:13453",
+      "target": "item:13453",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/13453?locale=1"
+    },
+    {
+      "key": "item:13454",
+      "target": "item:13454",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/13454?locale=1"
+    },
+    {
+      "key": "item:13455",
+      "target": "item:13455",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/13455?locale=1"
+    },
+    {
+      "key": "item:13456",
+      "target": "item:13456",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/13456?locale=1"
+    },
+    {
+      "key": "item:13457",
+      "target": "item:13457",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/13457?locale=1"
+    },
+    {
+      "key": "item:13458",
+      "target": "item:13458",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/13458?locale=1"
+    },
+    {
+      "key": "item:13459",
+      "target": "item:13459",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/13459?locale=1"
+    },
+    {
+      "key": "item:13460",
+      "target": "item:13460",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/13460?locale=1"
+    },
+    {
+      "key": "item:13461",
+      "target": "item:13461",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/13461?locale=1"
+    },
+    {
+      "key": "item:13510",
+      "target": "item:13510",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/13510?locale=1"
+    },
+    {
+      "key": "item:13511",
+      "target": "item:13511",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/13511?locale=1"
+    },
+    {
+      "key": "item:13512",
+      "target": "item:13512",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/13512?locale=1"
+    },
+    {
+      "key": "item:13513",
+      "target": "item:13513",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/13513?locale=1"
+    },
+    {
+      "key": "item:13602",
+      "target": "item:13602",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/13602?locale=1"
+    },
+    {
+      "key": "item:13603",
+      "target": "item:13603",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/13603?locale=1"
+    },
+    {
+      "key": "item:13699",
+      "target": "item:13699",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/13699?locale=1"
+    },
+    {
+      "key": "item:13700",
+      "target": "item:13700",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/13700?locale=1"
+    },
+    {
+      "key": "item:13701",
+      "target": "item:13701",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/13701?locale=1"
+    },
+    {
+      "key": "item:13810",
+      "target": "item:13810",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/13810?locale=1"
+    },
+    {
+      "key": "item:13813",
+      "target": "item:13813",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/13813?locale=1"
+    },
+    {
+      "key": "item:13851",
+      "target": "item:13851",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/13851?locale=1"
+    },
+    {
+      "key": "item:13927",
+      "target": "item:13927",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/13927?locale=1"
+    },
+    {
+      "key": "item:13928",
+      "target": "item:13928",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/13928?locale=1"
+    },
+    {
+      "key": "item:13929",
+      "target": "item:13929",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/13929?locale=1"
+    },
+    {
+      "key": "item:13931",
+      "target": "item:13931",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/13931?locale=1"
+    },
+    {
+      "key": "item:13932",
+      "target": "item:13932",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/13932?locale=1"
+    },
+    {
+      "key": "item:13933",
+      "target": "item:13933",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/13933?locale=1"
+    },
+    {
+      "key": "item:13934",
+      "target": "item:13934",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/13934?locale=1"
+    },
+    {
+      "key": "item:13935",
+      "target": "item:13935",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/13935?locale=1"
+    },
+    {
+      "key": "item:14894",
+      "target": "item:14894",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/14894?locale=1"
+    },
+    {
+      "key": "item:15723",
+      "target": "item:15723",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/15723?locale=1"
+    },
+    {
+      "key": "item:15993",
+      "target": "item:15993",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/15993?locale=1"
+    },
+    {
+      "key": "item:16005",
+      "target": "item:16005",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16005?locale=1"
+    },
+    {
+      "key": "item:16766",
+      "target": "item:16766",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16766?locale=1"
+    },
+    {
+      "key": "item:16971",
+      "target": "item:16971",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16971?locale=1"
+    },
+    {
+      "key": "item:17048",
+      "target": "item:17048",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/17048?locale=1"
+    },
+    {
+      "key": "item:17197",
+      "target": "item:17197",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/17197?locale=1"
+    },
+    {
+      "key": "item:17198",
+      "target": "item:17198",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/17198?locale=1"
+    },
+    {
+      "key": "item:17222",
+      "target": "item:17222",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/17222?locale=1"
+    },
+    {
+      "key": "item:17348",
+      "target": "item:17348",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/17348?locale=1"
+    },
+    {
+      "key": "item:17349",
+      "target": "item:17349",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/17349?locale=1"
+    },
+    {
+      "key": "item:17351",
+      "target": "item:17351",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/17351?locale=1"
+    },
+    {
+      "key": "item:17352",
+      "target": "item:17352",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/17352?locale=1"
+    },
+    {
+      "key": "item:17708",
+      "target": "item:17708",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/17708?locale=1"
+    },
+    {
+      "key": "item:17747",
+      "target": "item:17747",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/17747?locale=1"
+    },
+    {
+      "key": "item:18045",
+      "target": "item:18045",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/18045?locale=1"
+    },
+    {
+      "key": "item:18253",
+      "target": "item:18253",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/18253?locale=1"
+    },
+    {
+      "key": "item:18254",
+      "target": "item:18254",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/18254?locale=1"
+    },
+    {
+      "key": "item:18262",
+      "target": "item:18262",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/18262?locale=1"
+    },
+    {
+      "key": "item:18269",
+      "target": "item:18269",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/18269?locale=1"
+    },
+    {
+      "key": "item:18284",
+      "target": "item:18284",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/18284?locale=1"
+    },
+    {
+      "key": "item:18588",
+      "target": "item:18588",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/18588?locale=1"
+    },
+    {
+      "key": "item:18641",
+      "target": "item:18641",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/18641?locale=1"
+    },
+    {
+      "key": "item:18839",
+      "target": "item:18839",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/18839?locale=1"
+    },
+    {
+      "key": "item:18841",
+      "target": "item:18841",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/18841?locale=1"
+    },
+    {
+      "key": "item:19004",
+      "target": "item:19004",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19004?locale=1"
+    },
+    {
+      "key": "item:19005",
+      "target": "item:19005",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19005?locale=1"
+    },
+    {
+      "key": "item:19006",
+      "target": "item:19006",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19006?locale=1"
+    },
+    {
+      "key": "item:19007",
+      "target": "item:19007",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19007?locale=1"
+    },
+    {
+      "key": "item:19008",
+      "target": "item:19008",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19008?locale=1"
+    },
+    {
+      "key": "item:19009",
+      "target": "item:19009",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19009?locale=1"
+    },
+    {
+      "key": "item:19010",
+      "target": "item:19010",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19010?locale=1"
+    },
+    {
+      "key": "item:19011",
+      "target": "item:19011",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19011?locale=1"
+    },
+    {
+      "key": "item:19012",
+      "target": "item:19012",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19012?locale=1"
+    },
+    {
+      "key": "item:19013",
+      "target": "item:19013",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19013?locale=1"
+    },
+    {
+      "key": "item:19318",
+      "target": "item:19318",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19318?locale=1"
+    },
+    {
+      "key": "item:20004",
+      "target": "item:20004",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/20004?locale=1"
+    },
+    {
+      "key": "item:20007",
+      "target": "item:20007",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/20007?locale=1"
+    },
+    {
+      "key": "item:20074",
+      "target": "item:20074",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/20074?locale=1"
+    },
+    {
+      "key": "item:20079",
+      "target": "item:20079",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/20079?locale=1"
+    },
+    {
+      "key": "item:20452",
+      "target": "item:20452",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/20452?locale=1"
+    },
+    {
+      "key": "item:20709",
+      "target": "item:20709",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/20709?locale=1"
+    },
+    {
+      "key": "item:20744",
+      "target": "item:20744",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/20744?locale=1"
+    },
+    {
+      "key": "item:20745",
+      "target": "item:20745",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/20745?locale=1"
+    },
+    {
+      "key": "item:20746",
+      "target": "item:20746",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/20746?locale=1"
+    },
+    {
+      "key": "item:20747",
+      "target": "item:20747",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/20747?locale=1"
+    },
+    {
+      "key": "item:20748",
+      "target": "item:20748",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/20748?locale=1"
+    },
+    {
+      "key": "item:20749",
+      "target": "item:20749",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/20749?locale=1"
+    },
+    {
+      "key": "item:20750",
+      "target": "item:20750",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/20750?locale=1"
+    },
+    {
+      "key": "item:20844",
+      "target": "item:20844",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/20844?locale=1"
+    },
+    {
+      "key": "item:21023",
+      "target": "item:21023",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21023?locale=1"
+    },
+    {
+      "key": "item:21072",
+      "target": "item:21072",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21072?locale=1"
+    },
+    {
+      "key": "item:21114",
+      "target": "item:21114",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21114?locale=1"
+    },
+    {
+      "key": "item:21151",
+      "target": "item:21151",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21151?locale=1"
+    },
+    {
+      "key": "item:21217",
+      "target": "item:21217",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21217?locale=1"
+    },
+    {
+      "key": "item:21546",
+      "target": "item:21546",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21546?locale=1"
+    },
+    {
+      "key": "item:22151",
+      "target": "item:22151",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22151?locale=1"
+    },
+    {
+      "key": "item:22192",
+      "target": "item:22192",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22192?locale=1"
+    },
+    {
+      "key": "item:22193",
+      "target": "item:22193",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22193?locale=1"
+    },
+    {
+      "key": "item:22236",
+      "target": "item:22236",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22236?locale=1"
+    },
+    {
+      "key": "item:22237",
+      "target": "item:22237",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22237?locale=1"
+    },
+    {
+      "key": "item:22238",
+      "target": "item:22238",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22238?locale=1"
+    },
+    {
+      "key": "item:22239",
+      "target": "item:22239",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22239?locale=1"
+    },
+    {
+      "key": "item:23164",
+      "target": "item:23164",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/23164?locale=1"
+    },
+    {
+      "key": "item:23194",
+      "target": "item:23194",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/23194?locale=1"
+    },
+    {
+      "key": "item:23195",
+      "target": "item:23195",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/23195?locale=1"
+    },
+    {
+      "key": "item:23196",
+      "target": "item:23196",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/23196?locale=1"
+    },
+    {
+      "key": "item:23211",
+      "target": "item:23211",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/23211?locale=1"
+    },
+    {
+      "key": "item:23326",
+      "target": "item:23326",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/23326?locale=1"
+    },
+    {
+      "key": "item:23327",
+      "target": "item:23327",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/23327?locale=1"
+    },
+    {
+      "key": "item:23435",
+      "target": "item:23435",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/23435?locale=1"
+    },
+    {
+      "key": "item:215168",
+      "target": "item:215168",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/215168?locale=1"
+    },
+    {
+      "key": "item:246948",
+      "target": "item:246948",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/246948?locale=1"
+    },
+    {
+      "key": "item:247754",
+      "target": "item:247754",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/247754?locale=1"
+    },
+    {
+      "key": "item:247755",
+      "target": "item:247755",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/247755?locale=1"
+    },
+    {
+      "key": "item:249865",
+      "target": "item:249865",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/249865?locale=1"
+    },
+    {
+      "key": "item:249866",
+      "target": "item:249866",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/249866?locale=1"
+    },
+    {
+      "key": "item:249867",
+      "target": "item:249867",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/249867?locale=1"
+    },
+    {
+      "key": "item:249868",
+      "target": "item:249868",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/249868?locale=1"
+    },
+    {
+      "key": "item:249869",
+      "target": "item:249869",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/249869?locale=1"
+    },
+    {
+      "key": "item:249870",
+      "target": "item:249870",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/249870?locale=1"
+    },
+    {
+      "key": "item:249871",
+      "target": "item:249871",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/249871?locale=1"
+    },
+    {
+      "key": "item:249872",
+      "target": "item:249872",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/249872?locale=1"
+    },
+    {
+      "key": "item:249873",
+      "target": "item:249873",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/249873?locale=1"
+    },
+    {
+      "key": "item:249874",
+      "target": "item:249874",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/249874?locale=1"
+    },
+    {
+      "key": "item:249875",
+      "target": "item:249875",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/249875?locale=1"
+    },
+    {
+      "key": "item:249876",
+      "target": "item:249876",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/249876?locale=1"
+    },
+    {
+      "key": "item:250065",
+      "target": "item:250065",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/250065?locale=1"
+    },
+    {
+      "key": "item:250066",
+      "target": "item:250066",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/250066?locale=1"
+    },
+    {
+      "key": "item:250067",
+      "target": "item:250067",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/250067?locale=1"
+    },
+    {
+      "key": "item:250068",
+      "target": "item:250068",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/250068?locale=1"
+    },
+    {
+      "key": "item:250069",
+      "target": "item:250069",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/250069?locale=1"
+    },
+    {
+      "key": "item:250070",
+      "target": "item:250070",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/250070?locale=1"
+    },
+    {
+      "key": "item:250071",
+      "target": "item:250071",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/250071?locale=1"
+    },
+    {
+      "key": "item:250072",
+      "target": "item:250072",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/250072?locale=1"
+    },
+    {
+      "key": "item:250073",
+      "target": "item:250073",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/250073?locale=1"
+    },
+    {
+      "key": "item:250074",
+      "target": "item:250074",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/250074?locale=1"
+    },
+    {
+      "key": "item:250075",
+      "target": "item:250075",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/250075?locale=1"
+    },
+    {
+      "key": "item:250076",
+      "target": "item:250076",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/250076?locale=1"
+    },
+    {
+      "key": "item:250077",
+      "target": "item:250077",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/250077?locale=1"
+    },
+    {
+      "key": "item:250078",
+      "target": "item:250078",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/250078?locale=1"
+    },
+    {
+      "key": "item:250079",
+      "target": "item:250079",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/250079?locale=1"
+    },
+    {
+      "key": "item:250080",
+      "target": "item:250080",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/250080?locale=1"
+    },
+    {
+      "key": "item:250081",
+      "target": "item:250081",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/250081?locale=1"
+    },
+    {
+      "key": "item:250328",
+      "target": "item:250328",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/250328?locale=1"
+    },
+    {
+      "key": "item:250329",
+      "target": "item:250329",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/250329?locale=1"
+    },
+    {
+      "key": "item:250330",
+      "target": "item:250330",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/250330?locale=1"
+    },
+    {
+      "key": "item:250331",
+      "target": "item:250331",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/250331?locale=1"
+    },
+    {
+      "key": "item:250332",
+      "target": "item:250332",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/250332?locale=1"
+    },
+    {
+      "key": "item:250333",
+      "target": "item:250333",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/250333?locale=1"
+    },
+    {
+      "key": "item:250334",
+      "target": "item:250334",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/250334?locale=1"
+    },
+    {
+      "key": "item:250335",
+      "target": "item:250335",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/250335?locale=1"
+    },
+    {
+      "key": "item:250336",
+      "target": "item:250336",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/250336?locale=1"
+    },
+    {
+      "key": "item:250337",
+      "target": "item:250337",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/250337?locale=1"
+    },
+    {
+      "key": "item:250338",
+      "target": "item:250338",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/250338?locale=1"
+    },
+    {
+      "key": "item:250339",
+      "target": "item:250339",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/250339?locale=1"
+    },
+    {
+      "key": "item:250340",
+      "target": "item:250340",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/250340?locale=1"
+    },
+    {
+      "key": "item:250341",
+      "target": "item:250341",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/250341?locale=1"
+    },
+    {
+      "key": "item:250342",
+      "target": "item:250342",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/250342?locale=1"
+    },
+    {
+      "key": "item:250343",
+      "target": "item:250343",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/250343?locale=1"
+    },
+    {
+      "key": "item:250344",
+      "target": "item:250344",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/250344?locale=1"
+    },
+    {
+      "key": "item:250345",
+      "target": "item:250345",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/250345?locale=1"
+    },
+    {
+      "key": "item:250346",
+      "target": "item:250346",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/250346?locale=1"
+    },
+    {
+      "key": "item:250347",
+      "target": "item:250347",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/250347?locale=1"
+    },
+    {
+      "key": "item:250348",
+      "target": "item:250348",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/250348?locale=1"
+    },
+    {
+      "key": "item:250349",
+      "target": "item:250349",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/250349?locale=1"
+    },
+    {
+      "key": "item:250350",
+      "target": "item:250350",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/250350?locale=1"
+    },
+    {
+      "key": "item:250351",
+      "target": "item:250351",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/250351?locale=1"
+    },
+    {
+      "key": "item:250353",
+      "target": "item:250353",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/250353?locale=1"
+    },
+    {
+      "key": "item:250354",
+      "target": "item:250354",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/250354?locale=1"
+    },
+    {
+      "key": "item:250932",
+      "target": "item:250932",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/250932?locale=1"
+    },
+    {
+      "key": "item:250933",
+      "target": "item:250933",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/250933?locale=1"
+    },
+    {
+      "key": "item:250934",
+      "target": "item:250934",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/250934?locale=1"
+    },
+    {
+      "key": "item:250935",
+      "target": "item:250935",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/250935?locale=1"
+    },
+    {
+      "key": "item:250936",
+      "target": "item:250936",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/250936?locale=1"
+    },
+    {
+      "key": "item:250937",
+      "target": "item:250937",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/250937?locale=1"
+    },
+    {
+      "key": "item:250938",
+      "target": "item:250938",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/250938?locale=1"
+    },
+    {
+      "key": "item:250939",
+      "target": "item:250939",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/250939?locale=1"
+    },
+    {
+      "key": "item:250940",
+      "target": "item:250940",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/250940?locale=1"
+    },
+    {
+      "key": "item:250941",
+      "target": "item:250941",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/250941?locale=1"
+    },
+    {
+      "key": "item:250942",
+      "target": "item:250942",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/250942?locale=1"
+    },
+    {
+      "key": "item:250943",
+      "target": "item:250943",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/250943?locale=1"
+    },
+    {
+      "key": "item:250944",
+      "target": "item:250944",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/250944?locale=1"
+    },
+    {
+      "key": "item:250945",
+      "target": "item:250945",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/250945?locale=1"
+    },
+    {
+      "key": "item:250946",
+      "target": "item:250946",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/250946?locale=1"
+    },
+    {
+      "key": "item:250947",
+      "target": "item:250947",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/250947?locale=1"
+    },
+    {
+      "key": "item:250948",
+      "target": "item:250948",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/250948?locale=1"
+    },
+    {
+      "key": "item:250949",
+      "target": "item:250949",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/250949?locale=1"
+    },
+    {
+      "key": "item:250951",
+      "target": "item:250951",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/250951?locale=1"
+    },
+    {
+      "key": "item:250953",
+      "target": "item:250953",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/250953?locale=1"
+    },
+    {
+      "key": "item:250954",
+      "target": "item:250954",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/250954?locale=1"
+    },
+    {
+      "key": "item:250955",
+      "target": "item:250955",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/250955?locale=1"
+    },
+    {
+      "key": "item:255663",
+      "target": "item:255663",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/255663?locale=1"
+    },
+    {
+      "key": "item:260792",
+      "target": "item:260792",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/260792?locale=1"
+    },
+    {
+      "key": "item:260793",
+      "target": "item:260793",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/260793?locale=1"
+    },
+    {
+      "key": "item:260795",
+      "target": "item:260795",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/260795?locale=1"
+    },
+    {
+      "key": "item:260797",
+      "target": "item:260797",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/260797?locale=1"
+    },
+    {
+      "key": "item:260798",
+      "target": "item:260798",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/260798?locale=1"
+    },
+    {
+      "key": "item:260803",
+      "target": "item:260803",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/260803?locale=1"
+    },
+    {
+      "key": "item:260805",
+      "target": "item:260805",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/260805?locale=1"
+    },
+    {
+      "key": "item:260809",
+      "target": "item:260809",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/260809?locale=1"
+    },
+    {
+      "key": "item:260814",
+      "target": "item:260814",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/260814?locale=1"
+    },
+    {
+      "key": "item:260816",
+      "target": "item:260816",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/260816?locale=1"
+    },
+    {
+      "key": "item:260817",
+      "target": "item:260817",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/260817?locale=1"
+    },
+    {
+      "key": "item:263509",
+      "target": "item:263509",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/263509?locale=1"
+    },
+    {
+      "key": "item:263512",
+      "target": "item:263512",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/263512?locale=1"
+    },
+    {
+      "key": "item:268881",
+      "target": "item:268881",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/268881?locale=1"
+    },
+    {
+      "key": "item:268882",
+      "target": "item:268882",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/268882?locale=1"
+    },
+    {
+      "key": "item:268883",
+      "target": "item:268883",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/268883?locale=1"
+    },
+    {
+      "key": "item:268912",
+      "target": "item:268912",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/268912?locale=1"
+    },
+    {
+      "key": "item:268913",
+      "target": "item:268913",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/268913?locale=1"
+    },
+    {
+      "key": "item:274273",
+      "target": "item:274273",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/274273?locale=1"
+    },
+    {
+      "key": "item:274274",
+      "target": "item:274274",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/274274?locale=1"
+    },
+    {
+      "key": "item:274275",
+      "target": "item:274275",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/274275?locale=1"
+    },
+    {
+      "key": "item:274276",
+      "target": "item:274276",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/274276?locale=1"
+    },
+    {
+      "key": "item:274935",
+      "target": "item:274935",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/274935?locale=1"
+    },
+    {
+      "key": "item:274947",
+      "target": "item:274947",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/274947?locale=1"
+    },
+    {
+      "key": "item:274971",
+      "target": "item:274971",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/274971?locale=1"
+    },
+    {
+      "key": "item:274976",
+      "target": "item:274976",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/274976?locale=1"
+    },
+    {
+      "key": "item:276145",
+      "target": "item:276145",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/276145?locale=1"
+    },
+    {
+      "key": "item:277485",
+      "target": "item:277485",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/277485?locale=1"
+    },
+    {
+      "key": "item:277487",
+      "target": "item:277487",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/277487?locale=1"
+    },
+    {
+      "key": "item:277489",
+      "target": "item:277489",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/277489?locale=1"
+    },
+    {
+      "key": "item:277494",
+      "target": "item:277494",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/277494?locale=1"
+    },
+    {
+      "key": "item:277496",
+      "target": "item:277496",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/277496?locale=1"
+    },
+    {
+      "key": "item:277497",
+      "target": "item:277497",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/277497?locale=1"
+    },
+    {
+      "key": "item:277498",
+      "target": "item:277498",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/277498?locale=1"
+    },
+    {
+      "key": "item:277499",
+      "target": "item:277499",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/277499?locale=1"
+    },
+    {
+      "key": "item:277500",
+      "target": "item:277500",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/277500?locale=1"
+    },
+    {
+      "key": "item:277501",
+      "target": "item:277501",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/277501?locale=1"
+    },
+    {
+      "key": "item:277502",
+      "target": "item:277502",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/277502?locale=1"
+    },
+    {
+      "key": "item:277503",
+      "target": "item:277503",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/277503?locale=1"
+    },
+    {
+      "key": "item:282011",
+      "target": "item:282011",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/282011?locale=1"
+    },
+    {
+      "key": "item:282013",
+      "target": "item:282013",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/282013?locale=1"
+    },
+    {
+      "key": "item:284868",
+      "target": "item:284868",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/284868?locale=1"
+    },
+    {
+      "key": "item:286152",
+      "target": "item:286152",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/286152?locale=1"
+    }
+  ],
+  "missingNames": [
+    [
+      23164,
+      "Bubbly Beverage"
+    ]
+  ],
+  "missingTooltips": []
+}

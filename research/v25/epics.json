@@ -1,0 +1,6259 @@
+{
+  "count": 1339,
+  "records": [
+    {
+      "key": "item:811",
+      "en": "Axe of the Deep Woods",
+      "category": "epic-item",
+      "sourceId": 811,
+      "ko": "깊은숲 도끼",
+      "source": "https://www.forever-assist.com/items/811",
+      "method": "Forever Assist in-game addon"
+    },
+    {
+      "key": "item:812",
+      "en": "Glowing Brightwood Staff",
+      "category": "epic-item",
+      "sourceId": 812,
+      "ko": "빛나는 미명나무 지팡이",
+      "source": "https://www.forever-assist.com/items/812",
+      "method": "Forever Assist in-game addon"
+    },
+    {
+      "key": "item:867",
+      "en": "Gloves of Holy Might",
+      "category": "epic-item",
+      "sourceId": 867,
+      "ko": "신성한 힘의 장갑",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/867?locale=1",
+      "method": "Wowhead Forever"
+    },
+    {
+      "key": "item:868",
+      "en": "Ardent Custodian",
+      "category": "epic-item",
+      "sourceId": 868,
+      "ko": "헌신의 수호 철퇴",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/868?locale=1",
+      "method": "Wowhead Forever"
+    },
+    {
+      "key": "item:870",
+      "en": "Fiery War Axe",
+      "category": "epic-item",
+      "sourceId": 870,
+      "ko": "이글거리는 전투도끼",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/870?locale=1",
+      "method": "Wowhead Forever"
+    },
+    {
+      "key": "item:873",
+      "en": "Staff of Jordan",
+      "category": "epic-item",
+      "sourceId": 873,
+      "ko": "조던의 지팡이",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/873?locale=1",
+      "method": "Wowhead Forever"
+    },
+    {
+      "key": "item:940",
+      "en": "Robes of Insight",
+      "category": "epic-item",
+      "sourceId": 940,
+      "ko": "통찰의 로브",
+      "source": "https://www.forever-assist.com/items/940",
+      "method": "Forever Assist in-game addon"
+    },
+    {
+      "key": "item:1204",
+      "en": "The Green Tower",
+      "category": "epic-item",
+      "sourceId": 1204,
+      "ko": "녹색 타워실드",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/1204?locale=1",
+      "method": "Wowhead Forever"
+    },
+    {
+      "key": "item:1315",
+      "en": "Lei of Lilies",
+      "category": "epic-item",
+      "sourceId": 1315,
+      "ko": "백합 꽃다발",
+      "source": "https://www.forever-assist.com/items/1315",
+      "method": "Forever Assist in-game addon"
+    },
+    {
+      "key": "item:1447",
+      "en": "Ring of Saviors",
+      "category": "epic-item",
+      "sourceId": 1447,
+      "ko": "구원의 반지",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/1447?locale=1",
+      "method": "Wowhead Forever"
+    },
+    {
+      "key": "item:2100",
+      "en": "Precisely Calibrated Boomstick",
+      "category": "epic-item",
+      "sourceId": 2100,
+      "ko": "정밀하게 교정된 붐스틱",
+      "source": "https://www.forever-assist.com/items/2100",
+      "method": "Forever Assist in-game addon"
+    },
+    {
+      "key": "item:2163",
+      "en": "Shadowblade",
+      "category": "epic-item",
+      "sourceId": 2163,
+      "ko": "어둠의 나이프",
+      "source": "https://www.forever-assist.com/items/2163",
+      "method": "Forever Assist in-game addon"
+    },
+    {
+      "key": "item:2243",
+      "en": "Hand of Edward the Odd",
+      "category": "epic-item",
+      "sourceId": 2243,
+      "ko": "외팔이 에드워드의 손",
+      "source": "https://www.forever-assist.com/items/2243",
+      "method": "Forever Assist in-game addon"
+    },
+    {
+      "key": "item:2244",
+      "en": "Krol Blade",
+      "category": "epic-item",
+      "sourceId": 2244,
+      "ko": "크롤 칼",
+      "source": "https://www.forever-assist.com/items/2244",
+      "method": "Forever Assist in-game addon"
+    },
+    {
+      "key": "item:2245",
+      "en": "Helm of Narv",
+      "category": "epic-item",
+      "sourceId": 2245,
+      "ko": "나브의 투구",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/2245?locale=1",
+      "method": "Wowhead Forever"
+    },
+    {
+      "key": "item:2246",
+      "en": "Myrmidon's Signet",
+      "category": "epic-item",
+      "sourceId": 2246,
+      "ko": "미르미돈의 인장",
+      "source": "https://www.forever-assist.com/items/2246",
+      "method": "Forever Assist in-game addon"
+    },
+    {
+      "key": "item:2801",
+      "en": "Blade of Hanna",
+      "category": "epic-item",
+      "sourceId": 2801,
+      "ko": "하나검",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/2801?locale=1",
+      "method": "Wowhead Forever"
+    },
+    {
+      "key": "item:3075",
+      "en": "Eye of Flame",
+      "category": "epic-item",
+      "sourceId": 3075,
+      "ko": "화염의 눈",
+      "source": "https://www.forever-assist.com/items/3075",
+      "method": "Forever Assist in-game addon"
+    },
+    {
+      "key": "item:10847",
+      "en": "Dragon's Call",
+      "category": "epic-item",
+      "sourceId": 10847,
+      "ko": "용의 부름",
+      "source": "https://www.forever-assist.com/items/10847",
+      "method": "Forever Assist in-game addon"
+    },
+    {
+      "key": "item:11808",
+      "en": "Circle of Flame",
+      "category": "epic-item",
+      "sourceId": 11808,
+      "ko": "화염의 관",
+      "source": "https://www.forever-assist.com/items/11808",
+      "method": "Forever Assist in-game addon"
+    },
+    {
+      "key": "item:12462",
+      "en": "Embrace of the Wind Serpent",
+      "category": "epic-item",
+      "sourceId": 12462,
+      "ko": "천둥매의 선물",
+      "source": "https://www.forever-assist.com/items/12462",
+      "method": "Forever Assist in-game addon"
+    },
+    {
+      "key": "item:12592",
+      "en": "Blackblade of Shahram",
+      "category": "epic-item",
+      "sourceId": 12592,
+      "ko": "샤크람의 흑도",
+      "source": "https://www.forever-assist.com/items/12592",
+      "method": "Forever Assist in-game addon"
+    },
+    {
+      "key": "item:13143",
+      "en": "Mark of the Dragon Lord",
+      "category": "epic-item",
+      "sourceId": 13143,
+      "ko": "용군주의 징표",
+      "source": "https://www.forever-assist.com/items/13143",
+      "method": "Forever Assist in-game addon"
+    },
+    {
+      "key": "item:13353",
+      "en": "Book of the Dead",
+      "category": "epic-item",
+      "sourceId": 13353,
+      "ko": "사자의 책",
+      "source": "https://www.forever-assist.com/items/13353",
+      "method": "Forever Assist in-game addon"
+    },
+    {
+      "key": "item:13505",
+      "en": "Runeblade of Baron Rivendare",
+      "category": "epic-item",
+      "sourceId": 13505,
+      "ko": "남작 리븐데어의 룬검",
+      "source": "https://www.forever-assist.com/items/13505",
+      "method": "Forever Assist in-game addon"
+    },
+    {
+      "key": "item:14549",
+      "en": "Boots of Avoidance",
+      "category": "epic-item",
+      "sourceId": 14549,
+      "ko": "회피의 장화",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/14549?locale=1",
+      "method": "Wowhead Forever"
+    },
+    {
+      "key": "item:14552",
+      "en": "Stockade Pauldrons",
+      "category": "epic-item",
+      "sourceId": 14552,
+      "ko": "지하감옥 어깨갑옷",
+      "source": "https://www.forever-assist.com/items/14552",
+      "method": "Forever Assist in-game addon"
+    },
+    {
+      "key": "item:17780",
+      "en": "Blade of Eternal Darkness",
+      "category": "epic-item",
+      "sourceId": 17780,
+      "ko": "영원한 암흑의 칼날",
+      "source": "https://www.forever-assist.com/items/17780",
+      "method": "Forever Assist in-game addon"
+    },
+    {
+      "key": "item:19392",
+      "en": "Girdle of the Fallen Crusader",
+      "category": "epic-item",
+      "sourceId": 19392,
+      "ko": "죽은 성전사의 벨트",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19392?locale=1",
+      "method": "Wowhead Forever"
+    },
+    {
+      "key": "item:23705",
+      "en": "Tabard of Flame",
+      "category": "epic-item",
+      "sourceId": 23705,
+      "ko": "화염의 휘장",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/23705?locale=1",
+      "method": "Wowhead Forever"
+    },
+    {
+      "key": "item:226781",
+      "en": "Feralheart Sandals",
+      "category": "epic-item",
+      "sourceId": 226781,
+      "ko": "야생의정수 덧신",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226781?locale=1",
+      "method": "Wowhead Forever"
+    },
+    {
+      "key": "item:226783",
+      "en": "Feralheart Embrace",
+      "category": "epic-item",
+      "sourceId": 226783,
+      "ko": "야생의정수 포옹",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226783?locale=1",
+      "method": "Wowhead Forever"
+    },
+    {
+      "key": "item:226784",
+      "en": "Feralheart Gauntlets",
+      "category": "epic-item",
+      "sourceId": 226784,
+      "ko": "야생의정수 건틀릿",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226784?locale=1",
+      "method": "Wowhead Forever"
+    },
+    {
+      "key": "item:226786",
+      "en": "Feralheart Headdress",
+      "category": "epic-item",
+      "sourceId": 226786,
+      "ko": "야생의정수 머리장식",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226786?locale=1",
+      "method": "Wowhead Forever"
+    },
+    {
+      "key": "item:226793",
+      "en": "Feralheart Fists",
+      "category": "epic-item",
+      "sourceId": 226793,
+      "ko": "야생의정수 철권",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226793?locale=1",
+      "method": "Wowhead Forever"
+    },
+    {
+      "key": "item:226795",
+      "en": "Feralheart Tunic",
+      "category": "epic-item",
+      "sourceId": 226795,
+      "ko": "야생의정수 튜닉",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226795?locale=1",
+      "method": "Wowhead Forever"
+    },
+    {
+      "key": "item:226802",
+      "en": "Feralheart Grips",
+      "category": "epic-item",
+      "sourceId": 226802,
+      "ko": "야생의정수 손장갑",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226802?locale=1",
+      "method": "Wowhead Forever"
+    },
+    {
+      "key": "item:226825",
+      "en": "Darkmantle Tunic",
+      "category": "epic-item",
+      "sourceId": 226825,
+      "ko": "검은장막의 튜닉",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226825?locale=1",
+      "method": "Wowhead Forever"
+    },
+    {
+      "key": "item:226828",
+      "en": "Darkmantle Grips",
+      "category": "epic-item",
+      "sourceId": 226828,
+      "ko": "검은장막의 손장갑",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226828?locale=1",
+      "method": "Wowhead Forever"
+    },
+    {
+      "key": "item:226860",
+      "en": "Crown of Heroism",
+      "category": "epic-item",
+      "sourceId": 226860,
+      "ko": "무용의 관",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226860?locale=1",
+      "method": "Wowhead Forever"
+    },
+    {
+      "key": "item:226869",
+      "en": "Faceguard of Heroism",
+      "category": "epic-item",
+      "sourceId": 226869,
+      "ko": "무용의 얼굴보호대",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226869?locale=1",
+      "method": "Wowhead Forever"
+    },
+    {
+      "key": "item:226871",
+      "en": "Sabatons of Heroism",
+      "category": "epic-item",
+      "sourceId": 226871,
+      "ko": "무용의 발덮개",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226871?locale=1",
+      "method": "Wowhead Forever"
+    },
+    {
+      "key": "item:226872",
+      "en": "Chestguard of Heroism",
+      "category": "epic-item",
+      "sourceId": 226872,
+      "ko": "무용의 가슴보호대",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226872?locale=1",
+      "method": "Wowhead Forever"
+    },
+    {
+      "key": "item:226883",
+      "en": "Beastmaster's Gauntlets",
+      "category": "epic-item",
+      "sourceId": 226883,
+      "ko": "야수왕의 건틀릿",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226883?locale=1",
+      "method": "Wowhead Forever"
+    },
+    {
+      "key": "item:226886",
+      "en": "Beastmaster's Tunic",
+      "category": "epic-item",
+      "sourceId": 226886,
+      "ko": "야수왕의 튜닉",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226886?locale=1",
+      "method": "Wowhead Forever"
+    },
+    {
+      "key": "item:226887",
+      "en": "Beastmaster's Cap",
+      "category": "epic-item",
+      "sourceId": 226887,
+      "ko": "야수왕의 모자",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226887?locale=1",
+      "method": "Wowhead Forever"
+    },
+    {
+      "key": "item:226906",
+      "en": "Deathmist Robe",
+      "category": "epic-item",
+      "sourceId": 226906,
+      "ko": "죽음의안개 로브",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226906?locale=1",
+      "method": "Wowhead Forever"
+    },
+    {
+      "key": "item:226908",
+      "en": "Deathmist Sandals",
+      "category": "epic-item",
+      "sourceId": 226908,
+      "ko": "죽음의안개 신발",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226908?locale=1",
+      "method": "Wowhead Forever"
+    },
+    {
+      "key": "item:226909",
+      "en": "Deathmist Mask",
+      "category": "epic-item",
+      "sourceId": 226909,
+      "ko": "죽음의안개 복면",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226909?locale=1",
+      "method": "Wowhead Forever"
+    },
+    {
+      "key": "item:226932",
+      "en": "Sorcerer's Robes",
+      "category": "epic-item",
+      "sourceId": 226932,
+      "ko": "마술사의 로브",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226932?locale=1",
+      "method": "Wowhead Forever"
+    },
+    {
+      "key": "item:226945",
+      "en": "Virtuous Robe",
+      "category": "epic-item",
+      "sourceId": 226945,
+      "ko": "고결의 로브",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226945?locale=1",
+      "method": "Wowhead Forever"
+    },
+    {
+      "key": "item:226947",
+      "en": "Virtuous Crown",
+      "category": "epic-item",
+      "sourceId": 226947,
+      "ko": "고결의 관",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226947?locale=1",
+      "method": "Wowhead Forever"
+    },
+    {
+      "key": "item:226950",
+      "en": "Virtuous Mitts",
+      "category": "epic-item",
+      "sourceId": 226950,
+      "ko": "고결의 반장갑",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226950?locale=1",
+      "method": "Wowhead Forever"
+    },
+    {
+      "key": "item:226952",
+      "en": "Virtuous Sandals",
+      "category": "epic-item",
+      "sourceId": 226952,
+      "ko": "고결의 덧신",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226952?locale=1",
+      "method": "Wowhead Forever"
+    },
+    {
+      "key": "item:226957",
+      "en": "Virtuous Cowl",
+      "category": "epic-item",
+      "sourceId": 226957,
+      "ko": "고결의 수도두건",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226957?locale=1",
+      "method": "Wowhead Forever"
+    },
+    {
+      "key": "item:226958",
+      "en": "Virtuous Hands",
+      "category": "epic-item",
+      "sourceId": 226958,
+      "ko": "고결의 손보호구",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226958?locale=1",
+      "method": "Wowhead Forever"
+    },
+    {
+      "key": "item:226959",
+      "en": "Virtuous Slippers",
+      "category": "epic-item",
+      "sourceId": 226959,
+      "ko": "고결의 끌신",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226959?locale=1",
+      "method": "Wowhead Forever"
+    },
+    {
+      "key": "item:226960",
+      "en": "Virtuous Gown",
+      "category": "epic-item",
+      "sourceId": 226960,
+      "ko": "고결의 화장복",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226960?locale=1",
+      "method": "Wowhead Forever"
+    },
+    {
+      "key": "item:226976",
+      "en": "Soulforge Greathelm",
+      "category": "epic-item",
+      "sourceId": 226976,
+      "ko": "성령의 벼려낸 철갑투구",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226976?locale=1",
+      "method": "Wowhead Forever"
+    },
+    {
+      "key": "item:226981",
+      "en": "Soulforge Crown",
+      "category": "epic-item",
+      "sourceId": 226981,
+      "ko": "성령의 관",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226981?locale=1",
+      "method": "Wowhead Forever"
+    },
+    {
+      "key": "item:226982",
+      "en": "Soulforge Fists",
+      "category": "epic-item",
+      "sourceId": 226982,
+      "ko": "성령의 철권",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226982?locale=1",
+      "method": "Wowhead Forever"
+    },
+    {
+      "key": "item:226983",
+      "en": "Soulforge Treads",
+      "category": "epic-item",
+      "sourceId": 226983,
+      "ko": "성령의 발보호대",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226983?locale=1",
+      "method": "Wowhead Forever"
+    },
+    {
+      "key": "item:226984",
+      "en": "Soulforge Embrace",
+      "category": "epic-item",
+      "sourceId": 226984,
+      "ko": "성령의 포옹",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226984?locale=1",
+      "method": "Wowhead Forever"
+    },
+    {
+      "key": "item:226989",
+      "en": "Soulforge Faceguard",
+      "category": "epic-item",
+      "sourceId": 226989,
+      "ko": "성령의 얼굴보호대",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226989?locale=1",
+      "method": "Wowhead Forever"
+    },
+    {
+      "key": "item:226990",
+      "en": "Soulforge Handguards",
+      "category": "epic-item",
+      "sourceId": 226990,
+      "ko": "성령의 손보호대",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226990?locale=1",
+      "method": "Wowhead Forever"
+    },
+    {
+      "key": "item:226991",
+      "en": "Soulforge Sabatons",
+      "category": "epic-item",
+      "sourceId": 226991,
+      "ko": "성령의 발덮개",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226991?locale=1",
+      "method": "Wowhead Forever"
+    },
+    {
+      "key": "item:226992",
+      "en": "Soulforge Chestguards",
+      "category": "epic-item",
+      "sourceId": 226992,
+      "ko": "성령의 가슴보호대",
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226992?locale=1",
+      "method": "Wowhead Forever"
+    }
+  ],
+  "tooltips": [
+    {
+      "id": 647,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/647?locale=1"
+    },
+    {
+      "id": 809,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/809?locale=1"
+    },
+    {
+      "id": 810,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/810?locale=1"
+    },
+    {
+      "id": 811,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/811?locale=1"
+    },
+    {
+      "id": 812,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/812?locale=1"
+    },
+    {
+      "id": 833,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/833?locale=1"
+    },
+    {
+      "id": 867,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/867?locale=1"
+    },
+    {
+      "id": 868,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/868?locale=1"
+    },
+    {
+      "id": 869,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/869?locale=1"
+    },
+    {
+      "id": 870,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/870?locale=1"
+    },
+    {
+      "id": 871,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/871?locale=1"
+    },
+    {
+      "id": 873,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/873?locale=1"
+    },
+    {
+      "id": 940,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/940?locale=1"
+    },
+    {
+      "id": 942,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/942?locale=1"
+    },
+    {
+      "id": 943,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/943?locale=1"
+    },
+    {
+      "id": 944,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/944?locale=1"
+    },
+    {
+      "id": 1168,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/1168?locale=1"
+    },
+    {
+      "id": 1169,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/1169?locale=1"
+    },
+    {
+      "id": 1204,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/1204?locale=1"
+    },
+    {
+      "id": 1263,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/1263?locale=1"
+    },
+    {
+      "id": 1315,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/1315?locale=1"
+    },
+    {
+      "id": 1443,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/1443?locale=1"
+    },
+    {
+      "id": 1447,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/1447?locale=1"
+    },
+    {
+      "id": 1728,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/1728?locale=1"
+    },
+    {
+      "id": 1979,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/1979?locale=1"
+    },
+    {
+      "id": 1980,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/1980?locale=1"
+    },
+    {
+      "id": 1981,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/1981?locale=1"
+    },
+    {
+      "id": 1982,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/1982?locale=1"
+    },
+    {
+      "id": 2099,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/2099?locale=1"
+    },
+    {
+      "id": 2100,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/2100?locale=1"
+    },
+    {
+      "id": 2163,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/2163?locale=1"
+    },
+    {
+      "id": 2164,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/2164?locale=1"
+    },
+    {
+      "id": 2243,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/2243?locale=1"
+    },
+    {
+      "id": 2244,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/2244?locale=1"
+    },
+    {
+      "id": 2245,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/2245?locale=1"
+    },
+    {
+      "id": 2246,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/2246?locale=1"
+    },
+    {
+      "id": 2291,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/2291?locale=1"
+    },
+    {
+      "id": 2801,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/2801?locale=1"
+    },
+    {
+      "id": 2824,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/2824?locale=1"
+    },
+    {
+      "id": 2825,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/2825?locale=1"
+    },
+    {
+      "id": 2915,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/2915?locale=1"
+    },
+    {
+      "id": 3075,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/3075?locale=1"
+    },
+    {
+      "id": 3475,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/3475?locale=1"
+    },
+    {
+      "id": 8708,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/8708?locale=1"
+    },
+    {
+      "id": 9372,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/9372?locale=1"
+    },
+    {
+      "id": 10847,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/10847?locale=1"
+    },
+    {
+      "id": 11684,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/11684?locale=1"
+    },
+    {
+      "id": 11726,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/11726?locale=1"
+    },
+    {
+      "id": 11808,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/11808?locale=1"
+    },
+    {
+      "id": 12462,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/12462?locale=1"
+    },
+    {
+      "id": 12584,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/12584?locale=1"
+    },
+    {
+      "id": 12590,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/12590?locale=1"
+    },
+    {
+      "id": 12592,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/12592?locale=1"
+    },
+    {
+      "id": 12639,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/12639?locale=1"
+    },
+    {
+      "id": 12640,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/12640?locale=1"
+    },
+    {
+      "id": 12641,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/12641?locale=1"
+    },
+    {
+      "id": 12895,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/12895?locale=1"
+    },
+    {
+      "id": 12903,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/12903?locale=1"
+    },
+    {
+      "id": 12945,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/12945?locale=1"
+    },
+    {
+      "id": 13143,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/13143?locale=1"
+    },
+    {
+      "id": 13314,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/13314?locale=1"
+    },
+    {
+      "id": 13353,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/13353?locale=1"
+    },
+    {
+      "id": 13505,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/13505?locale=1"
+    },
+    {
+      "id": 13937,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/13937?locale=1"
+    },
+    {
+      "id": 14146,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/14146?locale=1"
+    },
+    {
+      "id": 14152,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/14152?locale=1"
+    },
+    {
+      "id": 14153,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/14153?locale=1"
+    },
+    {
+      "id": 14154,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/14154?locale=1"
+    },
+    {
+      "id": 14549,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/14549?locale=1"
+    },
+    {
+      "id": 14550,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/14550?locale=1"
+    },
+    {
+      "id": 14551,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/14551?locale=1"
+    },
+    {
+      "id": 14552,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/14552?locale=1"
+    },
+    {
+      "id": 14553,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/14553?locale=1"
+    },
+    {
+      "id": 14554,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/14554?locale=1"
+    },
+    {
+      "id": 14555,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/14555?locale=1"
+    },
+    {
+      "id": 14557,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/14557?locale=1"
+    },
+    {
+      "id": 14558,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/14558?locale=1"
+    },
+    {
+      "id": 15141,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/15141?locale=1"
+    },
+    {
+      "id": 16345,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16345?locale=1"
+    },
+    {
+      "id": 16437,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16437?locale=1"
+    },
+    {
+      "id": 16438,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16438?locale=1"
+    },
+    {
+      "id": 16439,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16439?locale=1"
+    },
+    {
+      "id": 16440,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16440?locale=1"
+    },
+    {
+      "id": 16441,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16441?locale=1"
+    },
+    {
+      "id": 16442,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16442?locale=1"
+    },
+    {
+      "id": 16443,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16443?locale=1"
+    },
+    {
+      "id": 16444,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16444?locale=1"
+    },
+    {
+      "id": 16445,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16445?locale=1"
+    },
+    {
+      "id": 16446,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16446?locale=1"
+    },
+    {
+      "id": 16447,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16447?locale=1"
+    },
+    {
+      "id": 16448,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16448?locale=1"
+    },
+    {
+      "id": 16449,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16449?locale=1"
+    },
+    {
+      "id": 16450,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16450?locale=1"
+    },
+    {
+      "id": 16451,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16451?locale=1"
+    },
+    {
+      "id": 16452,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16452?locale=1"
+    },
+    {
+      "id": 16453,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16453?locale=1"
+    },
+    {
+      "id": 16454,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16454?locale=1"
+    },
+    {
+      "id": 16455,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16455?locale=1"
+    },
+    {
+      "id": 16456,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16456?locale=1"
+    },
+    {
+      "id": 16457,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16457?locale=1"
+    },
+    {
+      "id": 16458,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16458?locale=1"
+    },
+    {
+      "id": 16459,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16459?locale=1"
+    },
+    {
+      "id": 16460,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16460?locale=1"
+    },
+    {
+      "id": 16461,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16461?locale=1"
+    },
+    {
+      "id": 16462,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16462?locale=1"
+    },
+    {
+      "id": 16463,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16463?locale=1"
+    },
+    {
+      "id": 16464,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16464?locale=1"
+    },
+    {
+      "id": 16465,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16465?locale=1"
+    },
+    {
+      "id": 16466,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16466?locale=1"
+    },
+    {
+      "id": 16467,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16467?locale=1"
+    },
+    {
+      "id": 16468,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16468?locale=1"
+    },
+    {
+      "id": 16469,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16469?locale=1"
+    },
+    {
+      "id": 16470,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16470?locale=1"
+    },
+    {
+      "id": 16471,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16471?locale=1"
+    },
+    {
+      "id": 16472,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16472?locale=1"
+    },
+    {
+      "id": 16473,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16473?locale=1"
+    },
+    {
+      "id": 16474,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16474?locale=1"
+    },
+    {
+      "id": 16475,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16475?locale=1"
+    },
+    {
+      "id": 16476,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16476?locale=1"
+    },
+    {
+      "id": 16477,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16477?locale=1"
+    },
+    {
+      "id": 16478,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16478?locale=1"
+    },
+    {
+      "id": 16479,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16479?locale=1"
+    },
+    {
+      "id": 16480,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16480?locale=1"
+    },
+    {
+      "id": 16481,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16481?locale=1"
+    },
+    {
+      "id": 16482,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16482?locale=1"
+    },
+    {
+      "id": 16483,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16483?locale=1"
+    },
+    {
+      "id": 16484,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16484?locale=1"
+    },
+    {
+      "id": 16533,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16533?locale=1"
+    },
+    {
+      "id": 16534,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16534?locale=1"
+    },
+    {
+      "id": 16535,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16535?locale=1"
+    },
+    {
+      "id": 16536,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16536?locale=1"
+    },
+    {
+      "id": 16537,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16537?locale=1"
+    },
+    {
+      "id": 16538,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16538?locale=1"
+    },
+    {
+      "id": 16539,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16539?locale=1"
+    },
+    {
+      "id": 16540,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16540?locale=1"
+    },
+    {
+      "id": 16541,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16541?locale=1"
+    },
+    {
+      "id": 16542,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16542?locale=1"
+    },
+    {
+      "id": 16543,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16543?locale=1"
+    },
+    {
+      "id": 16544,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16544?locale=1"
+    },
+    {
+      "id": 16545,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16545?locale=1"
+    },
+    {
+      "id": 16546,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16546?locale=1"
+    },
+    {
+      "id": 16547,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16547?locale=1"
+    },
+    {
+      "id": 16548,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16548?locale=1"
+    },
+    {
+      "id": 16549,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16549?locale=1"
+    },
+    {
+      "id": 16550,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16550?locale=1"
+    },
+    {
+      "id": 16551,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16551?locale=1"
+    },
+    {
+      "id": 16552,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16552?locale=1"
+    },
+    {
+      "id": 16553,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16553?locale=1"
+    },
+    {
+      "id": 16554,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16554?locale=1"
+    },
+    {
+      "id": 16555,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16555?locale=1"
+    },
+    {
+      "id": 16556,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16556?locale=1"
+    },
+    {
+      "id": 16557,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16557?locale=1"
+    },
+    {
+      "id": 16558,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16558?locale=1"
+    },
+    {
+      "id": 16559,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16559?locale=1"
+    },
+    {
+      "id": 16560,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16560?locale=1"
+    },
+    {
+      "id": 16561,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16561?locale=1"
+    },
+    {
+      "id": 16562,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16562?locale=1"
+    },
+    {
+      "id": 16563,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16563?locale=1"
+    },
+    {
+      "id": 16564,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16564?locale=1"
+    },
+    {
+      "id": 16565,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16565?locale=1"
+    },
+    {
+      "id": 16566,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16566?locale=1"
+    },
+    {
+      "id": 16567,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16567?locale=1"
+    },
+    {
+      "id": 16568,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16568?locale=1"
+    },
+    {
+      "id": 16569,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16569?locale=1"
+    },
+    {
+      "id": 16570,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16570?locale=1"
+    },
+    {
+      "id": 16571,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16571?locale=1"
+    },
+    {
+      "id": 16572,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16572?locale=1"
+    },
+    {
+      "id": 16573,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16573?locale=1"
+    },
+    {
+      "id": 16574,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16574?locale=1"
+    },
+    {
+      "id": 16575,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16575?locale=1"
+    },
+    {
+      "id": 16576,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16576?locale=1"
+    },
+    {
+      "id": 16577,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16577?locale=1"
+    },
+    {
+      "id": 16578,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16578?locale=1"
+    },
+    {
+      "id": 16579,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16579?locale=1"
+    },
+    {
+      "id": 16580,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16580?locale=1"
+    },
+    {
+      "id": 16979,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16979?locale=1"
+    },
+    {
+      "id": 16980,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16980?locale=1"
+    },
+    {
+      "id": 16982,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16982?locale=1"
+    },
+    {
+      "id": 16983,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16983?locale=1"
+    },
+    {
+      "id": 16984,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16984?locale=1"
+    },
+    {
+      "id": 16988,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16988?locale=1"
+    },
+    {
+      "id": 16989,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/16989?locale=1"
+    },
+    {
+      "id": 17007,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/17007?locale=1"
+    },
+    {
+      "id": 17013,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/17013?locale=1"
+    },
+    {
+      "id": 17014,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/17014?locale=1"
+    },
+    {
+      "id": 17073,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/17073?locale=1"
+    },
+    {
+      "id": 17111,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/17111?locale=1"
+    },
+    {
+      "id": 17193,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/17193?locale=1"
+    },
+    {
+      "id": 17223,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/17223?locale=1"
+    },
+    {
+      "id": 17578,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/17578?locale=1"
+    },
+    {
+      "id": 17579,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/17579?locale=1"
+    },
+    {
+      "id": 17580,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/17580?locale=1"
+    },
+    {
+      "id": 17581,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/17581?locale=1"
+    },
+    {
+      "id": 17582,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/17582?locale=1"
+    },
+    {
+      "id": 17583,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/17583?locale=1"
+    },
+    {
+      "id": 17584,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/17584?locale=1"
+    },
+    {
+      "id": 17585,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/17585?locale=1"
+    },
+    {
+      "id": 17586,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/17586?locale=1"
+    },
+    {
+      "id": 17587,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/17587?locale=1"
+    },
+    {
+      "id": 17588,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/17588?locale=1"
+    },
+    {
+      "id": 17589,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/17589?locale=1"
+    },
+    {
+      "id": 17590,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/17590?locale=1"
+    },
+    {
+      "id": 17591,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/17591?locale=1"
+    },
+    {
+      "id": 17592,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/17592?locale=1"
+    },
+    {
+      "id": 17593,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/17593?locale=1"
+    },
+    {
+      "id": 17602,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/17602?locale=1"
+    },
+    {
+      "id": 17603,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/17603?locale=1"
+    },
+    {
+      "id": 17604,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/17604?locale=1"
+    },
+    {
+      "id": 17605,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/17605?locale=1"
+    },
+    {
+      "id": 17606,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/17606?locale=1"
+    },
+    {
+      "id": 17607,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/17607?locale=1"
+    },
+    {
+      "id": 17608,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/17608?locale=1"
+    },
+    {
+      "id": 17609,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/17609?locale=1"
+    },
+    {
+      "id": 17618,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/17618?locale=1"
+    },
+    {
+      "id": 17619,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/17619?locale=1"
+    },
+    {
+      "id": 17620,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/17620?locale=1"
+    },
+    {
+      "id": 17621,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/17621?locale=1"
+    },
+    {
+      "id": 17622,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/17622?locale=1"
+    },
+    {
+      "id": 17623,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/17623?locale=1"
+    },
+    {
+      "id": 17624,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/17624?locale=1"
+    },
+    {
+      "id": 17625,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/17625?locale=1"
+    },
+    {
+      "id": 17780,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/17780?locale=1"
+    },
+    {
+      "id": 17904,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/17904?locale=1"
+    },
+    {
+      "id": 17909,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/17909?locale=1"
+    },
+    {
+      "id": 18168,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/18168?locale=1"
+    },
+    {
+      "id": 18263,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/18263?locale=1"
+    },
+    {
+      "id": 18282,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/18282?locale=1"
+    },
+    {
+      "id": 18348,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/18348?locale=1"
+    },
+    {
+      "id": 18403,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/18403?locale=1"
+    },
+    {
+      "id": 18404,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/18404?locale=1"
+    },
+    {
+      "id": 18405,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/18405?locale=1"
+    },
+    {
+      "id": 18406,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/18406?locale=1"
+    },
+    {
+      "id": 18509,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/18509?locale=1"
+    },
+    {
+      "id": 18510,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/18510?locale=1"
+    },
+    {
+      "id": 18511,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/18511?locale=1"
+    },
+    {
+      "id": 18538,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/18538?locale=1"
+    },
+    {
+      "id": 18543,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/18543?locale=1"
+    },
+    {
+      "id": 18608,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/18608?locale=1"
+    },
+    {
+      "id": 18609,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/18609?locale=1"
+    },
+    {
+      "id": 18646,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/18646?locale=1"
+    },
+    {
+      "id": 18665,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/18665?locale=1"
+    },
+    {
+      "id": 18713,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/18713?locale=1"
+    },
+    {
+      "id": 18715,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/18715?locale=1"
+    },
+    {
+      "id": 18814,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/18814?locale=1"
+    },
+    {
+      "id": 18815,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/18815?locale=1"
+    },
+    {
+      "id": 18820,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/18820?locale=1"
+    },
+    {
+      "id": 18821,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/18821?locale=1"
+    },
+    {
+      "id": 18825,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/18825?locale=1"
+    },
+    {
+      "id": 18826,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/18826?locale=1"
+    },
+    {
+      "id": 18827,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/18827?locale=1"
+    },
+    {
+      "id": 18828,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/18828?locale=1"
+    },
+    {
+      "id": 18830,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/18830?locale=1"
+    },
+    {
+      "id": 18831,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/18831?locale=1"
+    },
+    {
+      "id": 18833,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/18833?locale=1"
+    },
+    {
+      "id": 18835,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/18835?locale=1"
+    },
+    {
+      "id": 18836,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/18836?locale=1"
+    },
+    {
+      "id": 18837,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/18837?locale=1"
+    },
+    {
+      "id": 18838,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/18838?locale=1"
+    },
+    {
+      "id": 18840,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/18840?locale=1"
+    },
+    {
+      "id": 18843,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/18843?locale=1"
+    },
+    {
+      "id": 18844,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/18844?locale=1"
+    },
+    {
+      "id": 18847,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/18847?locale=1"
+    },
+    {
+      "id": 18848,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/18848?locale=1"
+    },
+    {
+      "id": 18855,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/18855?locale=1"
+    },
+    {
+      "id": 18860,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/18860?locale=1"
+    },
+    {
+      "id": 18865,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/18865?locale=1"
+    },
+    {
+      "id": 18866,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/18866?locale=1"
+    },
+    {
+      "id": 18867,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/18867?locale=1"
+    },
+    {
+      "id": 18868,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/18868?locale=1"
+    },
+    {
+      "id": 18869,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/18869?locale=1"
+    },
+    {
+      "id": 18871,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/18871?locale=1"
+    },
+    {
+      "id": 18873,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/18873?locale=1"
+    },
+    {
+      "id": 18874,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/18874?locale=1"
+    },
+    {
+      "id": 18876,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/18876?locale=1"
+    },
+    {
+      "id": 18877,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/18877?locale=1"
+    },
+    {
+      "id": 18879,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/18879?locale=1"
+    },
+    {
+      "id": 19138,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19138?locale=1"
+    },
+    {
+      "id": 19140,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19140?locale=1"
+    },
+    {
+      "id": 19147,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19147?locale=1"
+    },
+    {
+      "id": 19148,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19148?locale=1"
+    },
+    {
+      "id": 19149,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19149?locale=1"
+    },
+    {
+      "id": 19156,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19156?locale=1"
+    },
+    {
+      "id": 19157,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19157?locale=1"
+    },
+    {
+      "id": 19162,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19162?locale=1"
+    },
+    {
+      "id": 19163,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19163?locale=1"
+    },
+    {
+      "id": 19164,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19164?locale=1"
+    },
+    {
+      "id": 19165,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19165?locale=1"
+    },
+    {
+      "id": 19166,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19166?locale=1"
+    },
+    {
+      "id": 19167,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19167?locale=1"
+    },
+    {
+      "id": 19168,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19168?locale=1"
+    },
+    {
+      "id": 19169,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19169?locale=1"
+    },
+    {
+      "id": 19170,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19170?locale=1"
+    },
+    {
+      "id": 19287,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19287?locale=1"
+    },
+    {
+      "id": 19288,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19288?locale=1"
+    },
+    {
+      "id": 19289,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19289?locale=1"
+    },
+    {
+      "id": 19290,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19290?locale=1"
+    },
+    {
+      "id": 19308,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19308?locale=1"
+    },
+    {
+      "id": 19309,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19309?locale=1"
+    },
+    {
+      "id": 19310,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19310?locale=1"
+    },
+    {
+      "id": 19311,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19311?locale=1"
+    },
+    {
+      "id": 19312,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19312?locale=1"
+    },
+    {
+      "id": 19315,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19315?locale=1"
+    },
+    {
+      "id": 19321,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19321?locale=1"
+    },
+    {
+      "id": 19323,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19323?locale=1"
+    },
+    {
+      "id": 19324,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19324?locale=1"
+    },
+    {
+      "id": 19325,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19325?locale=1"
+    },
+    {
+      "id": 19336,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19336?locale=1"
+    },
+    {
+      "id": 19337,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19337?locale=1"
+    },
+    {
+      "id": 19339,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19339?locale=1"
+    },
+    {
+      "id": 19340,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19340?locale=1"
+    },
+    {
+      "id": 19341,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19341?locale=1"
+    },
+    {
+      "id": 19342,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19342?locale=1"
+    },
+    {
+      "id": 19343,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19343?locale=1"
+    },
+    {
+      "id": 19344,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19344?locale=1"
+    },
+    {
+      "id": 19345,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19345?locale=1"
+    },
+    {
+      "id": 19366,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19366?locale=1"
+    },
+    {
+      "id": 19371,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19371?locale=1"
+    },
+    {
+      "id": 19376,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19376?locale=1"
+    },
+    {
+      "id": 19377,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19377?locale=1"
+    },
+    {
+      "id": 19379,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19379?locale=1"
+    },
+    {
+      "id": 19382,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19382?locale=1"
+    },
+    {
+      "id": 19383,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19383?locale=1"
+    },
+    {
+      "id": 19384,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19384?locale=1"
+    },
+    {
+      "id": 19392,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19392?locale=1"
+    },
+    {
+      "id": 19395,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19395?locale=1"
+    },
+    {
+      "id": 19397,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19397?locale=1"
+    },
+    {
+      "id": 19403,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19403?locale=1"
+    },
+    {
+      "id": 19406,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19406?locale=1"
+    },
+    {
+      "id": 19426,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19426?locale=1"
+    },
+    {
+      "id": 19431,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19431?locale=1"
+    },
+    {
+      "id": 19432,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19432?locale=1"
+    },
+    {
+      "id": 19434,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19434?locale=1"
+    },
+    {
+      "id": 19491,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19491?locale=1"
+    },
+    {
+      "id": 19577,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19577?locale=1"
+    },
+    {
+      "id": 19578,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19578?locale=1"
+    },
+    {
+      "id": 19580,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19580?locale=1"
+    },
+    {
+      "id": 19581,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19581?locale=1"
+    },
+    {
+      "id": 19582,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19582?locale=1"
+    },
+    {
+      "id": 19583,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19583?locale=1"
+    },
+    {
+      "id": 19584,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19584?locale=1"
+    },
+    {
+      "id": 19587,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19587?locale=1"
+    },
+    {
+      "id": 19588,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19588?locale=1"
+    },
+    {
+      "id": 19589,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19589?locale=1"
+    },
+    {
+      "id": 19590,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19590?locale=1"
+    },
+    {
+      "id": 19594,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19594?locale=1"
+    },
+    {
+      "id": 19595,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19595?locale=1"
+    },
+    {
+      "id": 19596,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19596?locale=1"
+    },
+    {
+      "id": 19597,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19597?locale=1"
+    },
+    {
+      "id": 19601,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19601?locale=1"
+    },
+    {
+      "id": 19605,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19605?locale=1"
+    },
+    {
+      "id": 19609,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19609?locale=1"
+    },
+    {
+      "id": 19613,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19613?locale=1"
+    },
+    {
+      "id": 19617,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19617?locale=1"
+    },
+    {
+      "id": 19621,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19621?locale=1"
+    },
+    {
+      "id": 19822,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19822?locale=1"
+    },
+    {
+      "id": 19823,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19823?locale=1"
+    },
+    {
+      "id": 19824,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19824?locale=1"
+    },
+    {
+      "id": 19825,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19825?locale=1"
+    },
+    {
+      "id": 19826,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19826?locale=1"
+    },
+    {
+      "id": 19827,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19827?locale=1"
+    },
+    {
+      "id": 19828,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19828?locale=1"
+    },
+    {
+      "id": 19829,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19829?locale=1"
+    },
+    {
+      "id": 19830,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19830?locale=1"
+    },
+    {
+      "id": 19831,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19831?locale=1"
+    },
+    {
+      "id": 19832,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19832?locale=1"
+    },
+    {
+      "id": 19833,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19833?locale=1"
+    },
+    {
+      "id": 19834,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19834?locale=1"
+    },
+    {
+      "id": 19835,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19835?locale=1"
+    },
+    {
+      "id": 19836,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19836?locale=1"
+    },
+    {
+      "id": 19838,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19838?locale=1"
+    },
+    {
+      "id": 19839,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19839?locale=1"
+    },
+    {
+      "id": 19840,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19840?locale=1"
+    },
+    {
+      "id": 19841,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19841?locale=1"
+    },
+    {
+      "id": 19842,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19842?locale=1"
+    },
+    {
+      "id": 19843,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19843?locale=1"
+    },
+    {
+      "id": 19845,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19845?locale=1"
+    },
+    {
+      "id": 19846,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19846?locale=1"
+    },
+    {
+      "id": 19848,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19848?locale=1"
+    },
+    {
+      "id": 19849,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19849?locale=1"
+    },
+    {
+      "id": 19884,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19884?locale=1"
+    },
+    {
+      "id": 19948,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19948?locale=1"
+    },
+    {
+      "id": 19949,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19949?locale=1"
+    },
+    {
+      "id": 19950,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19950?locale=1"
+    },
+    {
+      "id": 19951,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19951?locale=1"
+    },
+    {
+      "id": 19952,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19952?locale=1"
+    },
+    {
+      "id": 19953,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19953?locale=1"
+    },
+    {
+      "id": 19954,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19954?locale=1"
+    },
+    {
+      "id": 19955,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19955?locale=1"
+    },
+    {
+      "id": 19956,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19956?locale=1"
+    },
+    {
+      "id": 19957,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19957?locale=1"
+    },
+    {
+      "id": 19958,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19958?locale=1"
+    },
+    {
+      "id": 19959,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/19959?locale=1"
+    },
+    {
+      "id": 20033,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/20033?locale=1"
+    },
+    {
+      "id": 20034,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/20034?locale=1"
+    },
+    {
+      "id": 20039,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/20039?locale=1"
+    },
+    {
+      "id": 20055,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/20055?locale=1"
+    },
+    {
+      "id": 20056,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/20056?locale=1"
+    },
+    {
+      "id": 20057,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/20057?locale=1"
+    },
+    {
+      "id": 20058,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/20058?locale=1"
+    },
+    {
+      "id": 20059,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/20059?locale=1"
+    },
+    {
+      "id": 20060,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/20060?locale=1"
+    },
+    {
+      "id": 20061,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/20061?locale=1"
+    },
+    {
+      "id": 20068,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/20068?locale=1"
+    },
+    {
+      "id": 20069,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/20069?locale=1"
+    },
+    {
+      "id": 20070,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/20070?locale=1"
+    },
+    {
+      "id": 20073,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/20073?locale=1"
+    },
+    {
+      "id": 20133,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/20133?locale=1"
+    },
+    {
+      "id": 20134,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/20134?locale=1"
+    },
+    {
+      "id": 20158,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/20158?locale=1"
+    },
+    {
+      "id": 20175,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/20175?locale=1"
+    },
+    {
+      "id": 20176,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/20176?locale=1"
+    },
+    {
+      "id": 20184,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/20184?locale=1"
+    },
+    {
+      "id": 20194,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/20194?locale=1"
+    },
+    {
+      "id": 20203,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/20203?locale=1"
+    },
+    {
+      "id": 20212,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/20212?locale=1"
+    },
+    {
+      "id": 20214,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/20214?locale=1"
+    },
+    {
+      "id": 20220,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/20220?locale=1"
+    },
+    {
+      "id": 20380,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/20380?locale=1"
+    },
+    {
+      "id": 20580,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/20580?locale=1"
+    },
+    {
+      "id": 20600,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/20600?locale=1"
+    },
+    {
+      "id": 20622,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/20622?locale=1"
+    },
+    {
+      "id": 20624,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/20624?locale=1"
+    },
+    {
+      "id": 20632,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/20632?locale=1"
+    },
+    {
+      "id": 20636,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/20636?locale=1"
+    },
+    {
+      "id": 20639,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/20639?locale=1"
+    },
+    {
+      "id": 20682,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/20682?locale=1"
+    },
+    {
+      "id": 20685,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/20685?locale=1"
+    },
+    {
+      "id": 21126,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21126?locale=1"
+    },
+    {
+      "id": 21134,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21134?locale=1"
+    },
+    {
+      "id": 21180,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21180?locale=1"
+    },
+    {
+      "id": 21184,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21184?locale=1"
+    },
+    {
+      "id": 21185,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21185?locale=1"
+    },
+    {
+      "id": 21186,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21186?locale=1"
+    },
+    {
+      "id": 21188,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21188?locale=1"
+    },
+    {
+      "id": 21189,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21189?locale=1"
+    },
+    {
+      "id": 21190,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21190?locale=1"
+    },
+    {
+      "id": 21196,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21196?locale=1"
+    },
+    {
+      "id": 21197,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21197?locale=1"
+    },
+    {
+      "id": 21198,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21198?locale=1"
+    },
+    {
+      "id": 21199,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21199?locale=1"
+    },
+    {
+      "id": 21200,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21200?locale=1"
+    },
+    {
+      "id": 21201,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21201?locale=1"
+    },
+    {
+      "id": 21202,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21202?locale=1"
+    },
+    {
+      "id": 21203,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21203?locale=1"
+    },
+    {
+      "id": 21204,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21204?locale=1"
+    },
+    {
+      "id": 21205,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21205?locale=1"
+    },
+    {
+      "id": 21206,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21206?locale=1"
+    },
+    {
+      "id": 21207,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21207?locale=1"
+    },
+    {
+      "id": 21208,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21208?locale=1"
+    },
+    {
+      "id": 21209,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21209?locale=1"
+    },
+    {
+      "id": 21210,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21210?locale=1"
+    },
+    {
+      "id": 21242,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21242?locale=1"
+    },
+    {
+      "id": 21244,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21244?locale=1"
+    },
+    {
+      "id": 21268,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21268?locale=1"
+    },
+    {
+      "id": 21269,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21269?locale=1"
+    },
+    {
+      "id": 21272,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21272?locale=1"
+    },
+    {
+      "id": 21273,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21273?locale=1"
+    },
+    {
+      "id": 21275,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21275?locale=1"
+    },
+    {
+      "id": 21326,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21326?locale=1"
+    },
+    {
+      "id": 21329,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21329?locale=1"
+    },
+    {
+      "id": 21330,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21330?locale=1"
+    },
+    {
+      "id": 21331,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21331?locale=1"
+    },
+    {
+      "id": 21332,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21332?locale=1"
+    },
+    {
+      "id": 21333,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21333?locale=1"
+    },
+    {
+      "id": 21334,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21334?locale=1"
+    },
+    {
+      "id": 21335,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21335?locale=1"
+    },
+    {
+      "id": 21336,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21336?locale=1"
+    },
+    {
+      "id": 21337,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21337?locale=1"
+    },
+    {
+      "id": 21338,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21338?locale=1"
+    },
+    {
+      "id": 21343,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21343?locale=1"
+    },
+    {
+      "id": 21344,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21344?locale=1"
+    },
+    {
+      "id": 21345,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21345?locale=1"
+    },
+    {
+      "id": 21346,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21346?locale=1"
+    },
+    {
+      "id": 21347,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21347?locale=1"
+    },
+    {
+      "id": 21348,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21348?locale=1"
+    },
+    {
+      "id": 21349,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21349?locale=1"
+    },
+    {
+      "id": 21350,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21350?locale=1"
+    },
+    {
+      "id": 21351,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21351?locale=1"
+    },
+    {
+      "id": 21352,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21352?locale=1"
+    },
+    {
+      "id": 21353,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21353?locale=1"
+    },
+    {
+      "id": 21354,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21354?locale=1"
+    },
+    {
+      "id": 21355,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21355?locale=1"
+    },
+    {
+      "id": 21356,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21356?locale=1"
+    },
+    {
+      "id": 21357,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21357?locale=1"
+    },
+    {
+      "id": 21359,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21359?locale=1"
+    },
+    {
+      "id": 21360,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21360?locale=1"
+    },
+    {
+      "id": 21361,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21361?locale=1"
+    },
+    {
+      "id": 21362,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21362?locale=1"
+    },
+    {
+      "id": 21364,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21364?locale=1"
+    },
+    {
+      "id": 21365,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21365?locale=1"
+    },
+    {
+      "id": 21366,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21366?locale=1"
+    },
+    {
+      "id": 21367,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21367?locale=1"
+    },
+    {
+      "id": 21368,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21368?locale=1"
+    },
+    {
+      "id": 21370,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21370?locale=1"
+    },
+    {
+      "id": 21372,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21372?locale=1"
+    },
+    {
+      "id": 21373,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21373?locale=1"
+    },
+    {
+      "id": 21374,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21374?locale=1"
+    },
+    {
+      "id": 21375,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21375?locale=1"
+    },
+    {
+      "id": 21376,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21376?locale=1"
+    },
+    {
+      "id": 21387,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21387?locale=1"
+    },
+    {
+      "id": 21388,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21388?locale=1"
+    },
+    {
+      "id": 21389,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21389?locale=1"
+    },
+    {
+      "id": 21390,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21390?locale=1"
+    },
+    {
+      "id": 21391,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21391?locale=1"
+    },
+    {
+      "id": 21392,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21392?locale=1"
+    },
+    {
+      "id": 21393,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21393?locale=1"
+    },
+    {
+      "id": 21394,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21394?locale=1"
+    },
+    {
+      "id": 21395,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21395?locale=1"
+    },
+    {
+      "id": 21396,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21396?locale=1"
+    },
+    {
+      "id": 21397,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21397?locale=1"
+    },
+    {
+      "id": 21398,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21398?locale=1"
+    },
+    {
+      "id": 21399,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21399?locale=1"
+    },
+    {
+      "id": 21400,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21400?locale=1"
+    },
+    {
+      "id": 21401,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21401?locale=1"
+    },
+    {
+      "id": 21402,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21402?locale=1"
+    },
+    {
+      "id": 21403,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21403?locale=1"
+    },
+    {
+      "id": 21404,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21404?locale=1"
+    },
+    {
+      "id": 21405,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21405?locale=1"
+    },
+    {
+      "id": 21406,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21406?locale=1"
+    },
+    {
+      "id": 21407,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21407?locale=1"
+    },
+    {
+      "id": 21408,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21408?locale=1"
+    },
+    {
+      "id": 21409,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21409?locale=1"
+    },
+    {
+      "id": 21410,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21410?locale=1"
+    },
+    {
+      "id": 21411,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21411?locale=1"
+    },
+    {
+      "id": 21412,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21412?locale=1"
+    },
+    {
+      "id": 21413,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21413?locale=1"
+    },
+    {
+      "id": 21414,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21414?locale=1"
+    },
+    {
+      "id": 21415,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21415?locale=1"
+    },
+    {
+      "id": 21416,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21416?locale=1"
+    },
+    {
+      "id": 21417,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21417?locale=1"
+    },
+    {
+      "id": 21418,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21418?locale=1"
+    },
+    {
+      "id": 21504,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21504?locale=1"
+    },
+    {
+      "id": 21505,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21505?locale=1"
+    },
+    {
+      "id": 21506,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21506?locale=1"
+    },
+    {
+      "id": 21507,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21507?locale=1"
+    },
+    {
+      "id": 21517,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21517?locale=1"
+    },
+    {
+      "id": 21520,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21520?locale=1"
+    },
+    {
+      "id": 21521,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21521?locale=1"
+    },
+    {
+      "id": 21522,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21522?locale=1"
+    },
+    {
+      "id": 21523,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21523?locale=1"
+    },
+    {
+      "id": 21526,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21526?locale=1"
+    },
+    {
+      "id": 21527,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21527?locale=1"
+    },
+    {
+      "id": 21529,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21529?locale=1"
+    },
+    {
+      "id": 21530,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21530?locale=1"
+    },
+    {
+      "id": 21531,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21531?locale=1"
+    },
+    {
+      "id": 21532,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21532?locale=1"
+    },
+    {
+      "id": 21563,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21563?locale=1"
+    },
+    {
+      "id": 21579,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21579?locale=1"
+    },
+    {
+      "id": 21581,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21581?locale=1"
+    },
+    {
+      "id": 21582,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21582?locale=1"
+    },
+    {
+      "id": 21583,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21583?locale=1"
+    },
+    {
+      "id": 21584,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21584?locale=1"
+    },
+    {
+      "id": 21585,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21585?locale=1"
+    },
+    {
+      "id": 21586,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21586?locale=1"
+    },
+    {
+      "id": 21587,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21587?locale=1"
+    },
+    {
+      "id": 21588,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21588?locale=1"
+    },
+    {
+      "id": 21594,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21594?locale=1"
+    },
+    {
+      "id": 21596,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21596?locale=1"
+    },
+    {
+      "id": 21597,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21597?locale=1"
+    },
+    {
+      "id": 21598,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21598?locale=1"
+    },
+    {
+      "id": 21600,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21600?locale=1"
+    },
+    {
+      "id": 21601,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21601?locale=1"
+    },
+    {
+      "id": 21602,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21602?locale=1"
+    },
+    {
+      "id": 21604,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21604?locale=1"
+    },
+    {
+      "id": 21605,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21605?locale=1"
+    },
+    {
+      "id": 21606,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21606?locale=1"
+    },
+    {
+      "id": 21607,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21607?locale=1"
+    },
+    {
+      "id": 21608,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21608?locale=1"
+    },
+    {
+      "id": 21609,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21609?locale=1"
+    },
+    {
+      "id": 21610,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21610?locale=1"
+    },
+    {
+      "id": 21611,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21611?locale=1"
+    },
+    {
+      "id": 21612,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21612?locale=1"
+    },
+    {
+      "id": 21613,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21613?locale=1"
+    },
+    {
+      "id": 21614,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21614?locale=1"
+    },
+    {
+      "id": 21615,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21615?locale=1"
+    },
+    {
+      "id": 21616,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21616?locale=1"
+    },
+    {
+      "id": 21618,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21618?locale=1"
+    },
+    {
+      "id": 21619,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21619?locale=1"
+    },
+    {
+      "id": 21620,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21620?locale=1"
+    },
+    {
+      "id": 21622,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21622?locale=1"
+    },
+    {
+      "id": 21623,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21623?locale=1"
+    },
+    {
+      "id": 21624,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21624?locale=1"
+    },
+    {
+      "id": 21625,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21625?locale=1"
+    },
+    {
+      "id": 21639,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21639?locale=1"
+    },
+    {
+      "id": 21645,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21645?locale=1"
+    },
+    {
+      "id": 21647,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21647?locale=1"
+    },
+    {
+      "id": 21648,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21648?locale=1"
+    },
+    {
+      "id": 21650,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21650?locale=1"
+    },
+    {
+      "id": 21663,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21663?locale=1"
+    },
+    {
+      "id": 21664,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21664?locale=1"
+    },
+    {
+      "id": 21665,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21665?locale=1"
+    },
+    {
+      "id": 21667,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21667?locale=1"
+    },
+    {
+      "id": 21669,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21669?locale=1"
+    },
+    {
+      "id": 21670,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21670?locale=1"
+    },
+    {
+      "id": 21672,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21672?locale=1"
+    },
+    {
+      "id": 21674,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21674?locale=1"
+    },
+    {
+      "id": 21677,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21677?locale=1"
+    },
+    {
+      "id": 21678,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21678?locale=1"
+    },
+    {
+      "id": 21681,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21681?locale=1"
+    },
+    {
+      "id": 21685,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21685?locale=1"
+    },
+    {
+      "id": 21687,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21687?locale=1"
+    },
+    {
+      "id": 21690,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21690?locale=1"
+    },
+    {
+      "id": 21693,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21693?locale=1"
+    },
+    {
+      "id": 21694,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21694?locale=1"
+    },
+    {
+      "id": 21695,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21695?locale=1"
+    },
+    {
+      "id": 21700,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21700?locale=1"
+    },
+    {
+      "id": 21702,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21702?locale=1"
+    },
+    {
+      "id": 21707,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21707?locale=1"
+    },
+    {
+      "id": 21709,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21709?locale=1"
+    },
+    {
+      "id": 21710,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21710?locale=1"
+    },
+    {
+      "id": 21712,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21712?locale=1"
+    },
+    {
+      "id": 21836,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21836?locale=1"
+    },
+    {
+      "id": 21839,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21839?locale=1"
+    },
+    {
+      "id": 21888,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21888?locale=1"
+    },
+    {
+      "id": 21890,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21890?locale=1"
+    },
+    {
+      "id": 21891,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/21891?locale=1"
+    },
+    {
+      "id": 22191,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22191?locale=1"
+    },
+    {
+      "id": 22194,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22194?locale=1"
+    },
+    {
+      "id": 22196,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22196?locale=1"
+    },
+    {
+      "id": 22198,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22198?locale=1"
+    },
+    {
+      "id": 22383,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22383?locale=1"
+    },
+    {
+      "id": 22384,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22384?locale=1"
+    },
+    {
+      "id": 22385,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22385?locale=1"
+    },
+    {
+      "id": 22396,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22396?locale=1"
+    },
+    {
+      "id": 22399,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22399?locale=1"
+    },
+    {
+      "id": 22402,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22402?locale=1"
+    },
+    {
+      "id": 22416,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22416?locale=1"
+    },
+    {
+      "id": 22417,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22417?locale=1"
+    },
+    {
+      "id": 22418,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22418?locale=1"
+    },
+    {
+      "id": 22419,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22419?locale=1"
+    },
+    {
+      "id": 22420,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22420?locale=1"
+    },
+    {
+      "id": 22421,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22421?locale=1"
+    },
+    {
+      "id": 22422,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22422?locale=1"
+    },
+    {
+      "id": 22423,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22423?locale=1"
+    },
+    {
+      "id": 22424,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22424?locale=1"
+    },
+    {
+      "id": 22425,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22425?locale=1"
+    },
+    {
+      "id": 22426,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22426?locale=1"
+    },
+    {
+      "id": 22427,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22427?locale=1"
+    },
+    {
+      "id": 22428,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22428?locale=1"
+    },
+    {
+      "id": 22429,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22429?locale=1"
+    },
+    {
+      "id": 22430,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22430?locale=1"
+    },
+    {
+      "id": 22431,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22431?locale=1"
+    },
+    {
+      "id": 22436,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22436?locale=1"
+    },
+    {
+      "id": 22437,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22437?locale=1"
+    },
+    {
+      "id": 22438,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22438?locale=1"
+    },
+    {
+      "id": 22439,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22439?locale=1"
+    },
+    {
+      "id": 22440,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22440?locale=1"
+    },
+    {
+      "id": 22441,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22441?locale=1"
+    },
+    {
+      "id": 22442,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22442?locale=1"
+    },
+    {
+      "id": 22443,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22443?locale=1"
+    },
+    {
+      "id": 22464,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22464?locale=1"
+    },
+    {
+      "id": 22465,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22465?locale=1"
+    },
+    {
+      "id": 22466,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22466?locale=1"
+    },
+    {
+      "id": 22467,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22467?locale=1"
+    },
+    {
+      "id": 22468,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22468?locale=1"
+    },
+    {
+      "id": 22469,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22469?locale=1"
+    },
+    {
+      "id": 22470,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22470?locale=1"
+    },
+    {
+      "id": 22471,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22471?locale=1"
+    },
+    {
+      "id": 22476,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22476?locale=1"
+    },
+    {
+      "id": 22477,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22477?locale=1"
+    },
+    {
+      "id": 22478,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22478?locale=1"
+    },
+    {
+      "id": 22479,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22479?locale=1"
+    },
+    {
+      "id": 22480,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22480?locale=1"
+    },
+    {
+      "id": 22481,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22481?locale=1"
+    },
+    {
+      "id": 22482,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22482?locale=1"
+    },
+    {
+      "id": 22483,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22483?locale=1"
+    },
+    {
+      "id": 22488,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22488?locale=1"
+    },
+    {
+      "id": 22489,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22489?locale=1"
+    },
+    {
+      "id": 22490,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22490?locale=1"
+    },
+    {
+      "id": 22491,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22491?locale=1"
+    },
+    {
+      "id": 22492,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22492?locale=1"
+    },
+    {
+      "id": 22493,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22493?locale=1"
+    },
+    {
+      "id": 22494,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22494?locale=1"
+    },
+    {
+      "id": 22495,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22495?locale=1"
+    },
+    {
+      "id": 22496,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22496?locale=1"
+    },
+    {
+      "id": 22497,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22497?locale=1"
+    },
+    {
+      "id": 22498,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22498?locale=1"
+    },
+    {
+      "id": 22499,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22499?locale=1"
+    },
+    {
+      "id": 22500,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22500?locale=1"
+    },
+    {
+      "id": 22501,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22501?locale=1"
+    },
+    {
+      "id": 22502,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22502?locale=1"
+    },
+    {
+      "id": 22503,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22503?locale=1"
+    },
+    {
+      "id": 22504,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22504?locale=1"
+    },
+    {
+      "id": 22505,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22505?locale=1"
+    },
+    {
+      "id": 22506,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22506?locale=1"
+    },
+    {
+      "id": 22507,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22507?locale=1"
+    },
+    {
+      "id": 22508,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22508?locale=1"
+    },
+    {
+      "id": 22509,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22509?locale=1"
+    },
+    {
+      "id": 22510,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22510?locale=1"
+    },
+    {
+      "id": 22511,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22511?locale=1"
+    },
+    {
+      "id": 22512,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22512?locale=1"
+    },
+    {
+      "id": 22513,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22513?locale=1"
+    },
+    {
+      "id": 22514,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22514?locale=1"
+    },
+    {
+      "id": 22515,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22515?locale=1"
+    },
+    {
+      "id": 22516,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22516?locale=1"
+    },
+    {
+      "id": 22517,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22517?locale=1"
+    },
+    {
+      "id": 22518,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22518?locale=1"
+    },
+    {
+      "id": 22519,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22519?locale=1"
+    },
+    {
+      "id": 22651,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22651?locale=1"
+    },
+    {
+      "id": 22652,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22652?locale=1"
+    },
+    {
+      "id": 22654,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22654?locale=1"
+    },
+    {
+      "id": 22655,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22655?locale=1"
+    },
+    {
+      "id": 22656,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22656?locale=1"
+    },
+    {
+      "id": 22657,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22657?locale=1"
+    },
+    {
+      "id": 22658,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22658?locale=1"
+    },
+    {
+      "id": 22659,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22659?locale=1"
+    },
+    {
+      "id": 22661,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22661?locale=1"
+    },
+    {
+      "id": 22662,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22662?locale=1"
+    },
+    {
+      "id": 22663,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22663?locale=1"
+    },
+    {
+      "id": 22664,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22664?locale=1"
+    },
+    {
+      "id": 22665,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22665?locale=1"
+    },
+    {
+      "id": 22666,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22666?locale=1"
+    },
+    {
+      "id": 22667,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22667?locale=1"
+    },
+    {
+      "id": 22668,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22668?locale=1"
+    },
+    {
+      "id": 22669,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22669?locale=1"
+    },
+    {
+      "id": 22670,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22670?locale=1"
+    },
+    {
+      "id": 22671,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22671?locale=1"
+    },
+    {
+      "id": 22672,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22672?locale=1"
+    },
+    {
+      "id": 22673,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22673?locale=1"
+    },
+    {
+      "id": 22676,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22676?locale=1"
+    },
+    {
+      "id": 22678,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22678?locale=1"
+    },
+    {
+      "id": 22699,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22699?locale=1"
+    },
+    {
+      "id": 22700,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22700?locale=1"
+    },
+    {
+      "id": 22701,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22701?locale=1"
+    },
+    {
+      "id": 22702,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22702?locale=1"
+    },
+    {
+      "id": 22707,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22707?locale=1"
+    },
+    {
+      "id": 22732,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22732?locale=1"
+    },
+    {
+      "id": 22740,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22740?locale=1"
+    },
+    {
+      "id": 22741,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22741?locale=1"
+    },
+    {
+      "id": 22747,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22747?locale=1"
+    },
+    {
+      "id": 22748,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22748?locale=1"
+    },
+    {
+      "id": 22749,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22749?locale=1"
+    },
+    {
+      "id": 22750,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22750?locale=1"
+    },
+    {
+      "id": 22752,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22752?locale=1"
+    },
+    {
+      "id": 22753,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22753?locale=1"
+    },
+    {
+      "id": 22935,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22935?locale=1"
+    },
+    {
+      "id": 22939,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22939?locale=1"
+    },
+    {
+      "id": 22940,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22940?locale=1"
+    },
+    {
+      "id": 22941,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22941?locale=1"
+    },
+    {
+      "id": 22943,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22943?locale=1"
+    },
+    {
+      "id": 22947,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22947?locale=1"
+    },
+    {
+      "id": 22954,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22954?locale=1"
+    },
+    {
+      "id": 22961,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22961?locale=1"
+    },
+    {
+      "id": 22967,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22967?locale=1"
+    },
+    {
+      "id": 22968,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22968?locale=1"
+    },
+    {
+      "id": 22981,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/22981?locale=1"
+    },
+    {
+      "id": 23001,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/23001?locale=1"
+    },
+    {
+      "id": 23004,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/23004?locale=1"
+    },
+    {
+      "id": 23005,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/23005?locale=1"
+    },
+    {
+      "id": 23006,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/23006?locale=1"
+    },
+    {
+      "id": 23018,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/23018?locale=1"
+    },
+    {
+      "id": 23019,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/23019?locale=1"
+    },
+    {
+      "id": 23020,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/23020?locale=1"
+    },
+    {
+      "id": 23023,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/23023?locale=1"
+    },
+    {
+      "id": 23025,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/23025?locale=1"
+    },
+    {
+      "id": 23027,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/23027?locale=1"
+    },
+    {
+      "id": 23028,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/23028?locale=1"
+    },
+    {
+      "id": 23031,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/23031?locale=1"
+    },
+    {
+      "id": 23032,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/23032?locale=1"
+    },
+    {
+      "id": 23033,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/23033?locale=1"
+    },
+    {
+      "id": 23036,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/23036?locale=1"
+    },
+    {
+      "id": 23037,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/23037?locale=1"
+    },
+    {
+      "id": 23038,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/23038?locale=1"
+    },
+    {
+      "id": 23040,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/23040?locale=1"
+    },
+    {
+      "id": 23041,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/23041?locale=1"
+    },
+    {
+      "id": 23042,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/23042?locale=1"
+    },
+    {
+      "id": 23046,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/23046?locale=1"
+    },
+    {
+      "id": 23047,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/23047?locale=1"
+    },
+    {
+      "id": 23053,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/23053?locale=1"
+    },
+    {
+      "id": 23057,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/23057?locale=1"
+    },
+    {
+      "id": 23058,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/23058?locale=1"
+    },
+    {
+      "id": 23059,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/23059?locale=1"
+    },
+    {
+      "id": 23060,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/23060?locale=1"
+    },
+    {
+      "id": 23061,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/23061?locale=1"
+    },
+    {
+      "id": 23062,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/23062?locale=1"
+    },
+    {
+      "id": 23063,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/23063?locale=1"
+    },
+    {
+      "id": 23064,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/23064?locale=1"
+    },
+    {
+      "id": 23065,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/23065?locale=1"
+    },
+    {
+      "id": 23066,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/23066?locale=1"
+    },
+    {
+      "id": 23067,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/23067?locale=1"
+    },
+    {
+      "id": 23206,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/23206?locale=1"
+    },
+    {
+      "id": 23207,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/23207?locale=1"
+    },
+    {
+      "id": 23237,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/23237?locale=1"
+    },
+    {
+      "id": 23451,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/23451?locale=1"
+    },
+    {
+      "id": 23452,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/23452?locale=1"
+    },
+    {
+      "id": 23453,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/23453?locale=1"
+    },
+    {
+      "id": 23454,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/23454?locale=1"
+    },
+    {
+      "id": 23455,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/23455?locale=1"
+    },
+    {
+      "id": 23456,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/23456?locale=1"
+    },
+    {
+      "id": 23464,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/23464?locale=1"
+    },
+    {
+      "id": 23465,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/23465?locale=1"
+    },
+    {
+      "id": 23466,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/23466?locale=1"
+    },
+    {
+      "id": 23467,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/23467?locale=1"
+    },
+    {
+      "id": 23468,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/23468?locale=1"
+    },
+    {
+      "id": 23469,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/23469?locale=1"
+    },
+    {
+      "id": 23557,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/23557?locale=1"
+    },
+    {
+      "id": 23558,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/23558?locale=1"
+    },
+    {
+      "id": 23570,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/23570?locale=1"
+    },
+    {
+      "id": 23705,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/23705?locale=1"
+    },
+    {
+      "id": 191312,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/191312?locale=1"
+    },
+    {
+      "id": 191481,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/191481?locale=1"
+    },
+    {
+      "id": 226773,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226773?locale=1"
+    },
+    {
+      "id": 226774,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226774?locale=1"
+    },
+    {
+      "id": 226776,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226776?locale=1"
+    },
+    {
+      "id": 226777,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226777?locale=1"
+    },
+    {
+      "id": 226781,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226781?locale=1"
+    },
+    {
+      "id": 226783,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226783?locale=1"
+    },
+    {
+      "id": 226784,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226784?locale=1"
+    },
+    {
+      "id": 226786,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226786?locale=1"
+    },
+    {
+      "id": 226792,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226792?locale=1"
+    },
+    {
+      "id": 226793,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226793?locale=1"
+    },
+    {
+      "id": 226794,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226794?locale=1"
+    },
+    {
+      "id": 226795,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226795?locale=1"
+    },
+    {
+      "id": 226801,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226801?locale=1"
+    },
+    {
+      "id": 226802,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226802?locale=1"
+    },
+    {
+      "id": 226803,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226803?locale=1"
+    },
+    {
+      "id": 226804,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226804?locale=1"
+    },
+    {
+      "id": 226825,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226825?locale=1"
+    },
+    {
+      "id": 226828,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226828?locale=1"
+    },
+    {
+      "id": 226829,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226829?locale=1"
+    },
+    {
+      "id": 226831,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226831?locale=1"
+    },
+    {
+      "id": 226857,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226857?locale=1"
+    },
+    {
+      "id": 226860,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226860?locale=1"
+    },
+    {
+      "id": 226861,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226861?locale=1"
+    },
+    {
+      "id": 226862,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226862?locale=1"
+    },
+    {
+      "id": 226869,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226869?locale=1"
+    },
+    {
+      "id": 226870,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226870?locale=1"
+    },
+    {
+      "id": 226871,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226871?locale=1"
+    },
+    {
+      "id": 226872,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226872?locale=1"
+    },
+    {
+      "id": 226881,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226881?locale=1"
+    },
+    {
+      "id": 226883,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226883?locale=1"
+    },
+    {
+      "id": 226886,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226886?locale=1"
+    },
+    {
+      "id": 226887,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226887?locale=1"
+    },
+    {
+      "id": 226906,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226906?locale=1"
+    },
+    {
+      "id": 226908,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226908?locale=1"
+    },
+    {
+      "id": 226909,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226909?locale=1"
+    },
+    {
+      "id": 226911,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226911?locale=1"
+    },
+    {
+      "id": 226930,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226930?locale=1"
+    },
+    {
+      "id": 226931,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226931?locale=1"
+    },
+    {
+      "id": 226932,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226932?locale=1"
+    },
+    {
+      "id": 226935,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226935?locale=1"
+    },
+    {
+      "id": 226945,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226945?locale=1"
+    },
+    {
+      "id": 226947,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226947?locale=1"
+    },
+    {
+      "id": 226950,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226950?locale=1"
+    },
+    {
+      "id": 226952,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226952?locale=1"
+    },
+    {
+      "id": 226957,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226957?locale=1"
+    },
+    {
+      "id": 226958,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226958?locale=1"
+    },
+    {
+      "id": 226959,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226959?locale=1"
+    },
+    {
+      "id": 226960,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226960?locale=1"
+    },
+    {
+      "id": 226973,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226973?locale=1"
+    },
+    {
+      "id": 226974,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226974?locale=1"
+    },
+    {
+      "id": 226975,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226975?locale=1"
+    },
+    {
+      "id": 226976,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226976?locale=1"
+    },
+    {
+      "id": 226981,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226981?locale=1"
+    },
+    {
+      "id": 226982,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226982?locale=1"
+    },
+    {
+      "id": 226983,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226983?locale=1"
+    },
+    {
+      "id": 226984,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226984?locale=1"
+    },
+    {
+      "id": 226989,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226989?locale=1"
+    },
+    {
+      "id": 226990,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226990?locale=1"
+    },
+    {
+      "id": 226991,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226991?locale=1"
+    },
+    {
+      "id": 226992,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/226992?locale=1"
+    },
+    {
+      "id": 227002,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/227002?locale=1"
+    },
+    {
+      "id": 227004,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/227004?locale=1"
+    },
+    {
+      "id": 227006,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/227006?locale=1"
+    },
+    {
+      "id": 227007,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/227007?locale=1"
+    },
+    {
+      "id": 227013,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/227013?locale=1"
+    },
+    {
+      "id": 227014,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/227014?locale=1"
+    },
+    {
+      "id": 227015,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/227015?locale=1"
+    },
+    {
+      "id": 227016,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/227016?locale=1"
+    },
+    {
+      "id": 227021,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/227021?locale=1"
+    },
+    {
+      "id": 227022,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/227022?locale=1"
+    },
+    {
+      "id": 227023,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/227023?locale=1"
+    },
+    {
+      "id": 227024,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/227024?locale=1"
+    },
+    {
+      "id": 234819,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/234819?locale=1"
+    },
+    {
+      "id": 235044,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/235044?locale=1"
+    },
+    {
+      "id": 250598,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/250598?locale=1"
+    },
+    {
+      "id": 250599,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/250599?locale=1"
+    },
+    {
+      "id": 250600,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/250600?locale=1"
+    },
+    {
+      "id": 250601,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/250601?locale=1"
+    },
+    {
+      "id": 252483,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/252483?locale=1"
+    },
+    {
+      "id": 252484,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/252484?locale=1"
+    },
+    {
+      "id": 252485,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/252485?locale=1"
+    },
+    {
+      "id": 252486,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/252486?locale=1"
+    },
+    {
+      "id": 252561,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/252561?locale=1"
+    },
+    {
+      "id": 252603,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/252603?locale=1"
+    },
+    {
+      "id": 252604,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/252604?locale=1"
+    },
+    {
+      "id": 252605,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/252605?locale=1"
+    },
+    {
+      "id": 252606,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/252606?locale=1"
+    },
+    {
+      "id": 268873,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/268873?locale=1"
+    },
+    {
+      "id": 271940,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/271940?locale=1"
+    },
+    {
+      "id": 271941,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/271941?locale=1"
+    },
+    {
+      "id": 271945,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/271945?locale=1"
+    },
+    {
+      "id": 271946,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/271946?locale=1"
+    },
+    {
+      "id": 271948,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/271948?locale=1"
+    },
+    {
+      "id": 271949,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/271949?locale=1"
+    },
+    {
+      "id": 271950,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/271950?locale=1"
+    },
+    {
+      "id": 271951,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/271951?locale=1"
+    },
+    {
+      "id": 271953,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/271953?locale=1"
+    },
+    {
+      "id": 271954,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/271954?locale=1"
+    },
+    {
+      "id": 271955,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/271955?locale=1"
+    },
+    {
+      "id": 271956,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/271956?locale=1"
+    },
+    {
+      "id": 271957,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/271957?locale=1"
+    },
+    {
+      "id": 271959,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/271959?locale=1"
+    },
+    {
+      "id": 272095,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272095?locale=1"
+    },
+    {
+      "id": 272096,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272096?locale=1"
+    },
+    {
+      "id": 272097,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272097?locale=1"
+    },
+    {
+      "id": 272098,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272098?locale=1"
+    },
+    {
+      "id": 272099,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272099?locale=1"
+    },
+    {
+      "id": 272100,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272100?locale=1"
+    },
+    {
+      "id": 272101,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272101?locale=1"
+    },
+    {
+      "id": 272102,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272102?locale=1"
+    },
+    {
+      "id": 272103,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272103?locale=1"
+    },
+    {
+      "id": 272104,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272104?locale=1"
+    },
+    {
+      "id": 272105,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272105?locale=1"
+    },
+    {
+      "id": 272106,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272106?locale=1"
+    },
+    {
+      "id": 272107,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272107?locale=1"
+    },
+    {
+      "id": 272108,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272108?locale=1"
+    },
+    {
+      "id": 272393,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272393?locale=1"
+    },
+    {
+      "id": 272394,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272394?locale=1"
+    },
+    {
+      "id": 272395,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272395?locale=1"
+    },
+    {
+      "id": 272396,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272396?locale=1"
+    },
+    {
+      "id": 272397,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272397?locale=1"
+    },
+    {
+      "id": 272398,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272398?locale=1"
+    },
+    {
+      "id": 272399,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272399?locale=1"
+    },
+    {
+      "id": 272401,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272401?locale=1"
+    },
+    {
+      "id": 272402,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272402?locale=1"
+    },
+    {
+      "id": 272403,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272403?locale=1"
+    },
+    {
+      "id": 272404,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272404?locale=1"
+    },
+    {
+      "id": 272405,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272405?locale=1"
+    },
+    {
+      "id": 272410,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272410?locale=1"
+    },
+    {
+      "id": 272452,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272452?locale=1"
+    },
+    {
+      "id": 272498,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272498?locale=1"
+    },
+    {
+      "id": 272499,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272499?locale=1"
+    },
+    {
+      "id": 272500,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272500?locale=1"
+    },
+    {
+      "id": 272501,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272501?locale=1"
+    },
+    {
+      "id": 272502,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272502?locale=1"
+    },
+    {
+      "id": 272503,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272503?locale=1"
+    },
+    {
+      "id": 272504,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272504?locale=1"
+    },
+    {
+      "id": 272505,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272505?locale=1"
+    },
+    {
+      "id": 272506,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272506?locale=1"
+    },
+    {
+      "id": 272507,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272507?locale=1"
+    },
+    {
+      "id": 272508,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272508?locale=1"
+    },
+    {
+      "id": 272509,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272509?locale=1"
+    },
+    {
+      "id": 272510,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272510?locale=1"
+    },
+    {
+      "id": 272511,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272511?locale=1"
+    },
+    {
+      "id": 272512,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272512?locale=1"
+    },
+    {
+      "id": 272513,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272513?locale=1"
+    },
+    {
+      "id": 272514,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272514?locale=1"
+    },
+    {
+      "id": 272515,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272515?locale=1"
+    },
+    {
+      "id": 272516,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272516?locale=1"
+    },
+    {
+      "id": 272517,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272517?locale=1"
+    },
+    {
+      "id": 272518,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272518?locale=1"
+    },
+    {
+      "id": 272519,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272519?locale=1"
+    },
+    {
+      "id": 272520,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272520?locale=1"
+    },
+    {
+      "id": 272521,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272521?locale=1"
+    },
+    {
+      "id": 272522,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272522?locale=1"
+    },
+    {
+      "id": 272523,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272523?locale=1"
+    },
+    {
+      "id": 272524,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272524?locale=1"
+    },
+    {
+      "id": 272525,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272525?locale=1"
+    },
+    {
+      "id": 272526,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272526?locale=1"
+    },
+    {
+      "id": 272527,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272527?locale=1"
+    },
+    {
+      "id": 272528,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272528?locale=1"
+    },
+    {
+      "id": 272529,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272529?locale=1"
+    },
+    {
+      "id": 272530,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272530?locale=1"
+    },
+    {
+      "id": 272531,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272531?locale=1"
+    },
+    {
+      "id": 272532,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272532?locale=1"
+    },
+    {
+      "id": 272533,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272533?locale=1"
+    },
+    {
+      "id": 272534,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272534?locale=1"
+    },
+    {
+      "id": 272535,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272535?locale=1"
+    },
+    {
+      "id": 272536,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272536?locale=1"
+    },
+    {
+      "id": 272537,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272537?locale=1"
+    },
+    {
+      "id": 272538,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272538?locale=1"
+    },
+    {
+      "id": 272539,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272539?locale=1"
+    },
+    {
+      "id": 272540,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272540?locale=1"
+    },
+    {
+      "id": 272541,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272541?locale=1"
+    },
+    {
+      "id": 272542,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272542?locale=1"
+    },
+    {
+      "id": 272543,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272543?locale=1"
+    },
+    {
+      "id": 272544,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272544?locale=1"
+    },
+    {
+      "id": 272545,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272545?locale=1"
+    },
+    {
+      "id": 272554,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272554?locale=1"
+    },
+    {
+      "id": 272555,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272555?locale=1"
+    },
+    {
+      "id": 272556,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272556?locale=1"
+    },
+    {
+      "id": 272557,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272557?locale=1"
+    },
+    {
+      "id": 272558,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272558?locale=1"
+    },
+    {
+      "id": 272559,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272559?locale=1"
+    },
+    {
+      "id": 272560,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272560?locale=1"
+    },
+    {
+      "id": 272561,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272561?locale=1"
+    },
+    {
+      "id": 272570,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272570?locale=1"
+    },
+    {
+      "id": 272571,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272571?locale=1"
+    },
+    {
+      "id": 272572,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272572?locale=1"
+    },
+    {
+      "id": 272573,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272573?locale=1"
+    },
+    {
+      "id": 272574,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272574?locale=1"
+    },
+    {
+      "id": 272575,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272575?locale=1"
+    },
+    {
+      "id": 272576,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272576?locale=1"
+    },
+    {
+      "id": 272577,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272577?locale=1"
+    },
+    {
+      "id": 272591,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272591?locale=1"
+    },
+    {
+      "id": 272592,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272592?locale=1"
+    },
+    {
+      "id": 272593,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272593?locale=1"
+    },
+    {
+      "id": 272594,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272594?locale=1"
+    },
+    {
+      "id": 272595,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272595?locale=1"
+    },
+    {
+      "id": 272596,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272596?locale=1"
+    },
+    {
+      "id": 272597,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272597?locale=1"
+    },
+    {
+      "id": 272598,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272598?locale=1"
+    },
+    {
+      "id": 272599,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272599?locale=1"
+    },
+    {
+      "id": 272600,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272600?locale=1"
+    },
+    {
+      "id": 272601,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272601?locale=1"
+    },
+    {
+      "id": 272602,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272602?locale=1"
+    },
+    {
+      "id": 272603,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272603?locale=1"
+    },
+    {
+      "id": 272604,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272604?locale=1"
+    },
+    {
+      "id": 272681,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272681?locale=1"
+    },
+    {
+      "id": 272682,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272682?locale=1"
+    },
+    {
+      "id": 272683,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272683?locale=1"
+    },
+    {
+      "id": 272684,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272684?locale=1"
+    },
+    {
+      "id": 272685,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272685?locale=1"
+    },
+    {
+      "id": 272686,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272686?locale=1"
+    },
+    {
+      "id": 272693,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272693?locale=1"
+    },
+    {
+      "id": 272746,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272746?locale=1"
+    },
+    {
+      "id": 272747,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272747?locale=1"
+    },
+    {
+      "id": 272748,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272748?locale=1"
+    },
+    {
+      "id": 272749,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272749?locale=1"
+    },
+    {
+      "id": 272750,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272750?locale=1"
+    },
+    {
+      "id": 272751,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272751?locale=1"
+    },
+    {
+      "id": 272752,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272752?locale=1"
+    },
+    {
+      "id": 272753,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272753?locale=1"
+    },
+    {
+      "id": 272754,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272754?locale=1"
+    },
+    {
+      "id": 272755,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272755?locale=1"
+    },
+    {
+      "id": 272756,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272756?locale=1"
+    },
+    {
+      "id": 272757,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272757?locale=1"
+    },
+    {
+      "id": 272758,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272758?locale=1"
+    },
+    {
+      "id": 272759,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272759?locale=1"
+    },
+    {
+      "id": 272760,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272760?locale=1"
+    },
+    {
+      "id": 272761,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272761?locale=1"
+    },
+    {
+      "id": 272762,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272762?locale=1"
+    },
+    {
+      "id": 272763,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272763?locale=1"
+    },
+    {
+      "id": 272764,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272764?locale=1"
+    },
+    {
+      "id": 272765,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272765?locale=1"
+    },
+    {
+      "id": 272766,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272766?locale=1"
+    },
+    {
+      "id": 272767,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272767?locale=1"
+    },
+    {
+      "id": 272768,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272768?locale=1"
+    },
+    {
+      "id": 272769,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272769?locale=1"
+    },
+    {
+      "id": 272770,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272770?locale=1"
+    },
+    {
+      "id": 272771,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272771?locale=1"
+    },
+    {
+      "id": 272772,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272772?locale=1"
+    },
+    {
+      "id": 272773,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272773?locale=1"
+    },
+    {
+      "id": 272774,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272774?locale=1"
+    },
+    {
+      "id": 272775,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272775?locale=1"
+    },
+    {
+      "id": 272776,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272776?locale=1"
+    },
+    {
+      "id": 272777,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272777?locale=1"
+    },
+    {
+      "id": 272778,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272778?locale=1"
+    },
+    {
+      "id": 272779,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272779?locale=1"
+    },
+    {
+      "id": 272780,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272780?locale=1"
+    },
+    {
+      "id": 272781,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272781?locale=1"
+    },
+    {
+      "id": 272782,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272782?locale=1"
+    },
+    {
+      "id": 272783,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272783?locale=1"
+    },
+    {
+      "id": 272784,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272784?locale=1"
+    },
+    {
+      "id": 272785,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272785?locale=1"
+    },
+    {
+      "id": 272786,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272786?locale=1"
+    },
+    {
+      "id": 272787,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272787?locale=1"
+    },
+    {
+      "id": 272788,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272788?locale=1"
+    },
+    {
+      "id": 272789,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272789?locale=1"
+    },
+    {
+      "id": 272790,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272790?locale=1"
+    },
+    {
+      "id": 272791,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272791?locale=1"
+    },
+    {
+      "id": 272792,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272792?locale=1"
+    },
+    {
+      "id": 272793,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272793?locale=1"
+    },
+    {
+      "id": 272802,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272802?locale=1"
+    },
+    {
+      "id": 272803,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272803?locale=1"
+    },
+    {
+      "id": 272804,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272804?locale=1"
+    },
+    {
+      "id": 272805,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272805?locale=1"
+    },
+    {
+      "id": 272806,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272806?locale=1"
+    },
+    {
+      "id": 272807,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272807?locale=1"
+    },
+    {
+      "id": 272808,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272808?locale=1"
+    },
+    {
+      "id": 272809,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272809?locale=1"
+    },
+    {
+      "id": 272818,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272818?locale=1"
+    },
+    {
+      "id": 272819,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272819?locale=1"
+    },
+    {
+      "id": 272820,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272820?locale=1"
+    },
+    {
+      "id": 272821,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272821?locale=1"
+    },
+    {
+      "id": 272822,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272822?locale=1"
+    },
+    {
+      "id": 272823,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272823?locale=1"
+    },
+    {
+      "id": 272824,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272824?locale=1"
+    },
+    {
+      "id": 272825,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272825?locale=1"
+    },
+    {
+      "id": 272838,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272838?locale=1"
+    },
+    {
+      "id": 272839,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272839?locale=1"
+    },
+    {
+      "id": 272840,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272840?locale=1"
+    },
+    {
+      "id": 272841,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272841?locale=1"
+    },
+    {
+      "id": 272842,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272842?locale=1"
+    },
+    {
+      "id": 272843,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272843?locale=1"
+    },
+    {
+      "id": 272844,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272844?locale=1"
+    },
+    {
+      "id": 272845,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272845?locale=1"
+    },
+    {
+      "id": 272846,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272846?locale=1"
+    },
+    {
+      "id": 272847,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272847?locale=1"
+    },
+    {
+      "id": 272848,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272848?locale=1"
+    },
+    {
+      "id": 272849,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272849?locale=1"
+    },
+    {
+      "id": 272850,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272850?locale=1"
+    },
+    {
+      "id": 272851,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272851?locale=1"
+    },
+    {
+      "id": 272856,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272856?locale=1"
+    },
+    {
+      "id": 272857,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272857?locale=1"
+    },
+    {
+      "id": 272858,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272858?locale=1"
+    },
+    {
+      "id": 272859,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272859?locale=1"
+    },
+    {
+      "id": 272957,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272957?locale=1"
+    },
+    {
+      "id": 272958,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/272958?locale=1"
+    },
+    {
+      "id": 273327,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273327?locale=1"
+    },
+    {
+      "id": 273328,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273328?locale=1"
+    },
+    {
+      "id": 273329,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273329?locale=1"
+    },
+    {
+      "id": 273330,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273330?locale=1"
+    },
+    {
+      "id": 273331,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273331?locale=1"
+    },
+    {
+      "id": 273332,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273332?locale=1"
+    },
+    {
+      "id": 273333,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273333?locale=1"
+    },
+    {
+      "id": 273334,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273334?locale=1"
+    },
+    {
+      "id": 273336,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273336?locale=1"
+    },
+    {
+      "id": 273337,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273337?locale=1"
+    },
+    {
+      "id": 273338,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273338?locale=1"
+    },
+    {
+      "id": 273339,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273339?locale=1"
+    },
+    {
+      "id": 273340,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273340?locale=1"
+    },
+    {
+      "id": 273341,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273341?locale=1"
+    },
+    {
+      "id": 273342,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273342?locale=1"
+    },
+    {
+      "id": 273343,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273343?locale=1"
+    },
+    {
+      "id": 273344,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273344?locale=1"
+    },
+    {
+      "id": 273345,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273345?locale=1"
+    },
+    {
+      "id": 273346,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273346?locale=1"
+    },
+    {
+      "id": 273347,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273347?locale=1"
+    },
+    {
+      "id": 273348,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273348?locale=1"
+    },
+    {
+      "id": 273349,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273349?locale=1"
+    },
+    {
+      "id": 273350,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273350?locale=1"
+    },
+    {
+      "id": 273351,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273351?locale=1"
+    },
+    {
+      "id": 273389,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273389?locale=1"
+    },
+    {
+      "id": 273390,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273390?locale=1"
+    },
+    {
+      "id": 273391,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273391?locale=1"
+    },
+    {
+      "id": 273392,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273392?locale=1"
+    },
+    {
+      "id": 273393,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273393?locale=1"
+    },
+    {
+      "id": 273394,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273394?locale=1"
+    },
+    {
+      "id": 273395,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273395?locale=1"
+    },
+    {
+      "id": 273396,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273396?locale=1"
+    },
+    {
+      "id": 273397,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273397?locale=1"
+    },
+    {
+      "id": 273398,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273398?locale=1"
+    },
+    {
+      "id": 273399,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273399?locale=1"
+    },
+    {
+      "id": 273400,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273400?locale=1"
+    },
+    {
+      "id": 273401,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273401?locale=1"
+    },
+    {
+      "id": 273402,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273402?locale=1"
+    },
+    {
+      "id": 273403,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273403?locale=1"
+    },
+    {
+      "id": 273404,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273404?locale=1"
+    },
+    {
+      "id": 273405,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273405?locale=1"
+    },
+    {
+      "id": 273406,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273406?locale=1"
+    },
+    {
+      "id": 273407,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273407?locale=1"
+    },
+    {
+      "id": 273408,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273408?locale=1"
+    },
+    {
+      "id": 273409,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273409?locale=1"
+    },
+    {
+      "id": 273410,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273410?locale=1"
+    },
+    {
+      "id": 273411,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273411?locale=1"
+    },
+    {
+      "id": 273412,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273412?locale=1"
+    },
+    {
+      "id": 273413,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273413?locale=1"
+    },
+    {
+      "id": 273414,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273414?locale=1"
+    },
+    {
+      "id": 273415,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273415?locale=1"
+    },
+    {
+      "id": 273416,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273416?locale=1"
+    },
+    {
+      "id": 273417,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273417?locale=1"
+    },
+    {
+      "id": 273418,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273418?locale=1"
+    },
+    {
+      "id": 273419,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273419?locale=1"
+    },
+    {
+      "id": 273420,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273420?locale=1"
+    },
+    {
+      "id": 273421,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273421?locale=1"
+    },
+    {
+      "id": 273422,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273422?locale=1"
+    },
+    {
+      "id": 273423,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273423?locale=1"
+    },
+    {
+      "id": 273424,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273424?locale=1"
+    },
+    {
+      "id": 273425,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273425?locale=1"
+    },
+    {
+      "id": 273426,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273426?locale=1"
+    },
+    {
+      "id": 273427,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273427?locale=1"
+    },
+    {
+      "id": 273428,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273428?locale=1"
+    },
+    {
+      "id": 273429,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273429?locale=1"
+    },
+    {
+      "id": 273430,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273430?locale=1"
+    },
+    {
+      "id": 273431,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273431?locale=1"
+    },
+    {
+      "id": 273432,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273432?locale=1"
+    },
+    {
+      "id": 273433,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273433?locale=1"
+    },
+    {
+      "id": 273434,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273434?locale=1"
+    },
+    {
+      "id": 273435,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273435?locale=1"
+    },
+    {
+      "id": 273436,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273436?locale=1"
+    },
+    {
+      "id": 273884,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273884?locale=1"
+    },
+    {
+      "id": 273885,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273885?locale=1"
+    },
+    {
+      "id": 273886,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273886?locale=1"
+    },
+    {
+      "id": 273887,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273887?locale=1"
+    },
+    {
+      "id": 273888,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273888?locale=1"
+    },
+    {
+      "id": 273889,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273889?locale=1"
+    },
+    {
+      "id": 273890,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273890?locale=1"
+    },
+    {
+      "id": 273891,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273891?locale=1"
+    },
+    {
+      "id": 273892,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273892?locale=1"
+    },
+    {
+      "id": 273893,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273893?locale=1"
+    },
+    {
+      "id": 273894,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273894?locale=1"
+    },
+    {
+      "id": 273895,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273895?locale=1"
+    },
+    {
+      "id": 273896,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273896?locale=1"
+    },
+    {
+      "id": 273897,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273897?locale=1"
+    },
+    {
+      "id": 273898,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273898?locale=1"
+    },
+    {
+      "id": 273899,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273899?locale=1"
+    },
+    {
+      "id": 273900,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273900?locale=1"
+    },
+    {
+      "id": 273901,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273901?locale=1"
+    },
+    {
+      "id": 273902,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273902?locale=1"
+    },
+    {
+      "id": 273903,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273903?locale=1"
+    },
+    {
+      "id": 273904,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273904?locale=1"
+    },
+    {
+      "id": 273905,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273905?locale=1"
+    },
+    {
+      "id": 273906,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273906?locale=1"
+    },
+    {
+      "id": 273907,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273907?locale=1"
+    },
+    {
+      "id": 273908,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273908?locale=1"
+    },
+    {
+      "id": 273909,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273909?locale=1"
+    },
+    {
+      "id": 273910,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273910?locale=1"
+    },
+    {
+      "id": 273911,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273911?locale=1"
+    },
+    {
+      "id": 273912,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273912?locale=1"
+    },
+    {
+      "id": 273913,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273913?locale=1"
+    },
+    {
+      "id": 273914,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273914?locale=1"
+    },
+    {
+      "id": 273915,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273915?locale=1"
+    },
+    {
+      "id": 273916,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273916?locale=1"
+    },
+    {
+      "id": 273917,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273917?locale=1"
+    },
+    {
+      "id": 273918,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273918?locale=1"
+    },
+    {
+      "id": 273919,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273919?locale=1"
+    },
+    {
+      "id": 273920,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273920?locale=1"
+    },
+    {
+      "id": 273921,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273921?locale=1"
+    },
+    {
+      "id": 273922,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273922?locale=1"
+    },
+    {
+      "id": 273923,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273923?locale=1"
+    },
+    {
+      "id": 273924,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273924?locale=1"
+    },
+    {
+      "id": 273925,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273925?locale=1"
+    },
+    {
+      "id": 273926,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273926?locale=1"
+    },
+    {
+      "id": 273927,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273927?locale=1"
+    },
+    {
+      "id": 273928,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273928?locale=1"
+    },
+    {
+      "id": 273929,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273929?locale=1"
+    },
+    {
+      "id": 273930,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273930?locale=1"
+    },
+    {
+      "id": 273931,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273931?locale=1"
+    },
+    {
+      "id": 273932,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273932?locale=1"
+    },
+    {
+      "id": 273933,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273933?locale=1"
+    },
+    {
+      "id": 273934,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273934?locale=1"
+    },
+    {
+      "id": 273935,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273935?locale=1"
+    },
+    {
+      "id": 273936,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273936?locale=1"
+    },
+    {
+      "id": 273937,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273937?locale=1"
+    },
+    {
+      "id": 273938,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273938?locale=1"
+    },
+    {
+      "id": 273939,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273939?locale=1"
+    },
+    {
+      "id": 273940,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273940?locale=1"
+    },
+    {
+      "id": 273941,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273941?locale=1"
+    },
+    {
+      "id": 273942,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273942?locale=1"
+    },
+    {
+      "id": 273943,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273943?locale=1"
+    },
+    {
+      "id": 273944,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273944?locale=1"
+    },
+    {
+      "id": 273945,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273945?locale=1"
+    },
+    {
+      "id": 273946,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273946?locale=1"
+    },
+    {
+      "id": 273947,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273947?locale=1"
+    },
+    {
+      "id": 273948,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273948?locale=1"
+    },
+    {
+      "id": 273949,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273949?locale=1"
+    },
+    {
+      "id": 273950,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273950?locale=1"
+    },
+    {
+      "id": 273951,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/273951?locale=1"
+    },
+    {
+      "id": 274183,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/274183?locale=1"
+    },
+    {
+      "id": 274184,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/274184?locale=1"
+    },
+    {
+      "id": 274185,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/274185?locale=1"
+    },
+    {
+      "id": 274186,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/274186?locale=1"
+    },
+    {
+      "id": 274187,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/274187?locale=1"
+    },
+    {
+      "id": 274188,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/274188?locale=1"
+    },
+    {
+      "id": 274189,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/274189?locale=1"
+    },
+    {
+      "id": 274190,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/274190?locale=1"
+    },
+    {
+      "id": 274198,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/274198?locale=1"
+    },
+    {
+      "id": 274199,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/274199?locale=1"
+    },
+    {
+      "id": 274200,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/274200?locale=1"
+    },
+    {
+      "id": 274201,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/274201?locale=1"
+    },
+    {
+      "id": 274202,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/274202?locale=1"
+    },
+    {
+      "id": 274203,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/274203?locale=1"
+    },
+    {
+      "id": 274204,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/274204?locale=1"
+    },
+    {
+      "id": 274205,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/274205?locale=1"
+    },
+    {
+      "id": 274206,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/274206?locale=1"
+    },
+    {
+      "id": 274207,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/274207?locale=1"
+    },
+    {
+      "id": 274208,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/274208?locale=1"
+    },
+    {
+      "id": 274209,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/274209?locale=1"
+    },
+    {
+      "id": 274210,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/274210?locale=1"
+    },
+    {
+      "id": 274211,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/274211?locale=1"
+    },
+    {
+      "id": 274212,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/274212?locale=1"
+    },
+    {
+      "id": 274213,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/274213?locale=1"
+    },
+    {
+      "id": 274234,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/274234?locale=1"
+    },
+    {
+      "id": 274235,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/274235?locale=1"
+    },
+    {
+      "id": 274236,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/274236?locale=1"
+    },
+    {
+      "id": 274237,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/274237?locale=1"
+    },
+    {
+      "id": 274238,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/274238?locale=1"
+    },
+    {
+      "id": 274239,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/274239?locale=1"
+    },
+    {
+      "id": 274240,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/274240?locale=1"
+    },
+    {
+      "id": 274241,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/274241?locale=1"
+    },
+    {
+      "id": 274248,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/274248?locale=1"
+    },
+    {
+      "id": 274249,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/274249?locale=1"
+    },
+    {
+      "id": 274250,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/274250?locale=1"
+    },
+    {
+      "id": 274251,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/274251?locale=1"
+    },
+    {
+      "id": 274252,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/274252?locale=1"
+    },
+    {
+      "id": 274253,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/274253?locale=1"
+    },
+    {
+      "id": 274254,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/274254?locale=1"
+    },
+    {
+      "id": 274255,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/274255?locale=1"
+    },
+    {
+      "id": 275229,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/275229?locale=1"
+    },
+    {
+      "id": 275238,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/275238?locale=1"
+    },
+    {
+      "id": 275239,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/275239?locale=1"
+    },
+    {
+      "id": 275240,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/275240?locale=1"
+    },
+    {
+      "id": 275241,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/275241?locale=1"
+    },
+    {
+      "id": 275242,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/275242?locale=1"
+    },
+    {
+      "id": 275243,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/275243?locale=1"
+    },
+    {
+      "id": 275244,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/275244?locale=1"
+    },
+    {
+      "id": 275976,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/275976?locale=1"
+    },
+    {
+      "id": 275977,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/275977?locale=1"
+    },
+    {
+      "id": 275979,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/275979?locale=1"
+    },
+    {
+      "id": 275980,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/275980?locale=1"
+    },
+    {
+      "id": 275981,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/275981?locale=1"
+    },
+    {
+      "id": 275982,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/275982?locale=1"
+    },
+    {
+      "id": 275983,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/275983?locale=1"
+    },
+    {
+      "id": 275984,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/275984?locale=1"
+    },
+    {
+      "id": 276538,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/276538?locale=1"
+    },
+    {
+      "id": 276539,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/276539?locale=1"
+    },
+    {
+      "id": 276540,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/276540?locale=1"
+    },
+    {
+      "id": 276541,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/276541?locale=1"
+    },
+    {
+      "id": 278157,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/278157?locale=1"
+    },
+    {
+      "id": 278158,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/278158?locale=1"
+    },
+    {
+      "id": 278468,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/278468?locale=1"
+    },
+    {
+      "id": 278469,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/278469?locale=1"
+    },
+    {
+      "id": 279246,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/279246?locale=1"
+    },
+    {
+      "id": 279247,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/279247?locale=1"
+    },
+    {
+      "id": 279248,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/279248?locale=1"
+    },
+    {
+      "id": 279249,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/279249?locale=1"
+    },
+    {
+      "id": 279250,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/279250?locale=1"
+    },
+    {
+      "id": 279251,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/279251?locale=1"
+    },
+    {
+      "id": 279252,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/279252?locale=1"
+    },
+    {
+      "id": 279253,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/279253?locale=1"
+    },
+    {
+      "id": 279254,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/279254?locale=1"
+    },
+    {
+      "id": 279255,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/279255?locale=1"
+    },
+    {
+      "id": 279256,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/279256?locale=1"
+    },
+    {
+      "id": 279257,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/279257?locale=1"
+    },
+    {
+      "id": 279259,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/279259?locale=1"
+    },
+    {
+      "id": 279260,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/279260?locale=1"
+    },
+    {
+      "id": 279261,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/279261?locale=1"
+    },
+    {
+      "id": 279262,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/279262?locale=1"
+    },
+    {
+      "id": 279263,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/279263?locale=1"
+    },
+    {
+      "id": 279264,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/279264?locale=1"
+    },
+    {
+      "id": 279265,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/279265?locale=1"
+    },
+    {
+      "id": 279266,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/279266?locale=1"
+    },
+    {
+      "id": 279267,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/279267?locale=1"
+    },
+    {
+      "id": 279268,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/279268?locale=1"
+    },
+    {
+      "id": 279269,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/279269?locale=1"
+    },
+    {
+      "id": 279270,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/279270?locale=1"
+    },
+    {
+      "id": 279273,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/279273?locale=1"
+    },
+    {
+      "id": 284587,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/284587?locale=1"
+    },
+    {
+      "id": 284716,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/284716?locale=1"
+    },
+    {
+      "id": 285352,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/285352?locale=1"
+    },
+    {
+      "id": 288900,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/288900?locale=1"
+    },
+    {
+      "id": 288926,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/288926?locale=1"
+    },
+    {
+      "id": 288927,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/288927?locale=1"
+    },
+    {
+      "id": 288928,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/288928?locale=1"
+    },
+    {
+      "id": 288929,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/288929?locale=1"
+    },
+    {
+      "id": 288930,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/288930?locale=1"
+    },
+    {
+      "id": 288931,
+      "source": "https://nether.wowhead.com/forever/tooltip/item/288931?locale=1"
+    }
+  ],
+  "missing": [
+    [
+      647,
+      "Destiny"
+    ],
+    [
+      809,
+      "Bloodrazor"
+    ],
+    [
+      833,
+      "Lifestone"
+    ],
+    [
+      869,
+      "Dazzling Longsword"
+    ],
+    [
+      942,
+      "Freezing Band"
+    ],
+    [
+      943,
+      "Warden Staff"
+    ],
+    [
+      1168,
+      "Skullflame Shield"
+    ],
+    [
+      1169,
+      "Blackskull Shield"
+    ],
+    [
+      1263,
+      "Brain Hacker"
+    ],
+    [
+      1443,
+      "Jeweled Amulet of Cainwyn"
+    ],
+    [
+      1728,
+      "Teebu's Blazing Longsword"
+    ],
+    [
+      1979,
+      "Wall of the Dead"
+    ],
+    [
+      1980,
+      "Underworld Band"
+    ],
+    [
+      1982,
+      "Nightblade"
+    ],
+    [
+      2099,
+      "Dwarven Hand Cannon"
+    ],
+    [
+      2164,
+      "Gut Ripper"
+    ],
+    [
+      2291,
+      "Kang the Decapitator"
+    ],
+    [
+      2824,
+      "Hurricane"
+    ],
+    [
+      2825,
+      "Bow of Searing Arrows"
+    ],
+    [
+      2915,
+      "Taran Icebreaker"
+    ],
+    [
+      3475,
+      "Cloak of Flames"
+    ],
+    [
+      9372,
+      "Sul'thraze the Lasher"
+    ],
+    [
+      12895,
+      "Breastplate of the Chromatic Flight"
+    ],
+    [
+      12903,
+      "Legguards of the Chromatic Defier"
+    ],
+    [
+      12945,
+      "Legplates of the Chromatic Defier"
+    ],
+    [
+      14551,
+      "Edgemaster's Handguards"
+    ],
+    [
+      14553,
+      "Sash of Mercy"
+    ],
+    [
+      14554,
+      "Cloudkeeper Legplates"
+    ],
+    [
+      14555,
+      "Alcor's Sunrazor"
+    ],
+    [
+      14557,
+      "The Lion Horn of Stormwind"
+    ],
+    [
+      14558,
+      "Lady Maye's Pendant"
+    ],
+    [
+      18348,
+      "Quel'Serrar"
+    ],
+    [
+      18538,
+      "Treant's Bane"
+    ],
+    [
+      20133,
+      "Skyfury Gauntlets"
+    ],
+    [
+      20134,
+      "Skyfury Helm"
+    ],
+    [
+      284587,
+      "Ankle Slicers"
+    ]
+  ],
+  "missingTooltips": [],
+  "fetchFailures": [
+    [
+      "https://www.forever-assist.com/items/809",
+      "TypeError: fetch failed"
+    ],
+    [
+      "https://www.forever-assist.com/items/647",
+      "TypeError: fetch failed"
+    ],
+    [
+      "https://www.forever-assist.com/items/869",
+      "TypeError: fetch failed"
+    ],
+    [
+      "https://www.forever-assist.com/items/833",
+      "TypeError: fetch failed"
+    ],
+    [
+      "https://www.forever-assist.com/items/943",
+      "TypeError: fetch failed"
+    ],
+    [
+      "https://www.forever-assist.com/items/942",
+      "TypeError: fetch failed"
+    ],
+    [
+      "https://www.forever-assist.com/items/1169",
+      "TypeError: fetch failed"
+    ],
+    [
+      "https://www.forever-assist.com/items/1168",
+      "TypeError: fetch failed"
+    ],
+    [
+      "https://www.forever-assist.com/items/1263",
+      "TypeError: fetch failed"
+    ],
+    [
+      "https://www.forever-assist.com/items/1443",
+      "TypeError: fetch failed"
+    ],
+    [
+      "https://www.forever-assist.com/items/1979",
+      "TypeError: fetch failed"
+    ],
+    [
+      "https://www.forever-assist.com/items/1728",
+      "TypeError: fetch failed"
+    ],
+    [
+      "https://www.forever-assist.com/items/1982",
+      "TypeError: fetch failed"
+    ],
+    [
+      "https://www.forever-assist.com/items/1980",
+      "TypeError: fetch failed"
+    ],
+    [
+      "https://www.forever-assist.com/items/2164",
+      "TypeError: fetch failed"
+    ],
+    [
+      "https://www.forever-assist.com/items/2099",
+      "TypeError: fetch failed"
+    ],
+    [
+      "https://www.forever-assist.com/items/2291",
+      "TypeError: fetch failed"
+    ],
+    [
+      "https://www.forever-assist.com/items/2824",
+      "TypeError: fetch failed"
+    ],
+    [
+      "https://www.forever-assist.com/items/2915",
+      "TypeError: fetch failed"
+    ],
+    [
+      "https://www.forever-assist.com/items/2825",
+      "TypeError: fetch failed"
+    ],
+    [
+      "https://www.forever-assist.com/items/3475",
+      "TypeError: fetch failed"
+    ],
+    [
+      "https://www.forever-assist.com/items/9372",
+      "TypeError: fetch failed"
+    ],
+    [
+      "https://www.forever-assist.com/items/12895",
+      "TypeError: fetch failed"
+    ],
+    [
+      "https://www.forever-assist.com/items/12903",
+      "TypeError: fetch failed"
+    ],
+    [
+      "https://www.forever-assist.com/items/14551",
+      "TypeError: fetch failed"
+    ],
+    [
+      "https://www.forever-assist.com/items/12945",
+      "TypeError: fetch failed"
+    ],
+    [
+      "https://www.forever-assist.com/items/14554",
+      "TypeError: fetch failed"
+    ],
+    [
+      "https://www.forever-assist.com/items/14553",
+      "TypeError: fetch failed"
+    ],
+    [
+      "https://www.forever-assist.com/items/14555",
+      "TypeError: fetch failed"
+    ],
+    [
+      "https://www.forever-assist.com/items/14557",
+      "TypeError: fetch failed"
+    ],
+    [
+      "https://www.forever-assist.com/items/14558",
+      "TypeError: fetch failed"
+    ],
+    [
+      "https://www.forever-assist.com/items/18348",
+      "TypeError: fetch failed"
+    ],
+    [
+      "https://www.forever-assist.com/items/18538",
+      "TypeError: fetch failed"
+    ],
+    [
+      "https://www.forever-assist.com/items/20133",
+      "TypeError: fetch failed"
+    ],
+    [
+      "https://www.forever-assist.com/items/20134",
+      "TypeError: fetch failed"
+    ],
+    [
+      "https://www.forever-assist.com/items/284587",
+      "TypeError: fetch failed"
+    ]
+  ]
+}

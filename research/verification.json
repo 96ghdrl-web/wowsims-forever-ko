@@ -1,0 +1,5029 @@
+{
+  "checkedAt": "2026-12-04T04:44:27.843Z",
+  "sourceCommit": "fe67265b77c8c5ccda0ca425a96d56590222aee1",
+  "results": [
+    {
+      "kind": "item",
+      "id": 1263,
+      "en": "Brain Hacker",
+      "category": "item",
+      "expectedEnglish": "Brain Hacker",
+      "ko": "[Brain Hacker]",
+      "verified": false,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/1263?locale=0",
+          "sha256": "87d5dc4987fbc80d71790cf50793c706454fd18d8d78c11c4db4e7fcf1087ae9"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/1263?locale=1",
+          "sha256": "dda23d5e5a16b9c50b44c6434b8bd1c4741a3f990eec6e39b56c906337978eb8"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 11622,
+      "en": "Lesser Arcanum of Rumination",
+      "category": "enchant-item",
+      "ko": "하급 숙고의 영약",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/11622?locale=0",
+          "sha256": "2ba13db96e82d844f92aa810d23deaa3b57fd60413ee67b2c1ba2493e16c74f5"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/11622?locale=1",
+          "sha256": "1e56a25e03cc93ad0c33339eb57b7bbeeaeb4d276264a8fe1b9b3f255f609284"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 11642,
+      "en": "Lesser Arcanum of Constitution",
+      "category": "enchant-item",
+      "ko": "하급 골격의 영약",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/11642?locale=0",
+          "sha256": "10675f65b27558afd6467c04bb42061957de843fbfa01ce61bea14237bbd7978"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/11642?locale=1",
+          "sha256": "bf48e633472be4c283ecea053e88b0534159739157f6cdf829ba5969733dab8b"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 11643,
+      "en": "Lesser Arcanum of Tenacity",
+      "category": "enchant-item",
+      "ko": "하급 불굴의 영약",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/11643?locale=0",
+          "sha256": "6ac536f57b7ee5d0043c65fe07aaa44d640238efaac90e5eeef39c6ce97b0ecc"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/11643?locale=1",
+          "sha256": "42e5d934b588451be3f0e98f812df80a1564fa514cb395de3a73085e3448b945"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 11644,
+      "en": "Lesser Arcanum of Resilience",
+      "category": "enchant-item",
+      "ko": "하급 탄력의 영약",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/11644?locale=0",
+          "sha256": "afabbaffd54d814bb849ecb934517aa83ec135cd2b017aea19ee4d965dc38628"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/11644?locale=1",
+          "sha256": "dd8a1564576d46649364a11d00d6c20274899d49765c6affdb8f6b8546849fb6"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 11645,
+      "en": "Lesser Arcanum of Voracity",
+      "category": "enchant-item",
+      "ko": "하급 탐욕의 영약",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/11645?locale=0",
+          "sha256": "c1a2e08c63eed434c9e0a392c2210eb89410e9303cda74e262eb98d0dabfd214"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/11645?locale=1",
+          "sha256": "f6570ff9effdca86ac8ad3f2d134566824cc7eda2dc5c2222333d7c9b6b7a51c"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 11646,
+      "en": "Lesser Arcanum of Voracity",
+      "category": "enchant-item",
+      "ko": "하급 탐욕의 영약",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/11646?locale=0",
+          "sha256": "1210a564f135ec14a015df2b9326c6f3d1e50d7e8b36573400a5ce62a26d6303"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/11646?locale=1",
+          "sha256": "a4e029ce9895a7336cc1fd2353d2f62fe22692daeab66ae32e1fad6d2fc2a9ca"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 11647,
+      "en": "Lesser Arcanum of Voracity",
+      "category": "enchant-item",
+      "ko": "하급 탐욕의 영약",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/11647?locale=0",
+          "sha256": "2e6956e785c91c535d8c47588c2a3eb298680e7166c5120f1ba99c820d81fd35"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/11647?locale=1",
+          "sha256": "09a44d8064800ff6d058718928271f1f583e9219690cfb38a40edaf579b7d47b"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 11648,
+      "en": "Lesser Arcanum of Voracity",
+      "category": "enchant-item",
+      "ko": "하급 탐욕의 영약",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/11648?locale=0",
+          "sha256": "600deee5229f35ff96f10377a01c693da0be4dc11413701b6f520a61aa343b47"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/11648?locale=1",
+          "sha256": "b0d095e51cbfdb00e9c1c4a284a49aa3141331ee87df1471bb7f47dfdb315cef"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 11649,
+      "en": "Lesser Arcanum of Voracity",
+      "category": "enchant-item",
+      "ko": "하급 탐욕의 영약",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/11649?locale=0",
+          "sha256": "cd59ec9781fef467890cdf2382a09810def0506e56b19609e501868de12fe1a2"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/11649?locale=1",
+          "sha256": "7058cea05d88ad2279ed477f424eb835d127ac1d85a9843ec44770c2d2ddea7e"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 11726,
+      "en": "Savage Gladiator Chain",
+      "category": "item",
+      "expectedEnglish": "Savage Gladiator Chain",
+      "ko": "[Savage Gladiator Chain]",
+      "verified": false,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/11726?locale=0",
+          "sha256": "64ed5a111d48601ed3f53c1ef0932b22dc75255f1260adb5e56e1053ed52ca52"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/11726?locale=1",
+          "sha256": "35842ce6696e1c633dd6cf8df91123ce434df982511f145e73bceb8385e3d2a8"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 11735,
+      "en": "Ragefury Eyepatch",
+      "category": "item",
+      "expectedEnglish": "Ragefury Eyepatch",
+      "ko": "[Ragefury Eyepatch]",
+      "verified": false,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/11735?locale=0",
+          "sha256": "dca33c1dae0444c90b12477dc0b4ea48bff9ab4d52131cd0fb314c20c2efc4cf"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/11735?locale=1",
+          "sha256": "bb6a29d10e8941a1cf73bf6ba80a5bc3a08597e7773fdd5a1899ffe2f7dbeb2b"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 11839,
+      "en": "Chief Architect's Monocle",
+      "category": "item",
+      "expectedEnglish": "Chief Architect's Monocle",
+      "ko": "[Chief Architect's Monocle]",
+      "verified": false,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/11839?locale=0",
+          "sha256": "a5b3d9948c137c8338fa62f73eb6f369abe402d89b9a53985cb521e738dc938a"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/11839?locale=1",
+          "sha256": "51d8f68c260c532890fd4e6707b1b548ac60bb0eb89c3f3bdaa12b19624a100e"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 12548,
+      "en": "Magni's Will",
+      "category": "item",
+      "expectedEnglish": "Magni's Will",
+      "ko": "[Magni's Will]",
+      "verified": false,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/12548?locale=0",
+          "sha256": "4d970efb957a50ae3a9dd80f8da3fe71c40d5c815992892bda7dd6b8e633d33e"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/12548?locale=1",
+          "sha256": "9477b8697824aa16adbde3bfcaef4a953ee91af2ebb606e24d58cf6772dea1d2"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 12549,
+      "en": "Braincage",
+      "category": "item",
+      "expectedEnglish": "Braincage",
+      "ko": "[Braincage]",
+      "verified": false,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/12549?locale=0",
+          "sha256": "31c43b90266fc8df23862e9bec5f1214293e50b211bc531a72a05074f3cc7564"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/12549?locale=1",
+          "sha256": "952a341dbe3d8be72ccaa23554a386f08634455dd8b25743bf35a433a9e57023"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 12587,
+      "en": "Eye of Rend",
+      "category": "item",
+      "expectedEnglish": "Eye of Rend",
+      "ko": "[Eye of Rend]",
+      "verified": false,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/12587?locale=0",
+          "sha256": "8f36162a55418e0e406f7f541cacfb8acc33487230c194ba8663028b305e3cea"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/12587?locale=1",
+          "sha256": "b4c573721debdabb7f5e6d51c1a898ec4bf7017e05fea953dd673c6f65381e9e"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 12798,
+      "en": "Annihilator",
+      "category": "item",
+      "expectedEnglish": "Annihilator",
+      "ko": "파괴의 도끼",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/12798?locale=0",
+          "sha256": "feed4f7fee952040e07ec9fc5a04719095cecf11ece4b382297b77c2c240932d"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/12798?locale=1",
+          "sha256": "a14a2b078e92223a18ab5230d0f0e929935599388b21769316f6222ebb792a26"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 12927,
+      "en": "Truestrike Shoulders",
+      "category": "item",
+      "expectedEnglish": "Truestrike Shoulders",
+      "ko": "[Truestrike Shoulders]",
+      "verified": false,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/12927?locale=0",
+          "sha256": "fe2ea4396ce91b30a6bd612f041b59d857e4d7ae7fd78139737c201ce458b409"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/12927?locale=1",
+          "sha256": "5d03e16ead1f287fa7b656be8ac0a1bf3c3e286cec2d1149d4d7da60b71a65bd"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 12963,
+      "en": "Blademaster Leggings",
+      "category": "item",
+      "expectedEnglish": "Blademaster Leggings",
+      "ko": "[Blademaster Leggings]",
+      "verified": false,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/12963?locale=0",
+          "sha256": "fec050447bca2eed25f2368f77e274398e44b53a8cb057d7c4c477cdfd4e8195"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/12963?locale=1",
+          "sha256": "dbbe5d6749911c7b26a4ada441d945f4ff436d110e34296c9bc4c7ae0715166d"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 13198,
+      "en": "Hurd Smasher",
+      "category": "item",
+      "expectedEnglish": "Hurd Smasher",
+      "ko": "[Hurd Smasher]",
+      "verified": false,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/13198?locale=0",
+          "sha256": "453e6a27f2ee97bffb604fc8126e23e773161160a27fe284f02a8eb0be2917a4"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/13198?locale=1",
+          "sha256": "d5f66f0a922a9f48f629b17eb38fda5b8fd044287675e867121b86871a0a419a"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 13285,
+      "en": "The Blackrock Slicer",
+      "category": "item",
+      "expectedEnglish": "The Blackrock Slicer",
+      "ko": "[The Blackrock Slicer]",
+      "verified": false,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/13285?locale=0",
+          "sha256": "c3b44214aebcc2079b705a0fd8c4998d5bbbbd6eae82da0fc8e1707713731998"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/13285?locale=1",
+          "sha256": "e7af631f6d25bcabeb5de2f622371a8d180830b7ab1fbe331ce4a3721f39acc3"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 13404,
+      "en": "Mask of the Unforgiven",
+      "category": "item",
+      "expectedEnglish": "Mask of the Unforgiven",
+      "ko": "[Mask of the Unforgiven]",
+      "verified": false,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/13404?locale=0",
+          "sha256": "ca168d5b347c20e243630cdf58d387359bd7b298ab16850074cc0eaf7d8b7a2b"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/13404?locale=1",
+          "sha256": "5509a7ce9c2ff974745f3ded61cc1915dc5555035c885f7333a480953414eff0"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 13944,
+      "en": "Tombstone Breastplate",
+      "category": "item",
+      "expectedEnglish": "Tombstone Breastplate",
+      "ko": "[Tombstone Breastplate]",
+      "verified": false,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/13944?locale=0",
+          "sha256": "17da34ca3193b91e3df847d9af7bd877ecdbece0955e7d7b4176498dac8af66f"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/13944?locale=1",
+          "sha256": "ed8a95f80b3c0b74040856a3363f928eff6b417a737563b65f46a9c8cc430e0b"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 13965,
+      "en": "Blackhand's Breadth",
+      "category": "item",
+      "expectedEnglish": "Blackhand's Breadth",
+      "ko": "[Blackhand's Breadth]",
+      "verified": false,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/13965?locale=0",
+          "sha256": "a0fe53f06ca163eace389f48637c40b8844e219d495307256d7a8d7ecfed7c4c"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/13965?locale=1",
+          "sha256": "43f080e87825ae86924eb062573b730b0da8cde9b7a19dea2c7be0da1c696020"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 14554,
+      "en": "Cloudkeeper Legplates",
+      "category": "item",
+      "expectedEnglish": "Cloudkeeper Legplates",
+      "ko": "[Cloudkeeper Legplates]",
+      "verified": false,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/14554?locale=0",
+          "sha256": "b3078aa5a6e5a0752a169453beef8535fcdd538e55e0a1e09ddad963bbe9ac96"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/14554?locale=1",
+          "sha256": "c96c4c9d41013af8617f19c5b4b1d2a2d5140af20e04faea3a5741a7cfd78f46"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 14616,
+      "en": "Bloodmail Boots",
+      "category": "item",
+      "expectedEnglish": "Bloodmail Boots",
+      "ko": "[Bloodmail Boots]",
+      "verified": false,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/14616?locale=0",
+          "sha256": "f96109e24822d5e26558b4e6ce1f0af0f4d9e5061eeab767986c139e1a8210e2"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/14616?locale=1",
+          "sha256": "bace79ec2a1a24614f07e1d53f93af897e8120f047a2759b49c743fcc00a300e"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 15062,
+      "en": "Devilsaur Leggings",
+      "category": "item",
+      "expectedEnglish": "Devilsaur Leggings",
+      "ko": "데빌사우루스 다리보호구",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/15062?locale=0",
+          "sha256": "3ecb442c50c71a79f858eb8ae227463b9c8607c3c67040f180c4ca21337a136c"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/15062?locale=1",
+          "sha256": "88e8286eea9b10eb611cc704075f7dd5ad5d6a8763ab8bee03ac6715acfdab78"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 15063,
+      "en": "Devilsaur Gauntlets",
+      "category": "item",
+      "expectedEnglish": "Devilsaur Gauntlets",
+      "ko": "데빌사우루스 건틀릿",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/15063?locale=0",
+          "sha256": "141f2516dbe069f3d0655e00f13966ed81d3e59ccbacb17ac9a30bb93bc33081"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/15063?locale=1",
+          "sha256": "45f050acc93ecca1e0ed08798171c56322cfad6f6d2cfda91425b85e007d7f8f"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 15411,
+      "en": "Mark of Fordring",
+      "category": "item",
+      "expectedEnglish": "Mark of Fordring",
+      "ko": "[Mark of Fordring]",
+      "verified": false,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/15411?locale=0",
+          "sha256": "304424c9ecd9effebc2399d835d84f3659b0ab68c14b0327e810d98a00b05c0e"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/15411?locale=1",
+          "sha256": "177ed905970cf5781f8974ec3be36861b34542cbcbf541546b09581d31ed6efd"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 15802,
+      "en": "Mooncloth Boots",
+      "category": "item",
+      "expectedEnglish": "Mooncloth Boots",
+      "ko": "달빛매듭 장화",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/15802?locale=0",
+          "sha256": "a7350e90d7d2aed7a35190ab147382842e293aaeb50cfb6291b88d15738e6494"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/15802?locale=1",
+          "sha256": "d8a354bce954030b63c9d022c96821cc57e044c380a30282a975b9eb53dbfa5a"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 16219,
+      "en": "Formula: Enchant Gloves - Greater Agility",
+      "category": "enchant-item",
+      "ko": "주문식: 장갑 마법부여 - 상급 민첩성",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/16219?locale=0",
+          "sha256": "6771e29d0f5aadfd295f8532a117d123eecfc2ef5ebac5502b511e0c52ee6171"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/16219?locale=1",
+          "sha256": "c87ac5ae48d9a01ecdfdfc3413301b7ac70c9d35d5c61619389dbf941937a641"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 16244,
+      "en": "Formula: Enchant Gloves - Greater Strength",
+      "category": "enchant-item",
+      "ko": "주문식: 장갑 마법부여 - 상급 힘",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/16244?locale=0",
+          "sha256": "f987d9fbd56fcccc3f9d8b6e9acd9d2e9dc19c8b65e5d8c6701165ab46bad8a2"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/16244?locale=1",
+          "sha256": "5b02330ad8bde8bd0e7b2d260c08793bb951fc795c27b7fc1699ae8654e5a12f"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 16245,
+      "en": "Formula: Enchant Boots - Greater Agility",
+      "category": "enchant-item",
+      "ko": "주문식: 장화 마법부여 - 상급 민첩성",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/16245?locale=0",
+          "sha256": "56198366b8fb54e6e1ce363c04430411ee091426e3e603e7053d2217361a7fde"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/16245?locale=1",
+          "sha256": "a12588f7b868c5bf040873877f5648a9a8e0e0d43d4e32c632a3c4190e50daf0"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 16246,
+      "en": "Formula: Enchant Bracer - Superior Strength",
+      "category": "enchant-item",
+      "ko": "주문식: 팔보호구 마법부여 - 최상급 힘",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/16246?locale=0",
+          "sha256": "424aefeb35cce98f45fa070ebaa5421a2f13d6d8cd3dbfee459373c158c71b71"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/16246?locale=1",
+          "sha256": "1d47feeb6fabc01a17a231336c49bf10194adc3b74706eab471346d3fe551aa4"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 16250,
+      "en": "Formula: Enchant Weapon - Superior Striking",
+      "category": "enchant-item",
+      "ko": "주문식: 무기 마법부여 - 최상급 공격력",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/16250?locale=0",
+          "sha256": "774c2bc7c34da7ceba1896ced82011f65b598586955b6701d8e1f2271381602a"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/16250?locale=1",
+          "sha256": "36a7e92452595d9e4d27a657e97781316f73c46a08821065d2fd65032062f7fc"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 16252,
+      "en": "Formula: Enchant Weapon - Crusader",
+      "category": "enchant-item",
+      "ko": "주문식: 무기 마법부여 - 성전사",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/16252?locale=0",
+          "sha256": "28e693b3c9d1f31d0cad2e1ec2b06dfde503ba5655051c3097c579eb84f7be2a"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/16252?locale=1",
+          "sha256": "437b408db299c405e33d24eb864b7ab97aa82fb88738cb96c0bfd5bd8c9da53f"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 16253,
+      "en": "Formula: Enchant Chest - Greater Stats",
+      "category": "enchant-item",
+      "ko": "주문식: 가슴보호구 마법부여 - 상급 능력치",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/16253?locale=0",
+          "sha256": "a0a132e977d429fa8b10d0c3b00448a8760f68ff64945ba9971f4f846bd68e23"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/16253?locale=1",
+          "sha256": "b2d9c9b5ecd796fb5590ae6c4c106e07caa391786c0471eda1d5856397e3eff5"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 16667,
+      "en": "Coif of Elements",
+      "category": "item",
+      "expectedEnglish": "Coif of Elements",
+      "ko": "정령의 코이프",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/16667?locale=0",
+          "sha256": "bbbb22c13070fae7d6f94f50d4f4a566440389b0fba08a1741eb48c8fb02d49e"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/16667?locale=1",
+          "sha256": "5bf4c407ba56cb55487a5dae15df13cbf8ac26920cd74e84cded99035678d322"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 17182,
+      "en": "Sulfuras, Hand of Ragnaros",
+      "category": "item",
+      "expectedEnglish": "Sulfuras, Hand of Ragnaros",
+      "ko": "설퍼라스 - 라그나로스의 손",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/17182?locale=0",
+          "sha256": "00da52d23c69f1ba3cea7da3ad595f8677db99109aa6ddc048c3eed4ab1454f5"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/17182?locale=1",
+          "sha256": "5f43c338590640bb90243242a26219e0bd33906a4db6932ecfdb78a2c2d43b8f"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 17713,
+      "en": "Blackstone Ring",
+      "category": "item",
+      "expectedEnglish": "Blackstone Ring",
+      "ko": "[Blackstone Ring]",
+      "verified": false,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/17713?locale=0",
+          "sha256": "481cb2069c030bdd5447349f03422aa32ca98da73c911be2d6d9ac8ad3321a2a"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/17713?locale=1",
+          "sha256": "3f14127da6511681537aae88e29d116860992f806fa16d2a361eec680ef313d8"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 18329,
+      "en": "Arcanum of Rapidity",
+      "category": "enchant-item",
+      "ko": "신속의 영석",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/18329?locale=0",
+          "sha256": "dbaaeb0f6992398c14862a29d8e69b3199cfd530b1ecddebe9753ca9cfffd5f4"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/18329?locale=1",
+          "sha256": "cb8eefd20e78330e933b5a11a99322ff04b4b81a99371a40994068ec7ae568a4"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 18330,
+      "en": "Arcanum of Focus",
+      "category": "enchant-item",
+      "ko": "집중의 영석",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/18330?locale=0",
+          "sha256": "2ef8e69686df2876132081167caec1010d5624a68f2af8d4565afd1336d26d03"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/18330?locale=1",
+          "sha256": "a72d7cb4c19c82d72b22a4cb97859b791cad96c55834503d3bc963d8c13f946f"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 18421,
+      "en": "Backwood Helm",
+      "category": "item",
+      "expectedEnglish": "Backwood Helm",
+      "ko": "[Backwood Helm]",
+      "verified": false,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/18421?locale=0",
+          "sha256": "cfb8d9e4c104e1864f3d23ecbb0538b93189966859c7833dcde78b7f6d299969"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/18421?locale=1",
+          "sha256": "029b03aa1fbac8f1fc034a20e0a8bc704ef8215649c000930da080670fe0ccd9"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 18479,
+      "en": "Carrion Scorpid Helm",
+      "category": "item",
+      "expectedEnglish": "Carrion Scorpid Helm",
+      "ko": "[Carrion Scorpid Helm]",
+      "verified": false,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/18479?locale=0",
+          "sha256": "d4f6dad0853338c186ba0316235b5ce2c0b500c4e7238c6cd989de21c93cb393"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/18479?locale=1",
+          "sha256": "abdcabb68cb41984e2c860351b2ff712f5d7b13f1100ca941d9445bcc89c075d"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 18490,
+      "en": "Insightful Hood",
+      "category": "item",
+      "expectedEnglish": "Insightful Hood",
+      "ko": "[Insightful Hood]",
+      "verified": false,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/18490?locale=0",
+          "sha256": "76c41ea9b705e8d76dabfdc177dc5fe1e28fdff4e7811903e6d505896b457d2e"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/18490?locale=1",
+          "sha256": "94ffc181891373f06cf119420262f0332c851935b76facf7494ea5beeb9931eb"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 18523,
+      "en": "Brightly Glowing Stone",
+      "category": "item",
+      "expectedEnglish": "Brightly Glowing Stone",
+      "ko": "[Brightly Glowing Stone]",
+      "verified": false,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/18523?locale=0",
+          "sha256": "34ee54e42b091c589e509a183d311e12a72e3319d0b272fc858faf7b6885d3fc"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/18523?locale=1",
+          "sha256": "06429fa09067a8ba12f5f8d048dd1c0f91efa67721b8c63617bca7113cf31d58"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 18526,
+      "en": "Crown of the Ogre King",
+      "category": "item",
+      "expectedEnglish": "Crown of the Ogre King",
+      "ko": "[Crown of the Ogre King]",
+      "verified": false,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/18526?locale=0",
+          "sha256": "012e39de2e8bcef7ce2d15d2f06d37c7d4cc14a1ae0a2e787bb68b1e8bfb3ed1"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/18526?locale=1",
+          "sha256": "a6a930e3877d018ac5ba3c8f20cd4d28b245bcc4f4ecd5004517e32f35b72d28"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 18698,
+      "en": "Tattered Leather Hood",
+      "category": "item",
+      "expectedEnglish": "Tattered Leather Hood",
+      "ko": "[Tattered Leather Hood]",
+      "verified": false,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/18698?locale=0",
+          "sha256": "92a25dfe92b36c216a6ae877e49e57bcb9578606280236ef215e47d733227901"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/18698?locale=1",
+          "sha256": "73ad57bd5d9ee00e43e6452ffbe877c57fc47f2a48d5cfc6165f1da3a41b1385"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 18807,
+      "en": "Helm of Latent Power",
+      "category": "item",
+      "expectedEnglish": "Helm of Latent Power",
+      "ko": "잠재력의 투구",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/18807?locale=0",
+          "sha256": "183a7941e9501ddfabcce2a267160d793413ac9b311ad4496a11d3128682d20b"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/18807?locale=1",
+          "sha256": "0d62a9d8688694d5befb359da8d173d2a73dbcca7c67c09f02bc6fb6a4339b24"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 19323,
+      "en": "The Unstoppable Force",
+      "category": "item",
+      "expectedEnglish": "The Unstoppable Force",
+      "ko": "단호의 철퇴",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/19323?locale=0",
+          "sha256": "ca0ef8e10ba05b16ac26e7e307f0984ea990b7d8915d9b7d046eac2468592cda"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/19323?locale=1",
+          "sha256": "d635d51fa36c9fcdcacf1e1bbe9d3bb623119242b6755103fef65c2131f70ab2"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 19325,
+      "en": "Don Julio's Band",
+      "category": "item",
+      "expectedEnglish": "Don Julio's Band",
+      "ko": "돈 훌리오의 고리",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/19325?locale=0",
+          "sha256": "e9f3d64beae6df2e861d50ff6423c3e7e4a2bc0f13eb9e3b35045b8008b00b7a"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/19325?locale=1",
+          "sha256": "851cb3dba5fab5aa1e5a9dfd0ea5e3f99e87f16b62651dd83087c4aaf994a47a"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 20134,
+      "en": "Skyfury Helm",
+      "category": "item",
+      "expectedEnglish": "Skyfury Helm",
+      "ko": "[Skyfury Helm]",
+      "verified": false,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/20134?locale=0",
+          "sha256": "e06708b55bc0edbcaeb59294c2776e6e2336ecf457aa39350bff7fdc9ebe3962"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/20134?locale=1",
+          "sha256": "fa36ec9e8e2a070d19c1751a5210b812c000b1f915007a7a22cff080eca91bc4"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 22267,
+      "en": "Spellweaver's Turban",
+      "category": "item",
+      "expectedEnglish": "Spellweaver's Turban",
+      "ko": "[Spellweaver's Turban]",
+      "verified": false,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/22267?locale=0",
+          "sha256": "db375a9af44c4abd06e86ddbf42e58d408be83f2b2975a438f96f8794a65b87c"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/22267?locale=1",
+          "sha256": "6fb3358a9d1ab7fc7a5c288c2016963c81c01f38d5d60ad90604f48b34f488dd"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 22273,
+      "en": "Moonshadow Hood",
+      "category": "item",
+      "expectedEnglish": "Moonshadow Hood",
+      "ko": "달그림자 두건",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/22273?locale=0",
+          "sha256": "6d1a93f96947aa0cdefe01c7c2a3f2a2d02201dc97fe7a514fe2be388271455a"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/22273?locale=1",
+          "sha256": "0abcbf3774744c5d1f9a450fa5ee0a34af9b28c7ac79fcf589e8b3d3c8684705"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 22321,
+      "en": "Heart of Wyrmthalak",
+      "category": "item",
+      "expectedEnglish": "Heart of Wyrmthalak",
+      "ko": "[Heart of Wyrmthalak]",
+      "verified": false,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/22321?locale=0",
+          "sha256": "e9c919ceba9d39061587162674b1167d72c3c0fa4eab89268bd5f852cad94a9c"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/22321?locale=1",
+          "sha256": "fac73d9c02d7f2b8b2c6bebde40c4ff5cfe21a4dd889bc060f877f88c60341f3"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 22395,
+      "en": "Totem of Rage",
+      "category": "item",
+      "expectedEnglish": "Totem of Rage",
+      "ko": "[Totem of Rage]",
+      "verified": false,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/22395?locale=0",
+          "sha256": "0cb7cae3db97a8526eec91e26dbf32eeb9826102c0f3c882db60d2f3ca2f7929"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/22395?locale=1",
+          "sha256": "8f5d9ad085e3bb034eafc0c4470aace2dcb3d220a702826c9112ad1fb31524cc"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 227001,
+      "en": "Bindings of The Five Thunders",
+      "category": "item",
+      "expectedEnglish": "Bindings of The Five Thunders",
+      "ko": "우레의 손목띠",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/227001?locale=0",
+          "sha256": "9bf75a8d6c4529491e209afa1948c542c9c3e727fd166cc4c37b4255064833e5"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/227001?locale=1",
+          "sha256": "8279d73807834f1c9ee1314c40fda0724d63425609939a2c4a85661e36140c59"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 227002,
+      "en": "Coif of The Five Thunders",
+      "category": "item",
+      "expectedEnglish": "Coif of The Five Thunders",
+      "ko": "우레의 코이프",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/227002?locale=0",
+          "sha256": "4ad0d4a66bd0ea293472516449dc2df0647ea8087c624a89b6581b4e0e6fdb34"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/227002?locale=1",
+          "sha256": "ae2c5f1907006731c3a1da76d69c102856e5474b6f8f1c2273b374d2603f9522"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 227003,
+      "en": "Pauldrons of The Five Thunders",
+      "category": "item",
+      "expectedEnglish": "Pauldrons of The Five Thunders",
+      "ko": "우레의 어깨갑옷",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/227003?locale=0",
+          "sha256": "28b0a677c9c37f9e1f9fb79f0178c295eeb73186e0d7d14b22f47e7799376cd5"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/227003?locale=1",
+          "sha256": "d706aa860846d0f8e6514db7f53054d1985a014b797573c8030ec435adf9143d"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 227004,
+      "en": "Vest of The Five Thunders",
+      "category": "item",
+      "expectedEnglish": "Vest of The Five Thunders",
+      "ko": "우레의 조끼",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/227004?locale=0",
+          "sha256": "b14fefa00c6ea75aefa9e19265ee2f253b14f0d4ddeabe5ce2d41771c080cd75"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/227004?locale=1",
+          "sha256": "7ef5816d11a6e42af03fa9e7712e3a7efea088fa9d127cb947b6f76805752dbc"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 227005,
+      "en": "Kilt of The Five Thunders",
+      "category": "item",
+      "expectedEnglish": "Kilt of The Five Thunders",
+      "ko": "우레의 킬트",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/227005?locale=0",
+          "sha256": "4b14459edc4c5d746c5d859608217ea627f9be2bf4bfd599ff8db7973138aafa"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/227005?locale=1",
+          "sha256": "74916dcb66c3d3ea43e0c56b39c3ef980eeb290ddc4442218b51fb7498f2eb05"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 227006,
+      "en": "Gauntlets of The Five Thunders",
+      "category": "item",
+      "expectedEnglish": "Gauntlets of The Five Thunders",
+      "ko": "우레의 건틀릿",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/227006?locale=0",
+          "sha256": "54409852ca4c4f1b9c8ca6630b2da63241e2140dd93ad086578ac8b7e21bedb8"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/227006?locale=1",
+          "sha256": "d3792f30269fa9c86989c3ee0e80f6bfd779c365cd40541442a33d51bbdd0c3d"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 227007,
+      "en": "Slippers of The Five Thunders",
+      "category": "item",
+      "expectedEnglish": "Slippers of The Five Thunders",
+      "ko": "우레의 끌신",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/227007?locale=0",
+          "sha256": "3d6d44ff9700911026562fa09d9a1fbde2bf91528e1bef60deda56cbd3123663"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/227007?locale=1",
+          "sha256": "105f8d0fd983b09a4399cb9d06a1a82392a882447e333324a00c17abcc61017e"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 227008,
+      "en": "Cord of The Five Thunders",
+      "category": "item",
+      "expectedEnglish": "Cord of The Five Thunders",
+      "ko": "우레의 장식끈",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/227008?locale=0",
+          "sha256": "5b04bc303f8415a55a80680e30b81b7f614e630bf240b21eeafb907ddd3b3f63"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/227008?locale=1",
+          "sha256": "4267c90e1465c7868fe37d13161f8db2bb8526d1c3e0afa8c1d562c46aa58737"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 227009,
+      "en": "Bracers of The Five Thunders",
+      "category": "item",
+      "expectedEnglish": "Bracers of The Five Thunders",
+      "ko": "우레의 팔보호구",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/227009?locale=0",
+          "sha256": "2214ae91303e6c967d3b7287bf92512e394ba633e0db33983e2eb09343c7343d"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/227009?locale=1",
+          "sha256": "16932c1840493f43a3d9109c7fcbf6a2f260e240f078a72680691c55ceaed34c"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 227010,
+      "en": "Sash of The Five Thunders",
+      "category": "item",
+      "expectedEnglish": "Sash of The Five Thunders",
+      "ko": "우레의 장식띠",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/227010?locale=0",
+          "sha256": "9e8a33f6dcf01db8c9288d4694487301e1280c3681f97738c36ae83394ec6d5c"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/227010?locale=1",
+          "sha256": "4cb106f785c1e6d0dbd7b445f0754aa8375486a339fdf1cb5c37801393112303"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 227011,
+      "en": "Mantle of The Five Thunders",
+      "category": "item",
+      "expectedEnglish": "Mantle of The Five Thunders",
+      "ko": "우레의 어깨덧옷",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/227011?locale=0",
+          "sha256": "521b1d3c62a185cde186bd38fb01ef2367a8bda31bd0d9a2f1135e5e7636eb60"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/227011?locale=1",
+          "sha256": "c1e62f84c5ebac5fbfd742997d9ef821c348b4714ffff1f417a81b183a5c28a5"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 227012,
+      "en": "Leggings of The Five Thunders",
+      "category": "item",
+      "expectedEnglish": "Leggings of The Five Thunders",
+      "ko": "우레의 다리보호구",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/227012?locale=0",
+          "sha256": "cb21cd02121cfa3f5acce097b90e11372c1c7ae388f15cac580b2e09e21c390c"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/227012?locale=1",
+          "sha256": "2b2d61fe0ba6969b7ebe6f64e1859b696c2593edc175897407f865bd1d38a9f4"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 227013,
+      "en": "Crown of The Five Thunders",
+      "category": "item",
+      "expectedEnglish": "Crown of The Five Thunders",
+      "ko": "우레의 관",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/227013?locale=0",
+          "sha256": "da0fa0ac93482c01ddbf296489bc3d42ecf7603c9639b064fa0cae7a8fb0d889"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/227013?locale=1",
+          "sha256": "02b142d5d1740617ee3afa02a8c554d4335f3da448c8e84252c22d5b66f67a67"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 227014,
+      "en": "Grasp of The Five Thunders",
+      "category": "item",
+      "expectedEnglish": "Grasp of The Five Thunders",
+      "ko": "우레의 손아귀",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/227014?locale=0",
+          "sha256": "0ac9d2e55d87239e2169749c8c5502ade8332ca3010f781f46b7d99632683ed6"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/227014?locale=1",
+          "sha256": "4c2edcfad61de8df49309c6c9fd28e5eeaf2447c84352bf178e88b52057a0189"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 227015,
+      "en": "Greaves of The Five Thunders",
+      "category": "item",
+      "expectedEnglish": "Greaves of The Five Thunders",
+      "ko": "우레의 경갑",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/227015?locale=0",
+          "sha256": "ce8ac2dbc829a8a6344c5f57bb1f96b0d708132fa216de6b29c08b8661456b8a"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/227015?locale=1",
+          "sha256": "6510cd4b52ddfcf8c4d5168c585a1d1ca9e0697a6e88be1d0c0bd022acd05208"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 227016,
+      "en": "Tunic of The Five Thunders",
+      "category": "item",
+      "expectedEnglish": "Tunic of The Five Thunders",
+      "ko": "우레의 튜닉",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/227016?locale=0",
+          "sha256": "1c7fdcb734be798aa0ca42c27deb70a41e2f19afc7f66ec1dfda07f854fe8a19"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/227016?locale=1",
+          "sha256": "d1ee5d16e293d084d6ccce16fb167dd243d6d5c3a1377206727b49b6b6fee594"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 227017,
+      "en": "Bands of The Five Thunders",
+      "category": "item",
+      "expectedEnglish": "Bands of The Five Thunders",
+      "ko": "우레의 손목매듭",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/227017?locale=0",
+          "sha256": "3445d907fa4d42f6390ac0a1393d6c48e0823fb9a9ebf57b1f169e39af5ac3b2"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/227017?locale=1",
+          "sha256": "7d4814ddecac5041e60c99a5a95cae7fce8c2a2f7e082f75a6f9b9a47a789c7a"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 227018,
+      "en": "Girdle of The Five Thunders",
+      "category": "item",
+      "expectedEnglish": "Girdle of The Five Thunders",
+      "ko": "우레의 요대",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/227018?locale=0",
+          "sha256": "06fafa8c882a1d903e08c57a7c601a6330bc115e8bf3ad34af38618d975c4747"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/227018?locale=1",
+          "sha256": "3facf1ee8964633c73721f6a11a7acca986167814c4fde237a2c6033aa3dd097"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 227019,
+      "en": "Spaulders of The Five Thunders",
+      "category": "item",
+      "expectedEnglish": "Spaulders of The Five Thunders",
+      "ko": "우레의 어깨덮개",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/227019?locale=0",
+          "sha256": "d58dee7724e9f092d2acd980307d15c805373668176b200caf2576128b100c45"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/227019?locale=1",
+          "sha256": "03af2961c0c2a2ae939a2f1b677edde352b379d03a2ec34cfb057169940f1cc4"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 227020,
+      "en": "Legplates of The Five Thunders",
+      "category": "item",
+      "expectedEnglish": "Legplates of The Five Thunders",
+      "ko": "우레의 다리갑옷",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/227020?locale=0",
+          "sha256": "ed0c7e2b38ad2df71d2183a1d319120de5e257a5b836e5bf9240acb9d1ec4815"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/227020?locale=1",
+          "sha256": "2d4f223a64b34ab9301b7c0aeb51cfbf9a157620ed8186266cc0cfd6951db939"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 227021,
+      "en": "Face of The Five Thunders",
+      "category": "item",
+      "expectedEnglish": "Face of The Five Thunders",
+      "ko": "우레의 안면",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/227021?locale=0",
+          "sha256": "69ac06c4715a7b194f594fe5d754418db376131be42a6d9134cbda78a7176fc3"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/227021?locale=1",
+          "sha256": "b8c819556d4d6dc00e1043c236eeb1afa7e415f0aea818059b4e49c62a03792b"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 227022,
+      "en": "Fists of The Five Thunders",
+      "category": "item",
+      "expectedEnglish": "Fists of The Five Thunders",
+      "ko": "우레의 철권",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/227022?locale=0",
+          "sha256": "28cd55040ee5953eac68d2bd2ebb075df056d9be9372ca9f9deeb8be7b44e1c0"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/227022?locale=1",
+          "sha256": "6858086d1f1fd2030af88cac4041db8d99c743c082358912e3a1d4454686f494"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 227023,
+      "en": "Treads of The Five Thunders",
+      "category": "item",
+      "expectedEnglish": "Treads of The Five Thunders",
+      "ko": "우레의 발보호대",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/227023?locale=0",
+          "sha256": "d6193827824ff676a6550e010647fa3f66bc20075c0d3d98985725b3b2558999"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/227023?locale=1",
+          "sha256": "ff9d18c21c0d91360564725aaf76b241e590212f3f2dd1db7d7c08212ce588be"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 227024,
+      "en": "Chain of The Five Thunders",
+      "category": "item",
+      "expectedEnglish": "Chain of The Five Thunders",
+      "ko": "우레의 사슬",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/227024?locale=0",
+          "sha256": "81b17b20d29f39ebfe4baa615ae737c7147e4ac41861fb72857ab81a0a6ece15"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/227024?locale=1",
+          "sha256": "f8d13d9c0338f3424d0559c6885802cd458b2569b10f17d684cc53cc9438d3e1"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 249514,
+      "en": "Formula: Enchant Bracer - Greater Agility",
+      "category": "enchant-item",
+      "ko": "주문식: 손목보호구 마법부여 - 상급 민첩성",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/249514?locale=0",
+          "sha256": "32c382f51adfee7895628d4c84cdd377c082175faf830d47a1862a341d9d5b7f"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/249514?locale=1",
+          "sha256": "18a107ec2f6aaa32c124fe694f88fa55d3b7657223e5d6e1826b91de3b550a51"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 252604,
+      "en": "Blue Dragonscale Helm",
+      "category": "item",
+      "expectedEnglish": "Blue Dragonscale Helm",
+      "ko": "푸른용비늘 투구",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/252604?locale=0",
+          "sha256": "40ddc16e01a9fdc52f54e3db5f24d7da9391c5b02fb6c715c15a27d35f6ae240"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/252604?locale=1",
+          "sha256": "240d9d0c74acea45836806fca140f5f022682537229a35aafc0acf0404465178"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 252605,
+      "en": "Black Dragonscale Helm",
+      "category": "item",
+      "expectedEnglish": "Black Dragonscale Helm",
+      "ko": "검은용비늘 투구",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/252605?locale=0",
+          "sha256": "fab5b0f394692bc9ec3595b0a609dadd57e401ee79a0bdb92265763249991377"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/252605?locale=1",
+          "sha256": "39150843bf56b5f8281ed39b3c2f4a8a5de909ebd0cefc4d528d517a4c555e31"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 252606,
+      "en": "Pristine Scorpid Leggings",
+      "category": "item",
+      "expectedEnglish": "Pristine Scorpid Leggings",
+      "ko": "온전한 전갈 다리보호구",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/252606?locale=0",
+          "sha256": "cef8bf7fe1b3ad9d510523eab3bdd2bcee6376dc428ab56a6f85fe703c35c9cf"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/252606?locale=1",
+          "sha256": "83b08ba554e2072e025639efd446be7ea90cf4d03f0e6aee2c5d33215892629f"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 272406,
+      "en": "Channeler's Ring",
+      "category": "item",
+      "expectedEnglish": "Channeler's Ring",
+      "ko": "역술사의 반지",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/272406?locale=0",
+          "sha256": "eeec92e72aaed30c318ab8811912d34432c1ab4499190d7d6b239d16b8994ec9"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/272406?locale=1",
+          "sha256": "395382919bf41888cd9a547c86839570db7256efd89e938906d15870926f94e8"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 272411,
+      "en": "Arcanoweave Cloak",
+      "category": "item",
+      "expectedEnglish": "Arcanoweave Cloak",
+      "ko": "비전매듭 망토",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/272411?locale=0",
+          "sha256": "53c245f09ec956f1db95e2c88e81bcc793e458f12d270436427eaf52d49c30f2"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/272411?locale=1",
+          "sha256": "5909e327c1109d2217abe04fbf70d2e5deb34393d643f2abab06843427bc31b2"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 272543,
+      "en": "Premier Warlord's Linked Helm",
+      "category": "item",
+      "expectedEnglish": "Premier Warlord's Linked Helm",
+      "ko": "최고급 장군의 사슬매듭 투구",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/272543?locale=0",
+          "sha256": "87e06d9925990552daaceca5a9a468114a49eecd0ee981dd9c6df073bcba3420"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/272543?locale=1",
+          "sha256": "5594a1494a891d2ff14d2a6c8c41789858b1a5218d7a382160fb8402d10f0b1b"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 273336,
+      "en": "Premier Centurion's Mail Boots",
+      "category": "item",
+      "expectedEnglish": "Premier Centurion's Mail Boots",
+      "ko": "최고급 백인대장의 쇠사슬 장화",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/273336?locale=0",
+          "sha256": "ec802dc6d54205cee30d09f15366dffa2a51bc834163f04bf26f19cb352b7fe8"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/273336?locale=1",
+          "sha256": "52b83a21c0715922acc496dbafffaacc661f9e7dca4505aa6936295ff611b8b8"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 273341,
+      "en": "Premier Warlord's Mail Helm",
+      "category": "item",
+      "expectedEnglish": "Premier Warlord's Mail Helm",
+      "ko": "최고급 장군의 쇠사슬 투구",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/273341?locale=0",
+          "sha256": "ac87cbf13e72e205c9bb04a0da6a898adc867b7928ec5a4447217107c738c771"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/273341?locale=1",
+          "sha256": "cad19c6df69a99f9e7c96f7a049820e52831c381ea937da1870bc568d8e0de44"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 273539,
+      "en": "Enchant Bracer - Greater Strength",
+      "category": "enchant-item",
+      "ko": "손목보호구 마법부여 - 상급 힘",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/273539?locale=0",
+          "sha256": "3795c66f9b503450820494f140b1263b5717d6366da9926131163d6bff32f0dd"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/273539?locale=1",
+          "sha256": "f51eb72ecb8c6dcbc036cc89d78b07909982050ecb37a4c528c045fab8abafc4"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 273607,
+      "en": "Enchant Weapon - Grand Crusader",
+      "category": "enchant-item",
+      "ko": "무기 마법부여 - 십자군 사령관",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/273607?locale=0",
+          "sha256": "c5996c14b045cf3e7f37bc71f444af46fba7aa6e8859087cb45d7e2c6fd73fc8"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/273607?locale=1",
+          "sha256": "8d07570db56de09b94f31f396014af150b48afd82a8187e1b01b996663eb2e6c"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 273623,
+      "en": "Enchant Gloves - Superior Strength",
+      "category": "enchant-item",
+      "ko": "장갑 마법부여 - 최상급 힘",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/273623?locale=0",
+          "sha256": "5c8d4f0c60125472138315dfcee7055b226a7e0b44736b58d4617b0ba70e31fa"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/273623?locale=1",
+          "sha256": "8e734d0e4fc2648a48ce8858900f74ed53b4563602923eb0ad4167c17474ab40"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 274188,
+      "en": "Premier Field Marshal's Flatmail Helm",
+      "category": "item",
+      "expectedEnglish": "Premier Field Marshal's Flatmail Helm",
+      "ko": "최고급 야전사령관의 평사슬 투구",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/274188?locale=0",
+          "sha256": "4035ca2c376b3c43d82c1f56ac7f8917480b5bcb7ccd9e2b2822231d8c7a6acd"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/274188?locale=1",
+          "sha256": "ac8841ad65ed3164e609aa70f5b8c490399d8c6e70321985ea7c41e7019b0499"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 274203,
+      "en": "Premier Field Marshal's Scalemail Helm",
+      "category": "item",
+      "expectedEnglish": "Premier Field Marshal's Scalemail Helm",
+      "ko": "최고급 야전사령관의 비늘사슬 투구",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/274203?locale=0",
+          "sha256": "a2435df53395ff3e92de6ab30dfbd06e8d1f8aab013a658a8945818e00d622b4"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/274203?locale=1",
+          "sha256": "be5b3da971b51587bb2d8f12621123ed9c8550fbbdd7dfdc057e3d1d378a0189"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 279253,
+      "en": "Outlaw's Collar",
+      "category": "item",
+      "expectedEnglish": "Outlaw's Collar",
+      "ko": "무법자의 목장식",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/279253?locale=0",
+          "sha256": "b1a94ef1e494eaa8c4b15610a9480356d125e5a29fe48fa5032373142c744a66"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/279253?locale=1",
+          "sha256": "af930eaaaa54d7310df5fefeb417b341af2580380209c352e7a5807fd09b163f"
+        }
+      ]
+    },
+    {
+      "kind": "item",
+      "id": 284086,
+      "en": "Scarlet Executioner's Guise",
+      "category": "item",
+      "expectedEnglish": "Scarlet Executioner's Guise",
+      "ko": "[Scarlet Executioner's Guise]",
+      "verified": false,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/284086?locale=0",
+          "sha256": "800895db617d9ff30070e470b3ff478332ca8870ccab484e2361399778960050"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/item/284086?locale=1",
+          "sha256": "13d309b7503932ec0669205747b428b14e3ccc14d06d98cdf18593df4246734f"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 403,
+      "en": "Lightning Bolt",
+      "category": "spell",
+      "expectedEnglish": "Lightning Bolt",
+      "ko": "번개 화살",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/403?locale=0",
+          "sha256": "fe6b8b39445b90a07dd133bc9eb547e19983a3234b622af5d93520954c905c89"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/403?locale=1",
+          "sha256": "e478c408011d5408da27e9e8ddda6ed6d8a226581397c4701a33aa884caa3c56"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 421,
+      "en": "Chain Lightning",
+      "category": "spell",
+      "expectedEnglish": "Chain Lightning",
+      "ko": "연쇄 번개",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/421?locale=0",
+          "sha256": "0db4c908fb2d79dd23921dd0a28c1f7bc35bdca9105c12bd88753c678851cf73"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/421?locale=1",
+          "sha256": "8ad2ddc4f5b4179dbd1b0e808af935cf5e75a01830d5aea952cb82270d2cd6b7"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 529,
+      "en": "Lightning Bolt",
+      "category": "spell",
+      "expectedEnglish": "Lightning Bolt",
+      "ko": "번개 화살",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/529?locale=0",
+          "sha256": "4216fb5a07d30a68e391617953e4035479138e5d021597ebb02c92d9ea4449d7"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/529?locale=1",
+          "sha256": "f56507a623f2840ea4f14819e02dfc5597b46d4c8aa5c03d829500e59f538afc"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 548,
+      "en": "Lightning Bolt",
+      "category": "spell",
+      "expectedEnglish": "Lightning Bolt",
+      "ko": "번개 화살",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/548?locale=0",
+          "sha256": "d1b6501538eadae694123b6b7958e1fd3abbf5c09ff5b3954eb3ef6543d63e11"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/548?locale=1",
+          "sha256": "615575ff4fe57e798883c2d40afebbbc117f514c56488851cbe18e1ea7bc633d"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 915,
+      "en": "Lightning Bolt",
+      "category": "spell",
+      "expectedEnglish": "Lightning Bolt",
+      "ko": "번개 화살",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/915?locale=0",
+          "sha256": "c8e7830c3d9f3c62dcf5a3f3d4f506b9a1bf7e2848e26e1ffecf1ebfd6fbf86e"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/915?locale=1",
+          "sha256": "5aba6548bb6867a8dd1e6b686a29c627cb1fde8fa04d3effa95c0aee8dac74ec"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 930,
+      "en": "Chain Lightning",
+      "category": "spell",
+      "expectedEnglish": "Chain Lightning",
+      "ko": "연쇄 번개",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/930?locale=0",
+          "sha256": "9d0f85d282fcbaccd5de15acd6537ef1fda1e471b0c1280f731e50a431558d18"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/930?locale=1",
+          "sha256": "ba4004e5c7c62378056d1d93296a9cde4590979a989300d446c6c43ae002d2f1"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 943,
+      "en": "Lightning Bolt",
+      "category": "spell",
+      "expectedEnglish": "Lightning Bolt",
+      "ko": "번개 화살",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/943?locale=0",
+          "sha256": "3b24bf7e515d0d0ec4fdffd4bda11f36ecdaec9a7d58e1651bc660d4a10e4a2a"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/943?locale=1",
+          "sha256": "78b43978899ad996868bfb01513bd8a7fbb3602947dec0d3d2767513f1eec7cd"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 2860,
+      "en": "Chain Lightning",
+      "category": "spell",
+      "expectedEnglish": "Chain Lightning",
+      "ko": "연쇄 번개",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/2860?locale=0",
+          "sha256": "01d96962545002a71d84b505b64229d0612fef02bc27429ef8a0122932bd0c3c"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/2860?locale=1",
+          "sha256": "35e2837680dafb7b0e4336bf275dbc053b102b3c38144de54b4fef1a3c8002a1"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 5675,
+      "en": "Mana Spring Totem",
+      "category": "spell",
+      "expectedEnglish": "Mana Spring Totem",
+      "ko": "마나샘 토템",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/5675?locale=0",
+          "sha256": "5f85b3b9e8d9b0c1f8fe1df787055d9c16204eee25e6252b7751cac6189a6704"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/5675?locale=1",
+          "sha256": "b605edbc7edbd2378ce604b1f37c6d8cf95c304c003f67fddd75f5f200753f4e"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 6041,
+      "en": "Lightning Bolt",
+      "category": "spell",
+      "expectedEnglish": "Lightning Bolt",
+      "ko": "번개 화살",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/6041?locale=0",
+          "sha256": "783906a5dd683922abc4e29b11be0fac010e6ef91e2b025efcda0fa15fae68bb"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/6041?locale=1",
+          "sha256": "d70f50f13483957b3c74e02c364bf7837e230d96b068566872628aa8e2ad4d5d"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 8024,
+      "en": "Flametongue Weapon",
+      "category": "spell",
+      "expectedEnglish": "Flametongue Weapon",
+      "ko": "불꽃의 무기",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/8024?locale=0",
+          "sha256": "5efc6b2425c49b4d91edbf8041dad1910c8a14a4c42809b988fcae3ea45f40ab"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/8024?locale=1",
+          "sha256": "3a51f717807906959dad9ef1f3b08c1abb4bb87ea9b85bbc1cd3e31ab0020aa9"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 8033,
+      "en": "Frostbrand Weapon",
+      "category": "spell",
+      "expectedEnglish": "Frostbrand Weapon",
+      "ko": "냉기의 무기",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/8033?locale=0",
+          "sha256": "671b24bd9348598ed91d5a5781d576f99f08122759851cc80cd1bcbe47900d49"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/8033?locale=1",
+          "sha256": "376d52e65b90d86a0805cc1ba11cd2fd3ced7c6d36fc6331003d3b07328648f1"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 8042,
+      "en": "Earth Shock",
+      "category": "spell",
+      "expectedEnglish": "Earth Shock",
+      "ko": "대지 충격",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/8042?locale=0",
+          "sha256": "c26f817b5cdc6cab1bb6d93f0b16da4d46c7f8b73eaa7c42193c657e00740183"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/8042?locale=1",
+          "sha256": "2233328338b652f2461ebfdaa84766e6e24fdacc005ab9a601d58cadfe805624"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 8044,
+      "en": "Earth Shock",
+      "category": "spell",
+      "expectedEnglish": "Earth Shock",
+      "ko": "대지 충격",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/8044?locale=0",
+          "sha256": "58192591e938770a22ddf39c5caf170682f0668e148f64470ad7421e1ad76b44"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/8044?locale=1",
+          "sha256": "37f5f9df5dd10d44c31be474a015fefadec467ae59dfc0c23f38cf4f235ef73a"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 8045,
+      "en": "Earth Shock",
+      "category": "spell",
+      "expectedEnglish": "Earth Shock",
+      "ko": "대지 충격",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/8045?locale=0",
+          "sha256": "6b3905011eae85769152c82128f48f9a3945b6416af04790b26711a7b4296b8a"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/8045?locale=1",
+          "sha256": "b1506f1e5c546be1f3e08a96597f4863f7a45820ff6ba05b97ec8d8f270968b8"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 8046,
+      "en": "Earth Shock",
+      "category": "spell",
+      "expectedEnglish": "Earth Shock",
+      "ko": "대지 충격",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/8046?locale=0",
+          "sha256": "addfa4cb662cf6c31101111348404395eb598dde29d90a375fd56fa26ef11871"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/8046?locale=1",
+          "sha256": "b6458cba10c88cab2427748b8b0189aa54c3c84fcb9c9c1b8b42c172603517f7"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 8050,
+      "en": "Flame Shock",
+      "category": "spell",
+      "expectedEnglish": "Flame Shock",
+      "ko": "화염 충격",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/8050?locale=0",
+          "sha256": "4847bb7cb933f0d18cad94c50d1b2939068ef4dd2b42afb32c7661080d58abec"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/8050?locale=1",
+          "sha256": "f327fc74bbed1a10b80560343fb748d74aa8dc459caf1b270c4bc231269c049b"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 8052,
+      "en": "Flame Shock",
+      "category": "spell",
+      "expectedEnglish": "Flame Shock",
+      "ko": "화염 충격",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/8052?locale=0",
+          "sha256": "d67a31f619c5838eb41a338bbe340e80912d55010c9322ec74ed321a7249cf67"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/8052?locale=1",
+          "sha256": "c5c72f3b2f71f530c775b58dbfbd945f6cdbff7c90194a0e976c0ab46e796070"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 8053,
+      "en": "Flame Shock",
+      "category": "spell",
+      "expectedEnglish": "Flame Shock",
+      "ko": "화염 충격",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/8053?locale=0",
+          "sha256": "5b9afff74cbd979ccfeaa29ec4cad5923b3d4490c29f1b75afb8ad4e03acaf5c"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/8053?locale=1",
+          "sha256": "5c8f86d8274fd3cb9e193605b9af2c53da7a5ea1044d6348296f9a8af32a6081"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 8056,
+      "en": "Frost Shock",
+      "category": "spell",
+      "expectedEnglish": "Frost Shock",
+      "ko": "냉기 충격",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/8056?locale=0",
+          "sha256": "dad8c5d2ba8f1d8fb42a064056347fe2ff269fda5235fa594242edbfc27fd675"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/8056?locale=1",
+          "sha256": "76ff6ea484377c70e390b7ca89e21f6421af497cb8948bd68d796ae69f9231c7"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 8058,
+      "en": "Frost Shock",
+      "category": "spell",
+      "expectedEnglish": "Frost Shock",
+      "ko": "냉기 충격",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/8058?locale=0",
+          "sha256": "43496464e861ef23b11f592a5a499e817243445ddca7d68f38547bfaa90c041c"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/8058?locale=1",
+          "sha256": "8bfd61b7cbd778e5e581cd4d523f498fc529cd655ee35c65da52a2db2967e107"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 8075,
+      "en": "Strength of Earth Totem",
+      "category": "spell",
+      "expectedEnglish": "Strength of Earth Totem",
+      "ko": "대지력 토템",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/8075?locale=0",
+          "sha256": "609746e87108d3413f87d7d91497f09ea05dfa20e4cad6643d4f300ab2d9bda5"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/8075?locale=1",
+          "sha256": "d2689c2858a73da11d0451b02df50c11c787d9952613abe50483cd2c05345d2a"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 8190,
+      "en": "Magma Totem",
+      "category": "spell",
+      "expectedEnglish": "Magma Totem",
+      "ko": "용암 토템",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/8190?locale=0",
+          "sha256": "e72416a367c4264c1cd58f743246f106839e3069f38552f559970a3fe0955857"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/8190?locale=1",
+          "sha256": "d561151302df842ae0892d2e182e36e857e815a9c4eea2d77769d40dfa1768a0"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 8232,
+      "en": "Windfury Weapon",
+      "category": "spell",
+      "expectedEnglish": "Windfury Weapon",
+      "ko": "질풍의 무기",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/8232?locale=0",
+          "sha256": "074193fc83099bfafea2daa69258da170f29e73c255f882f5249e4bc7d8666a1"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/8232?locale=1",
+          "sha256": "cf0bf5ad73cda4d11b16e1fa4edf919d744981bf7505c3f6007f0a095f242153"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 8512,
+      "en": "Windfury Totem",
+      "category": "spell",
+      "expectedEnglish": "Windfury Totem",
+      "ko": "질풍의 토템",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/8512?locale=0",
+          "sha256": "b057c6a7684670ab25ef9515f0189fa794d577eba682e962cd161b49103de411"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/8512?locale=1",
+          "sha256": "9bf0b004e8218ae681759124992ffe8fcc4112f61e51d3021de40ed3f12ec92a"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 10391,
+      "en": "Lightning Bolt",
+      "category": "spell",
+      "expectedEnglish": "Lightning Bolt",
+      "ko": "번개 화살",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/10391?locale=0",
+          "sha256": "98a8d6b6187ebaa8fcae4c76a07a94c50d96242f343670a6c8ae2e1b523be73b"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/10391?locale=1",
+          "sha256": "7c68dfcb7dd6a22a7396f09e10bf6a5709b49c14d400c80b92fa4fa51d089197"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 10392,
+      "en": "Lightning Bolt",
+      "category": "spell",
+      "expectedEnglish": "Lightning Bolt",
+      "ko": "번개 화살",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/10392?locale=0",
+          "sha256": "8e78668527db04c3c13559cad3897405d5be3adc9a08ded3adac89a86ab3929c"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/10392?locale=1",
+          "sha256": "812d9a505372cbc8ecc840f2dbab878882fc1e5f35777d06d723a8c29240a93b"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 10412,
+      "en": "Earth Shock",
+      "category": "spell",
+      "expectedEnglish": "Earth Shock",
+      "ko": "대지 충격",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/10412?locale=0",
+          "sha256": "89bc445f3decea4e25443333c1cf0d223cc437561f0e2f36f33ee4801166e055"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/10412?locale=1",
+          "sha256": "d6e55177707f331672a624cf15485b2adfb9e665788ea39e895a2b1ca48ba662"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 10413,
+      "en": "Earth Shock",
+      "category": "spell",
+      "expectedEnglish": "Earth Shock",
+      "ko": "대지 충격",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/10413?locale=0",
+          "sha256": "63c9109f546ebf1cbdd5aa346721d3a5ef908c1cbb8d835a6fc2532a999c7884"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/10413?locale=1",
+          "sha256": "de7060468342eb23582f3fa2251c06a413ba4dbdc955a07b27132c0cb55bb526"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 10414,
+      "en": "Earth Shock",
+      "category": "spell",
+      "expectedEnglish": "Earth Shock",
+      "ko": "대지 충격",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/10414?locale=0",
+          "sha256": "dda89f75f4d938733dbfc2d121a12b29e83353d69f009996b1fe3fec42a6e397"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/10414?locale=1",
+          "sha256": "48be937a3c2ce4bf893a9a119267cba858c66fd23d5852eea06d5f6d92b4183a"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 10432,
+      "en": "Lightning Shield",
+      "category": "spell",
+      "expectedEnglish": "Lightning Shield",
+      "ko": "번개 보호막",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/10432?locale=0",
+          "sha256": "741cd081a589a1ef37796f6ff6e9bb159a90fa5d2d73291308174b04548ca518"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/10432?locale=1",
+          "sha256": "63c66c1017796e1fe0cf19e687dd1ce374f975f1a7953769773e1c2dda03f3ae"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 10438,
+      "en": "Searing Totem",
+      "category": "spell",
+      "expectedEnglish": "Searing Totem",
+      "ko": "불타는 토템",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/10438?locale=0",
+          "sha256": "f841f9b3965c0d6fcc7961a8e3b817c05f96858f2a6b58aa5ba43195d2a39f90"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/10438?locale=1",
+          "sha256": "bddfd3b8b35f133c3417450718484110a310bbe9be050c3c6b1ee79e335bfb25"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 10442,
+      "en": "Strength of Earth Totem",
+      "category": "spell",
+      "expectedEnglish": "Strength of Earth Totem",
+      "ko": "대지력 토템",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/10442?locale=0",
+          "sha256": "b93b8bea8b162bf8945b0838be6494e10337fde76704a6b02c52a90ac1a19429"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/10442?locale=1",
+          "sha256": "4b12ec496059c6f80cad64b7a7df39f2742385d2e8d062c7b6e47924f9da3958"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 10447,
+      "en": "Flame Shock",
+      "category": "spell",
+      "expectedEnglish": "Flame Shock",
+      "ko": "화염 충격",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/10447?locale=0",
+          "sha256": "220907df767632811700690e15f3f7c093d71f3034f20884c4f15e199138b978"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/10447?locale=1",
+          "sha256": "4f858b89e9db530a88ac3d2fa250356bde28e81ecacbaf82006dbc28b37b2e6f"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 10448,
+      "en": "Flame Shock",
+      "category": "spell",
+      "expectedEnglish": "Flame Shock",
+      "ko": "화염 충격",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/10448?locale=0",
+          "sha256": "bafb717288affa77f70a94e18aae31eb7c40589680809bfb20850bd75eaa9d72"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/10448?locale=1",
+          "sha256": "54d70236efc07ce5e9b9e5733343cd5620d734edec5c5a3eafecfaa854847505"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 10472,
+      "en": "Frost Shock",
+      "category": "spell",
+      "expectedEnglish": "Frost Shock",
+      "ko": "냉기 충격",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/10472?locale=0",
+          "sha256": "76619624452c069f3d5fb1ae8ebf7d4403070f2f50d8450565007ab575ce8e72"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/10472?locale=1",
+          "sha256": "2a24f256bb3b342d281acc47a7943b0e25666b41688c93a2b800a5f257d7ac4e"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 10473,
+      "en": "Frost Shock",
+      "category": "spell",
+      "expectedEnglish": "Frost Shock",
+      "ko": "냉기 충격",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/10473?locale=0",
+          "sha256": "78d8642ef25691188108332e880b2d51e377647a25874799927b629bd35d312a"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/10473?locale=1",
+          "sha256": "cc98894dcbbd8b0961ad06f7b2cea0cb994d464b884731ace9f8fcf110c63dfc"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 10497,
+      "en": "Mana Spring Totem",
+      "category": "spell",
+      "expectedEnglish": "Mana Spring Totem",
+      "ko": "마나샘 토템",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/10497?locale=0",
+          "sha256": "066d3d591a73119273cc28a5e2f946c129b53599bb96a0b95a36068d7121c3ce"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/10497?locale=1",
+          "sha256": "48d8dce874e5204c7666f7b6ed393533cb7d2aa856747f5e8c20c422eae341df"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 10585,
+      "en": "Magma Totem",
+      "category": "spell",
+      "expectedEnglish": "Magma Totem",
+      "ko": "용암 토템",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/10585?locale=0",
+          "sha256": "9ca0894d68aaacb4f6c756bdcfd941de3064ae580ce9b8e10a315488b347af29"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/10585?locale=1",
+          "sha256": "7c6beb3c90e6007618dd3040f7cfeea4e6a04ff02a1788225bf32d8e4ad5469a"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 10586,
+      "en": "Magma Totem",
+      "category": "spell",
+      "expectedEnglish": "Magma Totem",
+      "ko": "용암 토템",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/10586?locale=0",
+          "sha256": "a7145aab03cb74ce25a9e930cd04feda46551278bd83b24126edd2cd638d66ab"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/10586?locale=1",
+          "sha256": "ea9d40aabd2851d3d2e22a9d9640ee44c54754416f0b64da8cf8e998c4253af8"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 10587,
+      "en": "Magma Totem",
+      "category": "spell",
+      "expectedEnglish": "Magma Totem",
+      "ko": "용암 토템",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/10587?locale=0",
+          "sha256": "1a78b98af896a98bc209be76445caf6e3a21122180192037648fad87a8195bb2"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/10587?locale=1",
+          "sha256": "f496fac3a407e3be5a3186dbd8df0a6e739b299164114a50044077fc900748da"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 10605,
+      "en": "Chain Lightning",
+      "category": "spell",
+      "expectedEnglish": "Chain Lightning",
+      "ko": "연쇄 번개",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/10605?locale=0",
+          "sha256": "fc82f20b2a017e6b24d62744dede9efc7ff2bc257cb9f050c3e4e8798d82f526"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/10605?locale=1",
+          "sha256": "d63696ed196b7389910d198323e55ff3280f0a4ff3ff9fadbb0c4ffd132048df"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 10610,
+      "en": "Windfury Totem",
+      "category": "spell",
+      "expectedEnglish": "Windfury Totem",
+      "ko": "질풍의 토템",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/10610?locale=0",
+          "sha256": "fc103975e4371b8ccde0558a67c416abba2956597a9db05011fd3fec81a6e9f2"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/10610?locale=1",
+          "sha256": "e24b11fb6e27fd47d159dbefc3e140bdc3871527455d4e50a15e6eb62d479281"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 10612,
+      "en": "Windfury Totem",
+      "category": "spell",
+      "expectedEnglish": "Windfury Totem",
+      "ko": "질풍의 토템",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/10612?locale=0",
+          "sha256": "519d6d5baaaeb51237dde427f8fe73ab616f7ad38f92e364025428a1d4d568b6"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/10612?locale=1",
+          "sha256": "1c554501d3e4cf4eabc764532a9b3c96ce5901a625300017b10f9304e628181d"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 10614,
+      "en": "Windfury Totem",
+      "category": "spell",
+      "expectedEnglish": "Windfury Totem",
+      "ko": "질풍의 토템",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/10614?locale=0",
+          "sha256": "9e79f92d58c08da6f03110bd7b7b01517b8642caae246f492dfd1776f56001cc"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/10614?locale=1",
+          "sha256": "192765615e422be3e09ecbb28b5a776fd68dfcfcabce3b4e1cec3f3b5e43ddab"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 10627,
+      "en": "Grace of Air Totem",
+      "category": "spell",
+      "expectedEnglish": "Grace of Air Totem",
+      "ko": "은총의 토템",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/10627?locale=0",
+          "sha256": "128b1b873b266cb0482e353b20ccf7f7a4c0a49f35021438aaa7ccf0b9c0ca66"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/10627?locale=1",
+          "sha256": "047ed81d2b91927cfff678cd4d2c06fe5f9cff30935826a663b656c8889d84d1"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 12319,
+      "en": "Flurry",
+      "category": "spell",
+      "expectedEnglish": "Flurry",
+      "ko": "질풍",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/12319?locale=0",
+          "sha256": "eae8a7b87332172d213886064e79c1ec24500be694aa45ebb294ac40d691b4a2"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/12319?locale=1",
+          "sha256": "88e77966e58dac4f32cb21eb2088a9c5096d3005a482694eaa74fa0ed9f468ec"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 12470,
+      "en": "Fire Nova",
+      "category": "spell",
+      "expectedEnglish": "Fire Nova",
+      "ko": "불꽃 회오리",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/12470?locale=0",
+          "sha256": "e28e687dd659e79e75b3c6bd38309ac4b59e4b166df15fbc5c205013532924a2"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/12470?locale=1",
+          "sha256": "e7f6a60ea2af2cd428ffcfef343dfc1e9486f224eecf2fe6bf0a01dd7333a5ef"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 12536,
+      "en": "Clearcasting",
+      "category": "spell",
+      "expectedEnglish": "Clearcasting",
+      "ko": "번뜩임",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/12536?locale=0",
+          "sha256": "b9f52772b90ecdfbe9880d76ab3297abdcc67a28451d112b6645e18e9ba1dd5e"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/12536?locale=1",
+          "sha256": "82ef803b6fc07b2972e94b37cc895c1730b7f047af886214798c1761ffe26e42"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 12966,
+      "en": "Flurry",
+      "category": "spell",
+      "expectedEnglish": "Flurry",
+      "ko": "질풍",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/12966?locale=0",
+          "sha256": "78b78d41c1b1746f224259895e29e211f956689d9c41df1404607d9c3971302a"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/12966?locale=1",
+          "sha256": "e3d67588e8cc951ef93a57f926e841ba9e46cf5cb5c94636ab351fd9194b4bdc"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 13823,
+      "en": "Greater Agility",
+      "category": "enchant-effect",
+      "ko": "상급 민첩성",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/13823?locale=0",
+          "sha256": "7d1f45f037aff6c992bb73a1c254ace68746c4424a3ab22adeec39208dcd06a4"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/13823?locale=1",
+          "sha256": "08a64053c7385a8674890a4255dd6e1b34f8aae21345688866e405985abfeb6c"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 13828,
+      "en": "Greater Strength",
+      "category": "enchant-effect",
+      "ko": "상급 힘",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/13828?locale=0",
+          "sha256": "152a09493ef0441824739f2518cf0fa147f50fe19ce3ad10a097c9ae6122361b"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/13828?locale=1",
+          "sha256": "d3aafb1ac0fe0f0937348a7cc5139de1829388541630104e13a60e05ad89acd4"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 13939,
+      "en": "Enchant Bracer - Greater Strength",
+      "category": "enchant",
+      "expectedEnglish": "Enchant Bracer - Greater Strength",
+      "ko": "손목보호구 마법부여 - 상급 힘",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/13939?locale=0",
+          "sha256": "4d1c08af5a5934a557d70b0667162417018735b113f0e46c30b0ed2233d332d0"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/13939?locale=1",
+          "sha256": "c50559003bb211db7e8ac877b125980ab5166430d1f443d3a9a9b969300a580a"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 15207,
+      "en": "Lightning Bolt",
+      "category": "spell",
+      "expectedEnglish": "Lightning Bolt",
+      "ko": "번개 화살",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/15207?locale=0",
+          "sha256": "56592067555b5e96dc5ff6c4fc3bdbe208e0f01e8a39f991fbbb81cdfb1768ad"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/15207?locale=1",
+          "sha256": "83bdacb9e83ca2d69d13e636b125faadd0d29f99b240797ef5f3795f274e82c6"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 15208,
+      "en": "Lightning Bolt",
+      "category": "spell",
+      "expectedEnglish": "Lightning Bolt",
+      "ko": "번개 화살",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/15208?locale=0",
+          "sha256": "bf3de92fefb0ae18b977d89628d556e8b2d4c5c0adb51d05d335789a4ef0b1d9"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/15208?locale=1",
+          "sha256": "74bf4b1406011e2fdbdf3b5ee7b978ee0f03765266c9af3465300c47b3a0e5e1"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 15340,
+      "en": "Lesser Arcane Amalgamation",
+      "category": "enchant",
+      "expectedEnglish": "Lesser Arcane Amalgamation",
+      "ko": "하급 비전 결정체",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/15340?locale=0",
+          "sha256": "e274865eb14d0edf1c4c4a3bcae62264e81348d5cc14c2b17dab18b4147ad6f6"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/15340?locale=1",
+          "sha256": "257c4d15d654f473f2251bc29dd57cb3f998540080dcdfe6879c52775bae4794"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 15345,
+      "en": "Item +Mana Leg R1",
+      "category": "enchant-effect",
+      "ko": "아이템 부여",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/15345?locale=0",
+          "sha256": "5d0aef646e072c59432670d7a75a729abf95b87af253e870d3602997d92172c5"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/15345?locale=1",
+          "sha256": "6c165e77064d5e65bd2510c336bff15aab436b3b454266a706ffe82064ba7d86"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 15388,
+      "en": "Item +HP Leg R1",
+      "category": "enchant-effect",
+      "ko": "아이템 부여",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/15388?locale=0",
+          "sha256": "d606da795ea7f6f5b461cb0ae5bddf430a115b6f4ae79686b60e33a7f0372f34"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/15388?locale=1",
+          "sha256": "b5e5d42ee88a953146e6203c22d69df8c9fd990071bec105e005c909aedec580"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 15389,
+      "en": "Lesser Arcane Amalgamation",
+      "category": "enchant",
+      "expectedEnglish": "Lesser Arcane Amalgamation",
+      "ko": "하급 비전 결정체",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/15389?locale=0",
+          "sha256": "61e23dfe9af1b23bbc68e3c8f55240a8359e93a2389652c92eaef16d5091b67f"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/15389?locale=1",
+          "sha256": "dfa237f5b621a9a4c4cfeb07339fd63f5d84abc03f9df01cc876dc1bfad0d32f"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 15390,
+      "en": "Item +AC Leg R1",
+      "category": "enchant-effect",
+      "ko": "아이템 부여",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/15390?locale=0",
+          "sha256": "2be29f8f74acfee9dbc6338fdada8192961dc8677762344a023500a7c94a1071"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/15390?locale=1",
+          "sha256": "cb6837944ea98d8ab20f89c5757a50d23ba048190e37fcbf46a51fb85af2c262"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 15391,
+      "en": "Lesser Arcane Amalgamation",
+      "category": "enchant",
+      "expectedEnglish": "Lesser Arcane Amalgamation",
+      "ko": "하급 비전 결정체",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/15391?locale=0",
+          "sha256": "4f6dccc40ef33d9cbb02588e4a41e6c18096d75f6a474509770b19cbfce3f09c"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/15391?locale=1",
+          "sha256": "97a7d594afc827ff2da3e21575d1191e32a72477da063d382e354e24ed8c39da"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 15393,
+      "en": "Item +FR Leg R1",
+      "category": "enchant-effect",
+      "ko": "아이템 부여",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/15393?locale=0",
+          "sha256": "5d7eb518958604342775ed8ca859aed200c707f8620cb6984d28a4a5f0f7bc29"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/15393?locale=1",
+          "sha256": "6c560f6131f51bce2780647e5495878166bf1225f4a12ada05fed42d893c4ddc"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 15394,
+      "en": "Lesser Arcane Amalgamation",
+      "category": "enchant",
+      "expectedEnglish": "Lesser Arcane Amalgamation",
+      "ko": "하급 비전 결정체",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/15394?locale=0",
+          "sha256": "fa4044e92767bdfd45562a5a5317ab2d0f5c0c7b33d294427a0893dab56cce5f"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/15394?locale=1",
+          "sha256": "e0a156b0fdb41f69161511c95c263946e64d03b15a4983e9daa06acc784a603a"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 15396,
+      "en": "Item +STR Leg R1",
+      "category": "enchant-effect",
+      "ko": "아이템 부여",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/15396?locale=0",
+          "sha256": "f89c5cfc0dfc5c1f9da304672b6b94677c02281ec26594bb9b729c5d857cf9a4"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/15396?locale=1",
+          "sha256": "b5071ff189fffcd25c0e3bab3334083de3c526c3fc3473a0a3b19d8a48e8c742"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 15397,
+      "en": "Lesser Arcane Amalgamation",
+      "category": "enchant",
+      "expectedEnglish": "Lesser Arcane Amalgamation",
+      "ko": "하급 비전 결정체",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/15397?locale=0",
+          "sha256": "81761265b0e1758aba21a3cfddaf6fd74815b4a4df108ae1089171d2496298ce"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/15397?locale=1",
+          "sha256": "1ad4d1d95a0eb00790a81ab7794738c2984afea83a3da87734a8d79146587144"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 15399,
+      "en": "Item +STA Leg R1",
+      "category": "enchant-effect",
+      "ko": "아이템 부여",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/15399?locale=0",
+          "sha256": "54a14d3dadd5a7ef2a2f680eccb1f5865aa9213c97a08f117f460cd7f0df7974"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/15399?locale=1",
+          "sha256": "84b5b7bf68a71635f5ccfb2fba7dbbfaf4cdca30f823a3f297f226d4f35df486"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 15400,
+      "en": "Lesser Arcane Amalgamation",
+      "category": "enchant",
+      "expectedEnglish": "Lesser Arcane Amalgamation",
+      "ko": "하급 비전 결정체",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/15400?locale=0",
+          "sha256": "690f851901f6c740bb810b1a016218be7e99264ff5733c707f903a596dd6e30f"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/15400?locale=1",
+          "sha256": "52fdcac6311d696513bc0c07a952f5c154b9bafe4d64808a4bc1d62a4701c8b9"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 15401,
+      "en": "Item +AGI Leg R1",
+      "category": "enchant-effect",
+      "ko": "아이템 부여",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/15401?locale=0",
+          "sha256": "41c6f7903e5b97447f69ac929dee6574a9c5a4d09be94cf2be9b0f3a7b739668"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/15401?locale=1",
+          "sha256": "f17ca1b5d0ec082912129c7f713aee151c553c068fbfc8d592baa884370a9616"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 15402,
+      "en": "Lesser Arcane Amalgamation",
+      "category": "enchant",
+      "expectedEnglish": "Lesser Arcane Amalgamation",
+      "ko": "하급 비전 결정체",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/15402?locale=0",
+          "sha256": "e3bac1aa2a3691a24c9361544db2d737c9315d506025714a93cb8f2cae950e03"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/15402?locale=1",
+          "sha256": "1c1f489378a88566b32015eef48902ae3e920b6baeef97c3041b63cc7e37a93f"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 15403,
+      "en": "Item +INT Leg R1",
+      "category": "enchant-effect",
+      "ko": "아이템 부여",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/15403?locale=0",
+          "sha256": "91296829eeecb8197c3a7fe344102becc9f23e80d4038a8c20f6c39aa8adfb35"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/15403?locale=1",
+          "sha256": "11a3efe77a47f6f134ade57bfcb8e53b71c239ab56a380cbd60f87758329574e"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 15404,
+      "en": "Lesser Arcane Amalgamation",
+      "category": "enchant",
+      "expectedEnglish": "Lesser Arcane Amalgamation",
+      "ko": "하급 비전 결정체",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/15404?locale=0",
+          "sha256": "fabfcc072061e77e5d3c3a3cb3237ad172fa20077be5e126180c953f60b63386"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/15404?locale=1",
+          "sha256": "3042fa288dc0258d3fa88cf7b383a8fb1794b435a6e23cd444cd21bdea31a966"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 15405,
+      "en": "Item +SPI Leg R1",
+      "category": "enchant-effect",
+      "ko": "아이템 부여",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/15405?locale=0",
+          "sha256": "8766274ee39338f19ffac1e1c416ab119c51d02519c0a1d5fd53b5d5ad1ec639"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/15405?locale=1",
+          "sha256": "a84fc50c5969ac4a9216fa50d93e911e1781c9d472ddf726bb1777f81c7999b9"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 15406,
+      "en": "Lesser Arcane Amalgamation",
+      "category": "enchant",
+      "expectedEnglish": "Lesser Arcane Amalgamation",
+      "ko": "하급 비전 결정체",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/15406?locale=0",
+          "sha256": "8306edc2c95b939429be033e4c506129133259f56b87be4305fbe9f8a77d4a25"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/15406?locale=1",
+          "sha256": "6ddbeba41fe0f7325869b8dc860c775dd33b5733afb8c2f031c36b4ecd5fd54d"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 16035,
+      "en": "Concussion",
+      "category": "talent",
+      "def": 134233,
+      "expectedEnglish": "Concussion",
+      "ko": "촉발",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16035?locale=0&def=134233&rank=1",
+          "sha256": "3e1c39ef2cd67ce876484dedfddab403122edf0b76daeaa6398b6c85c761af94"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16035?locale=1&def=134233&rank=1",
+          "sha256": "0c233a444c74f5d39700c10253ac04c04aa36ac120b61845b7735234e092da67"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 16038,
+      "en": "Call of Flame",
+      "category": "talent",
+      "def": 134231,
+      "expectedEnglish": "Call of Flame",
+      "ko": "불꽃의 부름",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16038?locale=0&def=134231&rank=1",
+          "sha256": "a7a3acdcdeac8c0295ebb802981c72848679e7697564c651d9f7af9433e81375"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16038?locale=1&def=134231&rank=1",
+          "sha256": "c43cd42dcc45af2bc572bb347df0e8a1b8b34c1e64cb397f3d9921c46fc93270"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 16039,
+      "en": "Convection",
+      "category": "talent",
+      "def": 134234,
+      "expectedEnglish": "Convection",
+      "ko": "기의 흐름",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16039?locale=0&def=134234&rank=1",
+          "sha256": "d2d4180c6ffca603cd8a2fec64363798b715c30515cf8e9f804ac49ab378c516"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16039?locale=1&def=134234&rank=1",
+          "sha256": "4fc8f9c7dca47ee7dcb19fe1dead47b2046ed893dd84cfaea5e8b6e5ca173d3a"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 16040,
+      "en": "Reverberation",
+      "category": "talent",
+      "def": 134228,
+      "expectedEnglish": "Reverberation",
+      "ko": "산울림",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16040?locale=0&def=134228&rank=1",
+          "sha256": "b90ed60a71e6684d4dbad4e553ed78ca20ee9704ee7a4ae2db23f64ab45ab622"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16040?locale=1&def=134228&rank=1",
+          "sha256": "7242f14bec542d786f42996a145be29020d30eb7519ba4016f442890d164de2a"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 16043,
+      "en": "Earth's Grasp",
+      "category": "talent",
+      "def": 134218,
+      "expectedEnglish": "Earth's Grasp",
+      "ko": "대지의 올가미",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16043?locale=0&def=134218&rank=1",
+          "sha256": "e885e9e4ae20b0af2731bae620f40254d5e8c2559f02e7825c45e413761c4806"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16043?locale=1&def=134218&rank=1",
+          "sha256": "befb50dd3acf8d01d567d2cab87c3d54c978ce87f7e4d3f8c2bebc71401c87dc"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 16086,
+      "en": "Trial by Fire",
+      "category": "talent",
+      "def": 134225,
+      "expectedEnglish": "Trial by Fire",
+      "ko": "불의 시험",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16086?locale=0&def=134225&rank=1",
+          "sha256": "8c485b7abef925fac03bc5bf17e20ba4b641155c2a6eb1e2419968f712455072"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16086?locale=1&def=134225&rank=1",
+          "sha256": "16d48453deb06e52d2fa733fb61981469104798d730a35a98c9d1f8037ad858f"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 16089,
+      "en": "Elemental Fury",
+      "category": "talent",
+      "def": 134227,
+      "expectedEnglish": "Elemental Fury",
+      "ko": "자연의 격노",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16089?locale=0&def=134227&rank=1",
+          "sha256": "abcb85a6b0cdb42a48280cac23fc5943bd7a7319ebe8fb098e39241400c1578f"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16089?locale=1&def=134227&rank=1",
+          "sha256": "631bc6294acdfc302aea806ff369069e0b0dc69dffd5bc5338b75a65ebc02cb9"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 16120,
+      "en": "Call of Thunder",
+      "category": "talent",
+      "def": 134221,
+      "expectedEnglish": "Call of Thunder",
+      "ko": "천둥의 부름",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16120?locale=0&def=134221&rank=1",
+          "sha256": "232b0ffd4fbe458f3b15e5e3ad5b406fce3b6885eed67da4e5bf09537df15f4a"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16120?locale=1&def=134221&rank=1",
+          "sha256": "48bb5a3905f7551d4379082c205d03cdbed08926feca7c5ff9e6c802faddc676"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 16164,
+      "en": "Elemental Focus",
+      "category": "talent",
+      "def": 134229,
+      "expectedEnglish": "Elemental Focus",
+      "ko": "정기의 집중",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16164?locale=0&def=134229&rank=1",
+          "sha256": "b0a8d05cc0f5512f313055c5222acb03f444a74dcc16e2855d6e7fad5273f2a7"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16164?locale=1&def=134229&rank=1",
+          "sha256": "7dcb3d3d19b33a1f03d4a268e399df7a033f86b813eb08015191000a2056204a"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 16164,
+      "en": "Elemental Focus",
+      "category": "spell",
+      "expectedEnglish": "Elemental Focus",
+      "ko": "정기의 집중",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16164?locale=0",
+          "sha256": "b0a8d05cc0f5512f313055c5222acb03f444a74dcc16e2855d6e7fad5273f2a7"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16164?locale=1",
+          "sha256": "7dcb3d3d19b33a1f03d4a268e399df7a033f86b813eb08015191000a2056204a"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 16166,
+      "en": "Lightning Mastery",
+      "category": "talent",
+      "def": 134219,
+      "expectedEnglish": "Lightning Mastery",
+      "ko": "번개 숙련",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16166?locale=0&def=134219&rank=1",
+          "sha256": "73228e1b2ffccfe3847bc487081d2432e6697a4f370ca7e6d0f6da98befb564a"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16166?locale=1&def=134219&rank=1",
+          "sha256": "d8bec7b52569a38b47d96abf526afc5c1bc47a3ba5b43d52cc10ad796a6a63d8"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 16173,
+      "en": "Totemic Focus",
+      "category": "talent",
+      "def": 134196,
+      "expectedEnglish": "Totemic Focus",
+      "ko": "토템 집중",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16173?locale=0&def=134196&rank=1",
+          "sha256": "80bbf854719d5c5a6a36044ef15731d4ebf0914036e0d93a0ebbf5416ef3530f"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16173?locale=1&def=134196&rank=1",
+          "sha256": "e6fa973f524e25323b95fad8d23888632c8d86251fdb3b942e6b776e8d1eab85"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 16176,
+      "en": "Ancestral Healing",
+      "category": "talent",
+      "def": 134192,
+      "expectedEnglish": "Ancestral Healing",
+      "ko": "선인의 치유력",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16176?locale=0&def=134192&rank=1",
+          "sha256": "6ff2c8074af89b1ff9b80d537fb4c541494373166c0e9f469f262e86f55d48f6"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16176?locale=1&def=134192&rank=1",
+          "sha256": "8a6a6dc4a890162d9216c05691c577d4f2b952bbf95920a6506ff3e2125b48f6"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 16178,
+      "en": "Purification",
+      "category": "talent",
+      "def": 134186,
+      "expectedEnglish": "Purification",
+      "ko": "정화",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16178?locale=0&def=134186&rank=1",
+          "sha256": "6e568073df1a1762f1614e621e25b58e21d4b2d9535578c735bad4bdb0751ce3"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16178?locale=1&def=134186&rank=1",
+          "sha256": "bf51bcbc1f6284c5d0d86088de1a5ab0f9adeedc03a0769d93986a750a78872f"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 16179,
+      "en": "Tidal Focus",
+      "category": "talent",
+      "def": 134190,
+      "expectedEnglish": "Tidal Focus",
+      "ko": "해일의 집중",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16179?locale=0&def=134190&rank=1",
+          "sha256": "f72c614c05163f2c10a1e5f21b5d696c60056e8d3ebad86fd1a12b083e4ae521"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16179?locale=1&def=134190&rank=1",
+          "sha256": "f7129a4146aad05772a87c8beaec25b78f6b3ccd53ec8c40f4f5499421dbec73"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 16181,
+      "en": "Healing Focus",
+      "category": "talent",
+      "def": 134194,
+      "expectedEnglish": "Healing Focus",
+      "ko": "치유의 집중",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16181?locale=0&def=134194&rank=1",
+          "sha256": "3b9918669a8b0b1eed8ed873229c1533232e04abfe15060cca5ec272c2c62811"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16181?locale=1&def=134194&rank=1",
+          "sha256": "f2ea9aeee67b4813210c0330d4bb1b95e74bbbff6da57506e66d6fe8974027d3"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 16182,
+      "en": "Improved Healing Wave",
+      "category": "talent",
+      "def": 134200,
+      "expectedEnglish": "Improved Healing Wave",
+      "ko": "치유의 물결 연마",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16182?locale=0&def=134200&rank=1",
+          "sha256": "311ebba17718bb813b6e1be2459ce1d7c83ab06d50473078344ea3a6fe987229"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16182?locale=1&def=134200&rank=1",
+          "sha256": "9e4d6c8cac3cca959c94e7e3de81d6566bb8775fd64ae2b47c5d953802ad8386"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 16184,
+      "en": "Improved Reincarnation",
+      "category": "talent",
+      "def": 134198,
+      "expectedEnglish": "Improved Reincarnation",
+      "ko": "윤회 연마",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16184?locale=0&def=134198&rank=1",
+          "sha256": "4021d0ec49b3fcaee7b7bf1f1dd3a974fe8a33a9950a87210b0d79cfb524623d"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16184?locale=1&def=134198&rank=1",
+          "sha256": "8c30f5702858e23ae876346e86a05d1d0a0dbceb78db7c4c9db11df3ad9cf3fb"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 16187,
+      "en": "Restorative Totems",
+      "category": "talent",
+      "def": 134191,
+      "expectedEnglish": "Restorative Totems",
+      "ko": "회복의 토템",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16187?locale=0&def=134191&rank=1",
+          "sha256": "b8728be676e5ee6d8de9a8287324dd0448ee6c1d1e9756f9c2008f2e46536f88"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16187?locale=1&def=134191&rank=1",
+          "sha256": "e1a3f9eddb356e65a99c8e335ef7eacd5fd39370754a15d652a5f8e626337898"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 16188,
+      "en": "Nature's Swiftness",
+      "category": "talent",
+      "def": 134187,
+      "expectedEnglish": "Nature's Swiftness",
+      "ko": "자연의 신속함",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16188?locale=0&def=134187&rank=1",
+          "sha256": "e407999d3f2abb3f89de9387dd466580ea6762881c6450314b84c8d7ba307a91"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16188?locale=1&def=134187&rank=1",
+          "sha256": "51be9d41d5d6db91412cdc916789ddca4b919dfb5c7e46dd85d0350c3fe7414b"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 16190,
+      "en": "Mana Tide Totem",
+      "category": "talent",
+      "def": 134189,
+      "expectedEnglish": "Mana Tide Totem",
+      "ko": "마나 해일 토템",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16190?locale=0&def=134189&rank=1",
+          "sha256": "4d2c4da7b694c13f3e81a48609fb6d6c7ae9cb28680ab5953e857deda4920dc9"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16190?locale=1&def=134189&rank=1",
+          "sha256": "6f050dab679e996dca11e33e76832b401c5b4bf8aae264a6540a09b81cad5e96"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 16194,
+      "en": "Tidal Mastery",
+      "category": "talent",
+      "def": 134199,
+      "expectedEnglish": "Tidal Mastery",
+      "ko": "해일의 깨달음",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16194?locale=0&def=134199&rank=1",
+          "sha256": "e1bbb23c3cf8640795655540f6cc5d1ccc38a8969ae05bc9219a0f7e3f63e374"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16194?locale=1&def=134199&rank=1",
+          "sha256": "db104a07719cdd4842f7fae2a1e633b0417d7f46ac495d6e28053aa3be2edef0"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 16246,
+      "en": "Clearcasting",
+      "category": "spell",
+      "expectedEnglish": "Clearcasting",
+      "ko": "번뜩임",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16246?locale=0",
+          "sha256": "3dc635897493cfabda95d41348c0c3e2d606dbd655e6796c21b66ea3ee6cd3e1"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16246?locale=1",
+          "sha256": "8b408f0ada7f1cea9a4b223a6cd4a557b84ae7cb433d2698282c04b686f71033"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 16252,
+      "en": "Toughness",
+      "category": "talent",
+      "def": 134207,
+      "expectedEnglish": "Toughness",
+      "ko": "강인함",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16252?locale=0&def=134207&rank=1",
+          "sha256": "e066a9dcb33c2caa8c08a957484e67f5f084d1f1dbb343845e5944e1fca39572"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16252?locale=1&def=134207&rank=1",
+          "sha256": "aa4d4112fe05cc31086fa0e23d5877e60a04d8991617093b017358b0d9cfd4b3"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 16254,
+      "en": "Anticipation",
+      "category": "talent",
+      "def": 134209,
+      "expectedEnglish": "Anticipation",
+      "ko": "선견지명",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16254?locale=0&def=134209&rank=1",
+          "sha256": "ae74c748999c5f6df983da4cb9ea58b6ca94c685cb225a08ee7d4196903a600e"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16254?locale=1&def=134209&rank=1",
+          "sha256": "b519daad8651e631ea61fe0db228ba874a3626c746984113a1a998882526ef30"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 16255,
+      "en": "Thundering Strikes",
+      "category": "talent",
+      "def": 134214,
+      "expectedEnglish": "Thundering Strikes",
+      "ko": "우레의 일격",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16255?locale=0&def=134214&rank=1",
+          "sha256": "6009581d757897fd9afe08497ea13c1e4e8c149fecb223874b95c6ed276e7ba9"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16255?locale=1&def=134214&rank=1",
+          "sha256": "ce077ed792b44525c5d3e876af5bb99168f0218460ad03ee0191b64799a8e368"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 16256,
+      "en": "Flurry",
+      "category": "talent",
+      "def": 134208,
+      "expectedEnglish": "Flurry",
+      "ko": "질풍",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16256?locale=0&def=134208&rank=1",
+          "sha256": "b02ed0beee2cbb793f5049821c556d2e8bd6bc9c298c597eb4126440c05e0695"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16256?locale=1&def=134208&rank=1",
+          "sha256": "8e79c462e2496b57d90d4fd796e77dec80c32094348529a6261cbff7a00b0049"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 16256,
+      "en": "Flurry",
+      "category": "spell",
+      "expectedEnglish": "Flurry",
+      "ko": "질풍",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16256?locale=0",
+          "sha256": "510c7272911539cbcc94980355ce1c8002c7827bd37286b3102541a9af5bb20c"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16256?locale=1",
+          "sha256": "994a2bc744e8cb4d80d913062b7f44220bcd540b380ebd844c20d1eb565fcda9"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 16257,
+      "en": "Flurry",
+      "category": "spell",
+      "expectedEnglish": "Flurry",
+      "ko": "질풍",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16257?locale=0",
+          "sha256": "30c6f3ef4da74237afd65bcdb6570770c14ed452da97b44e2f4de46ab1fbe887"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16257?locale=1",
+          "sha256": "74e0cae413a5528eec2245fb8a4f7a24cf36847e8124fca3302d2cca94d29290"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 16258,
+      "en": "Guardian Totems",
+      "category": "talent",
+      "def": 134215,
+      "expectedEnglish": "Guardian Totems",
+      "ko": "수호의 토템",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16258?locale=0&def=134215&rank=1",
+          "sha256": "d17ffa9f9cb9a603076a46287a94f6c27b8dbf07b6af2051e8d1e03d1ce4a711"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16258?locale=1&def=134215&rank=1",
+          "sha256": "4de639878dcb7eb2a9d1d83ba1058980cabd0204a25acb242d6cbd4e0e6dcb06"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 16261,
+      "en": "Improved Lightning Shield",
+      "category": "talent",
+      "def": 134212,
+      "expectedEnglish": "Improved Lightning Shield",
+      "ko": "번개 보호막 연마",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16261?locale=0&def=134212&rank=1",
+          "sha256": "6af4b1dd7916215d870c7441d8e0707e4f8ea924787e0bccc9a6dd3ead5a39a7"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16261?locale=1&def=134212&rank=1",
+          "sha256": "eae0eea6e5f7bb7b1292c75a4451b970a761acb2005ac35345b140872e62b593"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 16262,
+      "en": "Improved Ghost Wolf",
+      "category": "talent",
+      "def": 134213,
+      "expectedEnglish": "Improved Ghost Wolf",
+      "ko": "늑대 정령 연마",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16262?locale=0&def=134213&rank=1",
+          "sha256": "0beb3e9cfe3c306d4b52e1cc9b477d6b499a6ba246198a389388f0cec3a6ecac"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16262?locale=1&def=134213&rank=1",
+          "sha256": "0f505402ad159f4b97f5508d0ccf8d67d5d172e1dbba5b73ffa02d0e9a8f2df9"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 16266,
+      "en": "Elemental Weapons",
+      "category": "talent",
+      "def": 134211,
+      "expectedEnglish": "Elemental Weapons",
+      "ko": "자연의 무기",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16266?locale=0&def=134211&rank=1",
+          "sha256": "02f4a4af7a65635ee472199dd78b074e7e548e1ab7762934195dca611257b397"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16266?locale=1&def=134211&rank=1",
+          "sha256": "ce3a4636930e70b8372934e5abc2d71f40484ac489e4630ed1f60fa319bc33f0"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 16268,
+      "en": "Spirit Weapons",
+      "category": "talent",
+      "def": 134206,
+      "expectedEnglish": "Spirit Weapons",
+      "ko": "정기의 무기",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16268?locale=0&def=134206&rank=1",
+          "sha256": "5487773b10ce69f08d172488e236e2e21515772e88dad031ef22723a7465d627"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16268?locale=1&def=134206&rank=1",
+          "sha256": "4d77db8242605fe2c3bb1213dd2ee99bd1f4edf235862b593b41d2c67351a7c4"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 16316,
+      "en": "Rockbiter Weapon",
+      "category": "spell",
+      "expectedEnglish": "Rockbiter Weapon",
+      "ko": "대지의 무기",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16316?locale=0",
+          "sha256": "e7a0516079e55b2f7f89bb7ed687e43b9744829764da94f90099020249b96088"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16316?locale=1",
+          "sha256": "11986520291cf36c4141b77db1d4863d1ab6945f5bdf8f4614316e1628865822"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 16342,
+      "en": "Flametongue Weapon",
+      "category": "spell",
+      "expectedEnglish": "Flametongue Weapon",
+      "ko": "불꽃의 무기",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16342?locale=0",
+          "sha256": "096d4da2827d7dea79c67cbcac8d1099ab8890c833ab0178f2870640e77aa814"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16342?locale=1",
+          "sha256": "be494a926c6dd261466c6a448d44b1c881ff324d68a7a254c0bcfab1e1bfa167"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 16356,
+      "en": "Frostbrand Weapon",
+      "category": "spell",
+      "expectedEnglish": "Frostbrand Weapon",
+      "ko": "냉기의 무기",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16356?locale=0",
+          "sha256": "28bb0be254512b08b27f38dfce268c36d65b96e702c13ad5b1ef43da784aa44e"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16356?locale=1",
+          "sha256": "72ffd8e9268938b5d5ab31235e795d0adc7c028b212f63018832045fa692cdab"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 16362,
+      "en": "Windfury Weapon",
+      "category": "spell",
+      "expectedEnglish": "Windfury Weapon",
+      "ko": "질풍의 무기",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16362?locale=0",
+          "sha256": "31ef9e1a601d17b2ee2073cf8476c4a8a34124f4d6616f20e65b27ae67c8de08"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16362?locale=1",
+          "sha256": "37aa248161097c9d4cfaca007bfcfe3f9de8d67917eb0ea56f43d74cfd750b20"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 16578,
+      "en": "Elemental Alacrity",
+      "category": "talent",
+      "def": 134232,
+      "expectedEnglish": "Elemental Alacrity",
+      "ko": "정기의 기민함",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16578?locale=0&def=134232&rank=1",
+          "sha256": "67da4aecbc2aec5c4a62fccbf5d9206611075133b1b516944f5022d2c2608a0e"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16578?locale=1&def=134232&rank=1",
+          "sha256": "e9895ef6ecab078734ea77e561183bf4ceab77d4be459536e11313882bb8e027"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 16870,
+      "en": "Clearcasting",
+      "category": "spell",
+      "expectedEnglish": "Clearcasting",
+      "ko": "번뜩임",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16870?locale=0",
+          "sha256": "6d8f1910493bc43fb749578d4f36e93a530a364b361b404c02eb2cf96c388e73"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/16870?locale=1",
+          "sha256": "01146db8900ba85a5408f6edc0a1f3e96203966c9e3a9cf2716aafee9b199f4c"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 17364,
+      "en": "Stormstrike",
+      "category": "talent",
+      "def": 134204,
+      "expectedEnglish": "Stormstrike",
+      "ko": "폭풍의 일격",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/17364?locale=0&def=134204&rank=1",
+          "sha256": "2f62ecfd5b2f02d054caf0189022298d5e81064d14996c1e89519da4b9ec1ce9"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/17364?locale=1&def=134204&rank=1",
+          "sha256": "403f34e757bb2c2a93f4650ee7fe6f42db1e39bdde4d79bd9ec6c7fc2ddb0a52"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 17364,
+      "en": "Stormstrike",
+      "category": "spell",
+      "expectedEnglish": "Stormstrike",
+      "ko": "폭풍의 일격",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/17364?locale=0",
+          "sha256": "2f62ecfd5b2f02d054caf0189022298d5e81064d14996c1e89519da4b9ec1ce9"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/17364?locale=1",
+          "sha256": "403f34e757bb2c2a93f4650ee7fe6f42db1e39bdde4d79bd9ec6c7fc2ddb0a52"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 17485,
+      "en": "Ancestral Knowledge",
+      "category": "talent",
+      "def": 134217,
+      "expectedEnglish": "Ancestral Knowledge",
+      "ko": "선인의 지혜",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/17485?locale=0&def=134217&rank=1",
+          "sha256": "e21e27827ae0a801d44d8ec4df0293c8555d5702b81244625d580a786a44c3a1"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/17485?locale=1&def=134217&rank=1",
+          "sha256": "7dbb3f3559d1166bfa19dc67ef3a5554f55a50b48175f4dace26b1faadab9233"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 19984,
+      "en": "Superior Strength",
+      "category": "enchant-effect",
+      "ko": "최상급 힘",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/19984?locale=0",
+          "sha256": "a61fa2564c5b4c9d748fa98bfec18742820218d1dcd98992ab7529dd785ace64"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/19984?locale=1",
+          "sha256": "14d613422ef9df50f596137a4d7f7982f3c513da4c546bada96121c0686111da"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 19988,
+      "en": "Greater Stats",
+      "category": "enchant-effect",
+      "ko": "상급 능력치",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/19988?locale=0",
+          "sha256": "ba3534d8c217e99a405a2bc30f442485e1b3b3790377f67840de807f9b0ad38e"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/19988?locale=1",
+          "sha256": "95ff23c52ec79fb3bbe6b648fdabec775613ef25362c656f0944c8e8642981a1"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 20007,
+      "en": "Holy Strength",
+      "category": "enchant-effect",
+      "ko": "신성한 힘",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/20007?locale=0",
+          "sha256": "472cbf13b8ca656cae0ddf260c070fa27bcfe68a55348882da0e3ba5eebc8591"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/20007?locale=1",
+          "sha256": "19241e07c9e9fe04a8bbac12d00b2372fe9a9ad12855d9479d9c030f66eae900"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 20010,
+      "en": "Enchant Bracer - Superior Strength",
+      "category": "enchant",
+      "expectedEnglish": "Enchant Bracer - Superior Strength",
+      "ko": "손목보호구 마법부여 - 최상급 힘",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/20010?locale=0",
+          "sha256": "01788d34299077cf83effd518e9e1efb984552947242eef275584c508c382f60"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/20010?locale=1",
+          "sha256": "f3d4d620c7c8dac9dddb1fb7bf0c4788c67fcf1b016d382ecff857540b3ce38b"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 20012,
+      "en": "Enchant Gloves - Greater Agility",
+      "category": "enchant-effect",
+      "ko": "장갑 마법부여 - 상급 민첩성",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/20012?locale=0",
+          "sha256": "3987ccaba695c05cf85c74d64bcb9d03c362c6e3b8ec9c49dd863c0e6386476e"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/20012?locale=1",
+          "sha256": "bde0a4f8347b61978bb6a096eaae8b4a9efe6cfd62f90f2aa158bd08bd79b32d"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 20013,
+      "en": "Enchant Gloves - Greater Strength",
+      "category": "enchant-effect",
+      "ko": "장갑 마법부여 - 상급 힘",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/20013?locale=0",
+          "sha256": "635dcb8fa1b5ebe78b7cc388676a7c3b26b22be1eabe4943179ac8152194c818"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/20013?locale=1",
+          "sha256": "68d57520718cebbe8133310d8f7c2596053926a316f99223d3f0386a0e3a0908"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 20023,
+      "en": "Enchant Boots - Greater Agility",
+      "category": "enchant",
+      "expectedEnglish": "Enchant Boots - Greater Agility",
+      "ko": "장화 마법부여 - 상급 민첩성",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/20023?locale=0",
+          "sha256": "b020dbcf144d6ffde354bf15f6cf8ea5198209100775d5150e62c115e7fb552d"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/20023?locale=1",
+          "sha256": "95e511c99749d46a62048ac7efb2b916ef2a743f86b983ef0d3e16a21a76d1b9"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 20025,
+      "en": "Enchant Chest - Greater Stats",
+      "category": "enchant",
+      "expectedEnglish": "Enchant Chest - Greater Stats",
+      "ko": "가슴보호구 마법부여 - 상급 능력치",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/20025?locale=0",
+          "sha256": "59d3d00fcbe1963ba2f3fb07781a1c18f4c1eacc8786cd3bbf0b4bd2be6b170b"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/20025?locale=1",
+          "sha256": "467814fac1463ada6ca3201e0809aaa211231639d069c18c1709ec1bc0077ab5"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 20031,
+      "en": "Enchant Weapon - Superior Striking",
+      "category": "enchant-effect",
+      "ko": "무기 마법부여 - 최상급 공격력",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/20031?locale=0",
+          "sha256": "3b20f9ad31ec9da318ba7b31952aeb33504af64ca3c9bd1e2827fff5e4462221"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/20031?locale=1",
+          "sha256": "ec126b9878dc25c2d9e14ea4f77db1d1c8c8dadd7c2782bcef9a9fccb17b3d79"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 20034,
+      "en": "Enchant Weapon - Crusader",
+      "category": "enchant",
+      "expectedEnglish": "Enchant Weapon - Crusader",
+      "ko": "무기 마법부여 - 성전사",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/20034?locale=0",
+          "sha256": "9622e47ff671f18468d08d5e422ac0eaf2185e717de4d6c891e2520ab871e6c2"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/20034?locale=1",
+          "sha256": "1d48c2f735b73c6dbe47a441a89dadf2ca8c630288a0701be0bd466aff6cc946"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 20554,
+      "en": "Berserking",
+      "category": "spell",
+      "expectedEnglish": "Berserking",
+      "ko": "광폭화",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/20554?locale=0",
+          "sha256": "4dc9b4c63c254df9d64319b397a3d47bf48617dd8d7e8b2adf55b2393ddf9cc4"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/20554?locale=1",
+          "sha256": "07f9ef68195be2d77e00b46cf16e97d9b6a552f3af6dee29cd9053a4a6618f39"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 20572,
+      "en": "Blood Fury",
+      "category": "spell",
+      "expectedEnglish": "Blood Fury",
+      "ko": "피의 격노",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/20572?locale=0",
+          "sha256": "0c95bab50ac1a73b311b94b1c68489b659e15b5cf610bca69da3399d38d17bdf"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/20572?locale=1",
+          "sha256": "e22526a67e543dc993cd29507d2caee86720e98f5b727e03bda0af26c465af9a"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 22840,
+      "en": "Arcanum of Rapidity",
+      "category": "enchant",
+      "expectedEnglish": "Arcanum of Rapidity",
+      "ko": "신속의 영석",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/22840?locale=0",
+          "sha256": "d0c92adc3c5972a395a8226343d1ee314b83d879dbdef15ce0b4e84eca332ffb"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/22840?locale=1",
+          "sha256": "8a8408c48dd9ba259e6c85aed043100b5e70728f209cf746cae04b1f0848f77d"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 22841,
+      "en": "Arcanum of Rapidity",
+      "category": "enchant-effect",
+      "ko": "신속의 영석",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/22841?locale=0",
+          "sha256": "182851b5033ee9fcd297d5a1838a7aed5886ca89fdc105c43a3782540c963017"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/22841?locale=1",
+          "sha256": "612c526d9cf59363a6ae0d192f44b24b64fe9ff67897eb34b08e2063eb959786"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 22843,
+      "en": "Arcanum of Focus",
+      "category": "enchant-effect",
+      "ko": "집중의 영석",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/22843?locale=0",
+          "sha256": "080932dc74325e572c2616b46c800ed3dbbeac19c9db9d88d1cc82a1aad17c94"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/22843?locale=1",
+          "sha256": "334e79156d2543b4aa14df406bd278259abcdb98e93c0bdaafd8845e224f46d3"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 22844,
+      "en": "Arcanum of Focus",
+      "category": "enchant",
+      "expectedEnglish": "Arcanum of Focus",
+      "ko": "집중의 영석",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/22844?locale=0",
+          "sha256": "2714a83165760744bc82139f09f1850cb3341fbc960aed9c56bef892b80d9532"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/22844?locale=1",
+          "sha256": "af30a13d31ad4e4c6cf1091b03705a04d4385081cf9fe06f6937ad5c835793e9"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 23793,
+      "en": "Strength",
+      "category": "enchant-effect",
+      "ko": "힘",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/23793?locale=0",
+          "sha256": "4649f9f21f28caa4af21fa2348e25e7a62a20c0cef73654bb3a9eeb293dd9ac9"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/23793?locale=1",
+          "sha256": "e05b5246af2ff8afe16472a5a9130e06c674cc169a2ab83716be1a7b528f152c"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 25359,
+      "en": "Grace of Air Totem",
+      "category": "spell",
+      "expectedEnglish": "Grace of Air Totem",
+      "ko": "은총의 토템",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/25359?locale=0",
+          "sha256": "e30dab599eacd2e21e633d732044a3aaff6cf32bbcc5b9f1ab1b7db67f597ff5"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/25359?locale=1",
+          "sha256": "bcea8e39baf911ecc41bc3a66b3f79fd153011cc4675b27ecb314c14b0a3cc47"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 25361,
+      "en": "Strength of Earth Totem",
+      "category": "spell",
+      "expectedEnglish": "Strength of Earth Totem",
+      "ko": "대지력 토템",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/25361?locale=0",
+          "sha256": "482957e9ec0b1a4b844ac41da1ba74d8f2671fc8b08b1ab1d48840dc20267e21"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/25361?locale=1",
+          "sha256": "81cf3f0f5afb6806ea52509889cb6907e08ecf83b0c05383c48ca8388f388906"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 26363,
+      "en": "Lightning Shield",
+      "category": "spell",
+      "expectedEnglish": "Lightning Shield",
+      "ko": "번개 보호막",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/26363?locale=0",
+          "sha256": "e0d1f5f6adadce1e0f6e62d868064de42efb5cb124abdfe2bd796784f2650d74"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/26363?locale=1",
+          "sha256": "3857212c3d2619de57e90453a21ec2aff72bdb7f47cd89ee3e78d0cae9705507"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 28996,
+      "en": "Elemental Warding",
+      "category": "talent",
+      "def": 134226,
+      "expectedEnglish": "Elemental Warding",
+      "ko": "정기의 수호",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/28996?locale=0&def=134226&rank=1",
+          "sha256": "0c396d0f0e3da44f054be9743e573613eba5dd61af2ba34fb30c8ef902b4d590"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/28996?locale=1&def=134226&rank=1",
+          "sha256": "61d09ad14167ec12c2db4143e72e8850ab127442fb2026f72823f05eeaea1b65"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 28999,
+      "en": "Elemental Reach",
+      "category": "talent",
+      "def": 134222,
+      "expectedEnglish": "Elemental Reach",
+      "ko": "정기의 테두리",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/28999?locale=0&def=134222&rank=1",
+          "sha256": "a20c62a56951ac600dacb9d9be518310fee06da60f4c75861525a90a49040da7"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/28999?locale=1&def=134222&rank=1",
+          "sha256": "81b0236f08bd5bbec832590eda1a471330c9c3088b8d562bcf65d0b347f59ce2"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 29062,
+      "en": "Eye of the Storm",
+      "category": "talent",
+      "def": 134224,
+      "expectedEnglish": "Eye of the Storm",
+      "ko": "폭풍의 눈",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/29062?locale=0&def=134224&rank=1",
+          "sha256": "9d7b30b478e26fe39d626f457bf6091ac7bc4758dcc908867ad2a0b4ee89d080"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/29062?locale=1&def=134224&rank=1",
+          "sha256": "5baeb1c8dd878b6f42f048e39b1e925fb90b3666f7f2264a349c1071f3930a4b"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 29187,
+      "en": "Natural Grace",
+      "category": "talent",
+      "def": 134197,
+      "expectedEnglish": "Natural Grace",
+      "ko": "자연이 내린 은총",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/29187?locale=0&def=134197&rank=1",
+          "sha256": "b42321d4396daafd902793d1dffb404d6f86ab9e8caa291356c86bc0e466126c"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/29187?locale=1&def=134197&rank=1",
+          "sha256": "d9a65c2554a6a5363dd2a5d4da0e2c4e2805660134c089d00e40ec193c73f335"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 29206,
+      "en": "Healing Way",
+      "category": "talent",
+      "def": 134188,
+      "expectedEnglish": "Healing Way",
+      "ko": "치유의 길",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/29206?locale=0&def=134188&rank=1",
+          "sha256": "b3ec3d86cc60acad13326b287ead9d764ba046108ee98926553f12b2eeb83fcc"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/29206?locale=1&def=134188&rank=1",
+          "sha256": "952ee22aebedd4bb71860ddedb7abc79976fe02ec5aefbcd91780dff291f60de"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 29228,
+      "en": "Flame Shock",
+      "category": "spell",
+      "expectedEnglish": "Flame Shock",
+      "ko": "화염 충격",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/29228?locale=0",
+          "sha256": "cf405564868c576bd09f521956ac2567817f1516dfd07e788700f14ccee0620c"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/29228?locale=1",
+          "sha256": "f3b1137bec0184e931e3c33b882826d2fe77a242bf2ef9e0de6ca904e16ea03a"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 30160,
+      "en": "Elemental Devastation",
+      "category": "talent",
+      "def": 134230,
+      "expectedEnglish": "Elemental Devastation",
+      "ko": "자연의 파괴력",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/30160?locale=0&def=134230&rank=1",
+          "sha256": "a1842cda8e3c3f8cb6ddfe88016ac7d5b8d39104c756af7a248b062f9e471a1f"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/30160?locale=1&def=134230&rank=1",
+          "sha256": "3f417cf40da7eed53b190f71771663ff45a4ee510d5bf98bca6c2b900f0b35bc"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 30812,
+      "en": "Mental Quickness",
+      "category": "talent",
+      "def": 134205,
+      "expectedEnglish": "Mental Quickness",
+      "ko": "기민한 정신",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/30812?locale=0&def=134205&rank=1",
+          "sha256": "056eeb99cf93afb9ceb5200cd735dab67bf0cf1fe17dfd51873f5828e1367451"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/30812?locale=1&def=134205&rank=1",
+          "sha256": "d2ae2c139639a4869530c01fa5e6e6cdab7cf802b7a6b9e2030d9af7201412bf"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 408341,
+      "en": "Fire Nova",
+      "category": "spell",
+      "expectedEnglish": "Fire Nova",
+      "ko": "불꽃 회오리",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/408341?locale=0",
+          "sha256": "5382201b7cdb08ddf6bfe6712e86d9dcecbe94cb48b1c05eee0f9766e6f98736"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/408341?locale=1",
+          "sha256": "05442ecc771c71414d7c86897715ac7311f389e9c4cda18407a1ca6165f0e163"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 408342,
+      "en": "Fire Nova",
+      "category": "spell",
+      "expectedEnglish": "Fire Nova",
+      "ko": "불꽃 회오리",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/408342?locale=0",
+          "sha256": "7e5db9f4e908db4754ab0ea9dd11735e12f85037fb169ad5be3abae5b00b023b"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/408342?locale=1",
+          "sha256": "f16417482ff0ec013b59676e4dcb945561732da81665fe41045fc71417f81942"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 408343,
+      "en": "Fire Nova",
+      "category": "spell",
+      "expectedEnglish": "Fire Nova",
+      "ko": "불꽃 회오리",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/408343?locale=0",
+          "sha256": "d0bc2c486ee16df3dd3ee082589a6f44929b0886be08a97f51045dad4e4fe0a5"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/408343?locale=1",
+          "sha256": "117dd4ce4eb865a6bc5da4cb031f790226cee0278390b6ed8003bcd7ac9c4e31"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 408344,
+      "en": "Fire Nova",
+      "category": "spell",
+      "expectedEnglish": "Fire Nova",
+      "ko": "불꽃 회오리",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/408344?locale=0",
+          "sha256": "1f858f8c2ba92f4b95e7fcf8699fb8e60d5b0082e36b7a8554aeb46480af6737"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/408344?locale=1",
+          "sha256": "78d2886be4e6fe02a55498cf546175fb61ef28c54865e74a1b25bb937071d648"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 408345,
+      "en": "Fire Nova",
+      "category": "spell",
+      "expectedEnglish": "Fire Nova",
+      "ko": "불꽃 회오리",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/408345?locale=0",
+          "sha256": "9b78600d18c356954da043b7b4b1d9d6d8dbcb37959f47cb745f91b5fb0ab54d"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/408345?locale=1",
+          "sha256": "49d3cb48bfbc5566e85b2b0d92b0ec43b9b0994c6f9b1c66a1caa4cbb9f5015d"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 408438,
+      "en": "Lightning Overload",
+      "category": "talent",
+      "def": 134220,
+      "expectedEnglish": "Lightning Overload",
+      "ko": "번개 과부하",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/408438?locale=0&def=134220&rank=1",
+          "sha256": "ec895488a2c4f81a3b8ccd4ada9c6715f10534c90f30727129476ed5bbc5f727"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/408438?locale=1&def=134220&rank=1",
+          "sha256": "97bc64afbed31a2a90f23b5e55391f05ee2025f4e0eb4d8e60e2dec6f0d0d2b9"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 408498,
+      "en": "Maelstrom Weapon",
+      "category": "talent",
+      "def": 134202,
+      "expectedEnglish": "Maelstrom Weapon",
+      "ko": "소용돌이치는 무기",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/408498?locale=0&def=134202&rank=1",
+          "sha256": "3b7b236144278515f5dc149bc216587861a8c6710791bd0a84ae7ac9fcc4da9f"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/408498?locale=1&def=134202&rank=1",
+          "sha256": "0d3a73ffde5c8e11663fe6d13c37910c655dd670f5bbc1e676154cecd09238a5"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 408498,
+      "en": "Maelstrom Weapon",
+      "category": "spell",
+      "expectedEnglish": "Maelstrom Weapon",
+      "ko": "소용돌이치는 무기",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/408498?locale=0",
+          "sha256": "b5f21f7338839db8b1fc1ac5d26285f1c9caf9aea350425d3e49dde96f92b480"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/408498?locale=1",
+          "sha256": "adacf163961d3a73098ef45283e1cc83caa56eb23e4618657be6104b99e39071"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 408505,
+      "en": "Maelstrom Weapon",
+      "category": "spell",
+      "expectedEnglish": "Maelstrom Weapon",
+      "ko": "소용돌이치는 무기",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/408505?locale=0",
+          "sha256": "d504479b9f06d5a1053275e46e1cd8ca91ebaae36e96fd406dea3152472bed75"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/408505?locale=1",
+          "sha256": "6b4d6954607ea322c603e1eb03a0988155696e501b4e1e16fa1b2cb7c47ec237"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 408510,
+      "en": "Water Shield",
+      "category": "talent",
+      "def": 134193,
+      "expectedEnglish": "Water Shield",
+      "ko": "물의 보호막",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/408510?locale=0&def=134193&rank=1",
+          "sha256": "4fe7302597cfb898d99424582767d676eefb02bd4e562d92b61a9fa1ac5247a4"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/408510?locale=1&def=134193&rank=1",
+          "sha256": "df0aea9145e85833e236015d943249a167387f4e99232730c05718aff9c432c5"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 408510,
+      "en": "Water Shield",
+      "category": "spell",
+      "expectedEnglish": "Water Shield",
+      "ko": "물의 보호막",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/408510?locale=0",
+          "sha256": "4fe7302597cfb898d99424582767d676eefb02bd4e562d92b61a9fa1ac5247a4"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/408510?locale=1",
+          "sha256": "df0aea9145e85833e236015d943249a167387f4e99232730c05718aff9c432c5"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 408521,
+      "en": "Riptide",
+      "category": "talent",
+      "def": 134185,
+      "expectedEnglish": "Riptide",
+      "ko": "성난 해일",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/408521?locale=0&def=134185&rank=1",
+          "sha256": "7f5e474f42e45d2ae2dbe4388ff5c9108f421049e6508e4859fc14faeb789fc7"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/408521?locale=1&def=134185&rank=1",
+          "sha256": "8d152e5548c3333b09b8f669b6c804be55cab5cac855e00700cb97c67593b748"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 415140,
+      "en": "Mental Dexterity",
+      "category": "talent",
+      "def": 134216,
+      "expectedEnglish": "Mental Dexterity",
+      "ko": "교묘한 정신",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/415140?locale=0&def=134216&rank=1",
+          "sha256": "d6a57a69e7e047bf8e477372af8d2706de6825c3fc52586de7799a11201cc59a"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/415140?locale=1&def=134216&rank=1",
+          "sha256": "2d5ac146048279a09b6ae8bb2a09c7d554ed6c4f7beddf272db9e997ab121bb7"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 425336,
+      "en": "Rage of the Farseer",
+      "category": "talent",
+      "def": 134201,
+      "expectedEnglish": "Rage of the Farseer",
+      "ko": "선견자의 분노",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/425336?locale=0&def=134201&rank=1",
+          "sha256": "9486a3676ea3bf1e880d62ead212f3a5388c3909669606614031c6d13328d1a0"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/425336?locale=1&def=134201&rank=1",
+          "sha256": "617ee01985b1b7f8ed44f3dc41acff930e5c5776e75ccbc62bccf19ae7634323"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 425336,
+      "en": "Rage of the Farseer",
+      "category": "spell",
+      "expectedEnglish": "Rage of the Farseer",
+      "ko": "선견자의 분노",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/425336?locale=0",
+          "sha256": "9486a3676ea3bf1e880d62ead212f3a5388c3909669606614031c6d13328d1a0"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/425336?locale=1",
+          "sha256": "617ee01985b1b7f8ed44f3dc41acff930e5c5776e75ccbc62bccf19ae7634323"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 439440,
+      "en": "Windfury Weapon",
+      "category": "spell",
+      "expectedEnglish": "Windfury Weapon",
+      "ko": "질풍의 무기",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/439440?locale=0",
+          "sha256": "c6df59905e913daa6d2d0b9fc2d2059184cf69728100a930df312566fee816ca"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/439440?locale=1",
+          "sha256": "eaaf6efa7ce4091e743f8dc8652ddd4b95853d81aa7457b567432d61e3b37f98"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 1222988,
+      "en": "Earthbound",
+      "category": "talent",
+      "def": 134223,
+      "expectedEnglish": "Earthbound",
+      "ko": "대지결속",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/1222988?locale=0&def=134223&rank=1",
+          "sha256": "a4e48458375e290cd83ba50e19553fd331e7a3e2661a14d27f64ff24706108ea"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/1222988?locale=1&def=134223&rank=1",
+          "sha256": "e7337b1747085c8749afe381f20175c5604299014f12395d84edf4b0d7512181"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 1223030,
+      "en": "Shamanistic Focus",
+      "category": "talent",
+      "def": 134210,
+      "expectedEnglish": "Shamanistic Focus",
+      "ko": "주술의 집중",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/1223030?locale=0&def=134210&rank=1",
+          "sha256": "04fb81f06fc26cb2ba6f844f9d3e2f9f47c34d8e6ee85273c3261df15930c720"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/1223030?locale=1&def=134210&rank=1",
+          "sha256": "62ce067eb44f1f232832a4fd12b5100e35760e1107bb5b86cb3b247836109c34"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 1223031,
+      "en": "Improved Stormstrike",
+      "category": "talent",
+      "def": 134203,
+      "expectedEnglish": "Improved Stormstrike",
+      "ko": "폭풍의 일격 연마",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/1223031?locale=0&def=134203&rank=1",
+          "sha256": "5284ba36fb913b02a849b2f61d7e490489af52c3766cb1121cfdff2b7ce389e0"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/1223031?locale=1&def=134203&rank=1",
+          "sha256": "c651d5b696df8953b0e1a7b740daff3dc1cc2e55ff423acf3da58d5e248ce3e8"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 1223033,
+      "en": "Mindfulness",
+      "category": "talent",
+      "def": 134195,
+      "expectedEnglish": "Mindfulness",
+      "ko": "가득한 마음",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/1223033?locale=0&def=134195&rank=1",
+          "sha256": "118a116bdf5f62f9e9c0d8b0ad7f0cb3ab33a3e982a3422c2a95bb87324fe94a"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/1223033?locale=1&def=134195&rank=1",
+          "sha256": "13da67f203e6df75d5616c497b91e82f731aa360bc42c5b25950cc11c11971ce"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 1231124,
+      "en": "Righteous Strength",
+      "category": "enchant-effect",
+      "ko": "정의의 힘",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/1231124?locale=0",
+          "sha256": "b6092d6aa327028624d973d54eafc5750cfba8514d08dc09d50c48220c5f4ef2"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/1231124?locale=1",
+          "sha256": "e4ad70c069abb9bbfc075a8b163e4c6be490c37abf5ec814c81bb6866f00f6f9"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 1231128,
+      "en": "Enchant Weapon - Grand Crusader",
+      "category": "enchant",
+      "expectedEnglish": "Enchant Weapon - Grand Crusader",
+      "ko": "무기 마법부여 - 십자군 사령관",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/1231128?locale=0",
+          "sha256": "5ca2f65b33284cad3631ea843fec5f1cb3b8546cfe66cd8c82e1228cfa0a9f68"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/1231128?locale=1",
+          "sha256": "83913b0459dbff748898c6f1abaaa2891f55e83fd8ba4d552fd988de66172ddd"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 1248500,
+      "en": "Enchant Bracer - Greater Agility",
+      "category": "enchant",
+      "expectedEnglish": "Enchant Bracer - Greater Agility",
+      "ko": "손목보호구 마법부여 - 상급 민첩성",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/1248500?locale=0",
+          "sha256": "6077a40d21fad71292f3b67544d7834409232269117c5b1de960f485ba85f702"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/1248500?locale=1",
+          "sha256": "9571caa88961e174e99517998116a79dd4df58b38cc00194f41136c20cf59103"
+        }
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": 1248640,
+      "en": "Enchant Gloves - Superior Strength",
+      "category": "enchant",
+      "expectedEnglish": "Enchant Gloves - Superior Strength",
+      "ko": "장갑 마법부여 - 최상급 힘",
+      "verified": true,
+      "sources": [
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/1248640?locale=0",
+          "sha256": "1181ab33e1f1f44a9d23bf8267214ab62dcfa4cf2a8d5fb57161d497aaf775be"
+        },
+        {
+          "url": "https://nether.wowhead.com/forever/tooltip/spell/1248640?locale=1",
+          "sha256": "05bcf9e34f63a14b7f5c5f41ea1c869a2f0b09770b4c99f306f8a48e1099c99e"
+        }
+      ]
+    }
+  ]
+}
