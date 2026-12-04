@@ -840,23 +840,85 @@
     document.head.append(badges);
   }
 
-  // Isolated display controls and an optional Korean/English name lookup.
+  // Keep the controls outside WoWSims' dialogs and mobile navigation.
   const host=document.createElement('div');host.id='wowsims-ko-controls';
+  const layout=document.createElement('style');
+  layout.textContent=`
+    body:has([role="dialog"][data-open], [role="dialog"][aria-modal="true"]:not([hidden]), dialog[open], [data-testid="sim-dock-sheet"][data-open]) > #wowsims-ko-controls {
+      visibility: hidden;
+    }
+    body:has([data-testid="sim-dock"]) > #wowsims-ko-controls {
+      bottom: calc(var(--spacing-sim-dock, 5.75rem) + 8px);
+    }
+    body:has(> #wowsims-ko-controls):has([data-testid="sim-dock"]) [data-testid="sim-ui"] {
+      max-height: calc(var(--spacing-sim-dock-inset-h, 100dvh - 5.75rem) - var(--wowsims-ko-controls-space, 0px));
+    }
+    body:has(> #wowsims-ko-controls) > #root:has(#homepage) {
+      max-height: calc(100dvh - var(--wowsims-ko-controls-space, 0px));
+      overflow-y: auto;
+    }
+  `;
+  document.head.append(layout);
   const shadow=host.attachShadow({mode:'open'});
   const style=document.createElement('style');
-  style.textContent=`:host{position:fixed;left:12px;bottom:12px;z-index:2147483000;font:13px/1.4 system-ui,sans-serif;color:#eee}*{box-sizing:border-box}button,input{font:inherit}button{cursor:pointer;border:1px solid #5b6575;border-radius:6px;background:#182130;color:#fff;padding:5px 9px}button:focus-visible,input:focus-visible{outline:2px solid #79c5ff}.bar{display:flex;gap:5px;padding:6px;border:1px solid #5b6575;border-radius:9px;background:#0f1623;box-shadow:0 2px 8px #0008}.panel{width:min(380px,calc(100vw - 24px));max-height:60vh;overflow:auto;margin-bottom:7px;padding:12px;border:1px solid #5b6575;border-radius:9px;background:#101927}.panel[hidden]{display:none}input{width:100%;padding:7px;border:1px solid #718096;border-radius:4px;background:#fff;color:#111}.note{color:#b8c5d7;font-size:12px;margin:6px 0}.entry{padding:8px 0;border-bottom:1px solid #344154}.en{font-size:12px;color:#afc7e5;overflow-wrap:anywhere}.copy{margin-top:4px;font-size:12px}`;
+  style.textContent=`
+    :host{position:fixed;right:12px;bottom:12px;z-index:210;display:grid;justify-items:end;max-width:calc(100vw - 24px);font:13px/1.4 system-ui,sans-serif;color:#eee;pointer-events:none}
+    *{box-sizing:border-box}
+    button,input{font:inherit}
+    button{cursor:pointer;border:1px solid #5b6575;border-radius:6px;background:#182130;color:#fff;padding:4px 7px}
+    button:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid #79c5ff}
+    .controls,.panel{background:#101927;border:1px solid #4c5a6d;border-radius:8px;pointer-events:auto}
+    .controls{max-width:100%;padding:5px;box-shadow:0 2px 8px #0008}
+    .bar{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px}
+    .version{margin:4px 3px;text-align:right;color:#b8c5d7;font-size:11px}
+    .version a{color:#bedcff;text-decoration:underline;text-underline-offset:2px}
+    .update-row{display:flex;justify-content:flex-end;padding:4px 2px 1px;border-top:1px solid #344154}
+    .update-link{padding:3px 7px;border-radius:5px;background:#203652;color:#e1efff;font-size:12px;text-align:center;text-decoration:none}
+    .update-link:hover{background:#2c496d}
+    .panel{width:min(380px,calc(100vw - 24px));max-height:50dvh;overflow:auto;margin:0 0 7px;padding:12px}
+    .panel[hidden]{display:none}
+    input{width:100%;padding:7px;border:1px solid #718096;border-radius:4px;background:#fff;color:#111}
+    .note{color:#b8c5d7;font-size:12px;margin:6px 0}
+    .entry{padding:8px 0;border-bottom:1px solid #344154}
+    .en{font-size:12px;color:#afc7e5;overflow-wrap:anywhere}
+    .copy{margin-top:4px;font-size:12px}
+  `;
   shadow.append(style);
   const panel=document.createElement('section');panel.className='panel';panel.hidden=true;panel.setAttribute('aria-label','검증된 명칭 사전');
   const note=document.createElement('p');note.className='note';note.textContent='장비 선택창에서는 한국어와 영어로 이름을 검색할 수 있습니다.';
   const input=document.createElement('input');input.type='search';input.placeholder='예: 우레, 성전사, Stormstrike';input.setAttribute('aria-label','한국어·영어 명칭 찾기');
   const list=document.createElement('div');const message=document.createElement('p');message.className='note';message.setAttribute('role','status');
   panel.append(note,input,message,list);shadow.append(panel);
+  const controls=document.createElement('div');controls.className='controls';
   const bar=document.createElement('div');bar.className='bar';
   function button(text,handler){const b=document.createElement('button');b.type='button';b.textContent=text;b.addEventListener('click',handler);return b;}
   const toggle=button('',()=>{enabled=!enabled;savePref('enabled',enabled);updateControls();refresh();});
   const both=button('',()=>{bilingual=!bilingual;savePref('bilingual',bilingual);updateControls();refresh();});
   const search=button('이름 찾기',()=>{panel.hidden=!panel.hidden;search.setAttribute('aria-expanded',String(!panel.hidden));if(!panel.hidden){renderList();input.focus();}});
-  search.setAttribute('aria-expanded','false');bar.append(toggle,both,search);shadow.append(bar);
+  search.setAttribute('aria-expanded','false');bar.append(toggle,both,search);
+  const version=typeof GM_info==='object' ? GM_info?.script?.version : undefined;
+  const versionLine=document.createElement('p');versionLine.className='version';
+  const releaseNotes=document.createElement('a');
+  releaseNotes.href='https://github.com/96ghdrl-web/wowsims-forever-ko/releases';
+  releaseNotes.target='_blank';
+  releaseNotes.rel='noopener noreferrer';
+  releaseNotes.textContent='업데이트 내역';
+  versionLine.append(version ? `한글패치 v${version} · ` : '한글패치 · ',releaseNotes);
+  const updateRow=document.createElement('div');updateRow.className='update-row';
+  const updateLink=document.createElement('a');
+  updateLink.className='update-link';
+  updateLink.href='https://github.com/96ghdrl-web/wowsims-forever-ko/releases/latest/download/wowsims-forever-ko.user.js';
+  updateLink.target='_blank';
+  updateLink.rel='noopener noreferrer';
+  updateLink.textContent='최신 버전으로 업데이트';
+  updateRow.append(updateLink);
+  controls.append(bar,versionLine,updateRow);
+  shadow.append(controls);
+  // Measure the collapsed controls so the mobile strip fits wrapped buttons too.
+  new ResizeObserver(() => {
+    const height=Math.ceil(controls.getBoundingClientRect().height);
+    document.body.style.setProperty('--wowsims-ko-controls-space',`${height+16}px`);
+  }).observe(controls);
   function updateControls(){toggle.textContent=enabled?'한국어 명칭 켜짐':'한국어 명칭 꺼짐';toggle.setAttribute('aria-pressed',String(enabled));both.textContent=bilingual?'한·영 함께':'한국어만';both.setAttribute('aria-pressed',String(bilingual));}
   const dictionary=[...new Map(DATA.filter(([key])=>!key.startsWith('equipped')).map(([,en,ko])=>[en+'|'+ko,{en,ko,search:normalize(en+' '+ko)}])).values()].sort((a,b)=>a.ko.localeCompare(b.ko,'ko'));
   function renderList(){

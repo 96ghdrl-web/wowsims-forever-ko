@@ -67,6 +67,12 @@ test('rejects a namespace change', () => {
   assert.throws(() => checkRelease(data), /@namespace/);
 });
 
+test('rejects a name change that could duplicate an installed script', () => {
+  const data = fixture('2.9.3', '2.9.4');
+  data.candidate = data.candidate.replace(/^\/\/ @name[ \t]+.+$/m, '// @name Changed name');
+  assert.throws(() => checkRelease(data), /Changed @name/);
+});
+
 test('rejects a stale latest download or mismatched asset digest', () => {
   const data = fixture('2.9.1', '2.9.2');
   data.latest.tag_name = 'v2.9.0';

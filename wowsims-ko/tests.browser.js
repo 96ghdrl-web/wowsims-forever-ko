@@ -8,6 +8,14 @@
  const text=(el)=>el.textContent;
  const controls=document.querySelector('#wowsims-ko-controls').shadowRoot;
  const buttons=()=>controls.querySelectorAll('.bar button');
+ const versionLine=controls.querySelector('.version');
+ const releasesLink=versionLine.querySelector('a');
+ const updateLink=controls.querySelector('.update-link');
+ check('버전 정보가 없는 테스트 환경의 업데이트 링크',versionLine.textContent==='한글패치 · 업데이트 내역'&&
+   releasesLink.href==='https://github.com/96ghdrl-web/wowsims-forever-ko/releases'&&releasesLink.target==='_blank');
+ check('버전 표시줄이 버튼 아래에 배치됨',buttons()[0].getBoundingClientRect().bottom<=versionLine.getBoundingClientRect().top);
+ check('고정 설치 링크가 버전 표시줄 아래에 배치됨',versionLine.getBoundingClientRect().bottom<=updateLink.getBoundingClientRect().top&&
+   updateLink.href==='https://github.com/96ghdrl-web/wowsims-forever-ko/releases/latest/download/wowsims-forever-ko.user.js'&&updateLink.target==='_blank');
  const known=anchor(227021,'Face of The Five Thunders');
  const originalNode=known.firstChild;
  let clicked=0;known.addEventListener('click',e=>{e.preventDefault();clicked++;});

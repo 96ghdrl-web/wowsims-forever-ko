@@ -40,6 +40,9 @@ export function checkRelease({ candidate, current, latest, knownTags, changelog 
   if (metadata(candidate, 'namespace') !== metadata(installed, 'namespace')) {
     throw new Error('Changed @namespace');
   }
+  if (metadata(candidate, 'name') !== metadata(installed, 'name')) {
+    throw new Error('Changed @name; the update button requires the same script identity');
+  }
   const currentVersion = metadata(installed, 'version');
   const asset = latest.assets?.find(file => file.name === assetName);
   if (!versionPattern.test(currentVersion) || latest.tag_name !== `v${currentVersion}` || !asset) {
