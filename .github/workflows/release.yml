@@ -32,7 +32,7 @@ jobs:
           node wowsims-ko/build.mjs --check
           node wowsims-ko/tests.origins.mjs
           node --test wowsims-ko/tests.release.mjs
-      - name: Check version and the live update URL
+      - name: Check version and build update metadata
         id: release
         env:
           GH_TOKEN: ${{ github.token }}
@@ -40,15 +40,56 @@ jobs:
           gh api --paginate --slurp "repos/$GITHUB_REPOSITORY/releases?per_page=100" > "$RUNNER_TEMP/releases.json"
           gh api "repos/$GITHUB_REPOSITORY/releases/latest" > "$RUNNER_TEMP/latest.json"
           curl --fail --silent --show-error --location --proto '=https' --proto-redir '=https' \
-            --max-time 60 --retry 3 \
+            --max-time 60 --retry 3 --header 'Cache-Control: no-cache' \
             "https://github.com/$GITHUB_REPOSITORY/releases/latest/download/wowsims-forever-ko.user.js" \
             --output "$RUNNER_TEMP/current.user.js"
+          if jq -e '.assets | any(.name == "wowsims-forever-ko.meta.js")' "$RUNNER_TEMP/latest.json" >/dev/null; then
+            curl --fail --silent --show-error --location --proto '=https' --proto-redir '=https' \
+              --max-time 60 --retry 3 --header 'Cache-Control: no-cache' \
+              "https://github.com/$GITHUB_REPOSITORY/releases/latest/download/wowsims-forever-ko.meta.js" \
+              --output "$RUNNER_TEMP/current.meta.js"
+          fi
           node wowsims-ko/check-release.mjs "$RUNNER_TEMP"
-      - name: Publish verified script
+      - name: Publish and verify both release downloads
         env:
           GH_TOKEN: ${{ github.token }}
           RELEASE_TAG: ${{ steps.release.outputs.tag }}
         run: |
-          gh release create "$RELEASE_TAG" wowsims-forever-ko.user.js \
+          gh release create "$RELEASE_TAG" wowsims-forever-ko.user.js "$RUNNER_TEMP/wowsims-forever-ko.meta.js" \
             --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "WoWSims Forever 한글패치 $RELEASE_TAG" \
-            --notes-file "$RUNNER_TEMP/release-notes.md" --latest
+            --notes-file "$RUNNER_TEMP/release-notes.md" --draft --latest=false
+
+          api="repos/$GITHUB_REPOSITORY/releases"
+          release_id=$(gh api --paginate "$api?per_page=100" \
+            --jq ".[] | select(.tag_name == \"$RELEASE_TAG\" and .draft) | .id")
+          test -n "$release_id"
+          gh api "$api/$release_id/assets" > "$RUNNER_TEMP/draft-assets.json"
+          mkdir "$RUNNER_TEMP/verified-release"
+          for asset in wowsims-forever-ko.user.js wowsims-forever-ko.meta.js; do
+            asset_id=$(jq -er --arg name "$asset" '.[] | select(.name == $name and .state == "uploaded") | .id' "$RUNNER_TEMP/draft-assets.json")
+            gh api -H 'Accept: application/octet-stream' "$api/assets/$asset_id" > "$RUNNER_TEMP/verified-release/$asset"
+          done
+          node wowsims-ko/check-release.mjs "$RUNNER_TEMP/verified-release" --verify-assets
+
+          download() {
+            for asset in wowsims-forever-ko.user.js wowsims-forever-ko.meta.js; do
+              curl --fail --silent --show-error --location --proto '=https' --proto-redir '=https' \
+                --max-time 60 --retry 4 --retry-all-errors --header 'Cache-Control: no-cache' "$1/$asset" \
+                --output "$RUNNER_TEMP/verified-release/$asset" || return 1
+            done
+            node wowsims-ko/check-release.mjs "$RUNNER_TEMP/verified-release" --verify-assets
+          }
+          gh api --method PATCH "$api/$release_id" -F draft=false -f make_latest=false --silent
+          download "https://github.com/$GITHUB_REPOSITORY/releases/download/$RELEASE_TAG"
+          previous_tag=$(jq -er '.tag_name' "$RUNNER_TEMP/latest.json")
+          test "$(gh api "$api/latest" --jq .tag_name)" = "$previous_tag"
+          gh api --method PATCH "$api/$release_id" -f make_latest=true --silent
+          for seconds in 2 4 8; do
+            if download "https://github.com/$GITHUB_REPOSITORY/releases/latest/download" &&
+                test "$(gh api "$api/latest" --jq .tag_name)" = "$RELEASE_TAG"; then
+              exit 0
+            fi
+            sleep "$seconds"
+          done
+          echo 'Latest release downloads failed verification' >&2
+          exit 1

@@ -2,13 +2,14 @@ import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import test from 'node:test';
-import { checkRelease } from './check-release.mjs';
+import { checkRelease, metadataFile, verifyMetadata } from './check-release.mjs';
 
 const candidate = readFileSync(new URL('../wowsims-forever-ko.user.js', import.meta.url), 'utf8');
 const tag = (candidate.match(/^\/\/ @version\s+(.+)$/m)?.[1] ?? '').trim();
 const withVersion = (source, version) => source.replace(/^\/\/ @version[ \t]+[^\r\n]+/m, `// @version ${version}`);
 const fixture = (currentVersion, nextVersion) => {
-  const current = Buffer.from(withVersion(candidate, currentVersion));
+  const legacyHeader = withVersion(candidate, currentVersion).replace('wowsims-forever-ko.meta.js', 'wowsims-forever-ko.user.js');
+  const current = Buffer.from(legacyHeader);
   return {
     candidate: withVersion(candidate, nextVersion),
     current,
@@ -32,6 +33,35 @@ test('validates a higher version and extracts only its notes', () => {
     tag: 'v2.9.10',
     notes: 'v2.9.10 업데이트 내역\n\n- Release notes.',
   });
+});
+
+test('generates a header-only metadata file and rejects mismatched or executable content', () => {
+  const file = metadataFile(candidate);
+  assert.equal(file, metadataFile(candidate.replace(/\n/g, '\r\n')));
+  assert.match(file, /^\/\/ ==UserScript==\n(?:\/\/[^\n]*\n)+\/\/ ==\/UserScript==\n$/);
+  verifyMetadata(Buffer.from(candidate), Buffer.from(file));
+  assert.throws(() => verifyMetadata(Buffer.from(candidate), Buffer.from(withVersion(file, '0.0.0'))), /exactly/);
+  assert.throws(() => verifyMetadata(Buffer.from(candidate), Buffer.from(file + 'console.log(0);')), /exactly/);
+});
+
+test('checks the live metadata on releases after the legacy transition', () => {
+  const data = fixture('2.9.7', '2.9.8');
+  data.current = Buffer.from(withVersion(candidate, '2.9.7'));
+  data.latest.assets[0] = { name: 'wowsims-forever-ko.user.js', size: data.current.length };
+  assert.throws(() => checkRelease(data), /missing its metadata/);
+  data.currentMeta = Buffer.from(metadataFile(data.current.toString()));
+  data.latest.assets.push({ name: 'wowsims-forever-ko.meta.js', size: data.currentMeta.length });
+  assert.equal(checkRelease(data).tag, 'v2.9.8');
+  data.currentMeta = Buffer.from(withVersion(data.currentMeta.toString(), '2.9.6'));
+  assert.throws(() => checkRelease(data), /exactly/);
+});
+
+test('blocks changes to matching URLs and permissions in the update', () => {
+  for (const key of ['match', 'grant']) {
+    const data = fixture('2.9.6', '2.9.7');
+    data.candidate = data.candidate.replace(new RegExp(`^// @${key}.+\\r?\\n`, 'm'), '');
+    assert.throws(() => checkRelease(data), new RegExp(`Changed @${key}`));
+  }
 });
 
 test('blocks a duplicate release, even when not latest', () => {
