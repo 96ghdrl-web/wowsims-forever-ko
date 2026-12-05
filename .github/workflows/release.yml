@@ -3,7 +3,7 @@ name: Publish userscript
 on:
   push:
     branches: [main]
-    paths: [wowsims-forever-ko.user.js]
+    paths: [wowsims-forever-ko.user.js, .github/workflows/release.yml]
 
 concurrency:
   group: publish-userscript
@@ -26,6 +26,16 @@ jobs:
       - uses: actions/setup-node@v5
         with:
           node-version: '24'
+      - name: Check whether the userscript changed
+        id: scope
+        env:
+          BEFORE_SHA: ${{ github.event.before }}
+        run: |
+          if git diff --quiet "$BEFORE_SHA" "$GITHUB_SHA" -- wowsims-forever-ko.user.js; then
+            echo 'publish=false' >> "$GITHUB_OUTPUT"
+          else
+            echo 'publish=true' >> "$GITHUB_OUTPUT"
+          fi
       - name: Check syntax, reproducible build, and regressions
         run: |
           node --check wowsims-forever-ko.user.js
@@ -33,6 +43,7 @@ jobs:
           node wowsims-ko/tests.origins.mjs
           node --test wowsims-ko/tests.release.mjs
       - name: Check version and build update metadata
+        if: steps.scope.outputs.publish == 'true'
         id: release
         env:
           GH_TOKEN: ${{ github.token }}
@@ -51,6 +62,7 @@ jobs:
           fi
           node wowsims-ko/check-release.mjs "$RUNNER_TEMP"
       - name: Publish and verify both release downloads
+        if: steps.scope.outputs.publish == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
           RELEASE_TAG: ${{ steps.release.outputs.tag }}
@@ -84,12 +96,30 @@ jobs:
           previous_tag=$(jq -er '.tag_name' "$RUNNER_TEMP/latest.json")
           test "$(gh api "$api/latest" --jq .tag_name)" = "$previous_tag"
           gh api --method PATCH "$api/$release_id" -f make_latest=true --silent
-          for seconds in 2 4 8; do
-            if download "https://github.com/$GITHUB_REPOSITORY/releases/latest/download" &&
-                test "$(gh api "$api/latest" --jq .tag_name)" = "$RELEASE_TAG"; then
+
+      - name: Verify both downloads served by Latest
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          expected_tag="v$(awk '$2=="@version" {print $3; exit}' wowsims-forever-ko.user.js)"
+          directory="$RUNNER_TEMP/latest-downloads"
+          mkdir "$directory"
+          verify_latest() {
+            for asset in wowsims-forever-ko.user.js wowsims-forever-ko.meta.js; do
+              curl --fail --silent --show-error --location --proto '=https' --proto-redir '=https' \
+                --max-time 15 --header 'Cache-Control: no-cache' \
+                "https://github.com/$GITHUB_REPOSITORY/releases/latest/download/$asset" \
+                --output "$directory/$asset" || return 1
+            done
+            node wowsims-ko/check-release.mjs "$directory" --verify-assets &&
+              test "$(gh api "repos/$GITHUB_REPOSITORY/releases/latest" --jq .tag_name)" = "$expected_tag"
+          }
+          # GitHub can serve cached redirects to different releases immediately after promotion.
+          for seconds in 0 2 4 8 15 25 35; do
+            sleep "$seconds"
+            if verify_latest; then
               exit 0
             fi
-            sleep "$seconds"
           done
           echo 'Latest release downloads failed verification' >&2
           exit 1
