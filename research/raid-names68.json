@@ -1,0 +1,2630 @@
+[
+ {
+  "id": 278212,
+  "en": "Mantle of the Greatstag",
+  "ko": "큰사슴의 어깨덧옷",
+  "method": "boss",
+  "slot": 3,
+  "ilvl": 65,
+  "set": null
+ },
+ {
+  "id": 278215,
+  "en": "Drape of the Black Thorn",
+  "ko": "검은 가시의 외투",
+  "method": "boss",
+  "slot": 4,
+  "ilvl": 65,
+  "set": null
+ },
+ {
+  "id": 278509,
+  "en": "Vest of the Lightless Sky",
+  "ko": "빛 없는 하늘의 조끼",
+  "method": "boss",
+  "slot": 5,
+  "ilvl": 65,
+  "set": null
+ },
+ {
+  "id": 278207,
+  "en": "Ironoak Breastplate",
+  "ko": "무쇠참나무 가슴보호갑",
+  "method": "boss",
+  "slot": 5,
+  "ilvl": 65,
+  "set": null
+ },
+ {
+  "id": 278213,
+  "en": "Stormroot Bindings",
+  "ko": "폭풍뿌리 손목띠",
+  "method": "boss",
+  "slot": 6,
+  "ilvl": 65,
+  "set": null
+ },
+ {
+  "id": 278210,
+  "en": "Moonwake Bands",
+  "ko": "달의 자취 손목매듭",
+  "method": "boss",
+  "slot": 6,
+  "ilvl": 65,
+  "set": null
+ },
+ {
+  "id": 278496,
+  "en": "Starbreaker Gauntlets",
+  "ko": "별파괴자 건틀릿",
+  "method": "boss",
+  "slot": 7,
+  "ilvl": 75,
+  "set": null
+ },
+ {
+  "id": 278204,
+  "en": "Wildkeeper's Cord",
+  "ko": "야생지기의 장식끈",
+  "method": "boss",
+  "slot": 8,
+  "ilvl": 65,
+  "set": null
+ },
+ {
+  "id": 278211,
+  "en": "Grovewalker Treads",
+  "ko": "숲방랑자 발보호대",
+  "method": "boss",
+  "slot": 10,
+  "ilvl": 65,
+  "set": null
+ },
+ {
+  "id": 278214,
+  "en": "Rootbreaker Boots",
+  "ko": "뿌리파괴자 장화",
+  "method": "boss",
+  "slot": 10,
+  "ilvl": 65,
+  "set": null
+ },
+ {
+  "id": 278237,
+  "en": "Mask of Festering Madness",
+  "ko": "곪아가는 광기의 복면",
+  "method": "boss",
+  "slot": 1,
+  "ilvl": 65,
+  "set": null
+ },
+ {
+  "id": 278247,
+  "en": "Hood of Twisted Renewal",
+  "ko": "뒤틀린 재생의 두건",
+  "method": "boss",
+  "slot": 1,
+  "ilvl": 65,
+  "set": null
+ },
+ {
+  "id": 278271,
+  "en": "Seed of Unreason",
+  "ko": "부조리의 씨앗",
+  "method": "boss",
+  "slot": 2,
+  "ilvl": 65,
+  "set": null
+ },
+ {
+  "id": 278270,
+  "en": "Decayer's Drape",
+  "ko": "부패자의 외투",
+  "method": "boss",
+  "slot": 4,
+  "ilvl": 65,
+  "set": null
+ },
+ {
+  "id": 278251,
+  "en": "Blightbark Hauberk",
+  "ko": "역병껍질 갑옷",
+  "method": "boss",
+  "slot": 5,
+  "ilvl": 65,
+  "set": null
+ },
+ {
+  "id": 278236,
+  "en": "Robe of Withered Boughs",
+  "ko": "시든 가지의 로브",
+  "method": "boss",
+  "slot": 5,
+  "ilvl": 65,
+  "set": null
+ },
+ {
+  "id": 279486,
+  "en": "Dynastic Breastplate",
+  "ko": "왕조의 가슴보호갑",
+  "method": "boss",
+  "slot": 5,
+  "ilvl": 65,
+  "set": null
+ },
+ {
+  "id": 278250,
+  "en": "Sporebloom Bracers",
+  "ko": "포자꽃 팔보호구",
+  "method": "boss",
+  "slot": 6,
+  "ilvl": 65,
+  "set": null
+ },
+ {
+  "id": 279485,
+  "en": "Gloves of Unbound Thought",
+  "ko": "속박 풀린 사념의 장갑",
+  "method": "boss",
+  "slot": 7,
+  "ilvl": 65,
+  "set": null
+ },
+ {
+  "id": 278497,
+  "en": "Cord of Ancient Burden",
+  "ko": "고대의 번뇌 장식끈",
+  "method": "boss",
+  "slot": 8,
+  "ilvl": 75,
+  "set": null
+ },
+ {
+  "id": 278248,
+  "en": "Leggings of Forgotten Duty",
+  "ko": "잊힌 책무의 다리보호구",
+  "method": "boss",
+  "slot": 9,
+  "ilvl": 65,
+  "set": null
+ },
+ {
+  "id": 278511,
+  "en": "Kaldorei Resistance Leggings",
+  "ko": "칼도레이 저항군 다리보호구",
+  "method": "boss",
+  "slot": 9,
+  "ilvl": 65,
+  "set": null
+ },
+ {
+  "id": 278238,
+  "en": "Thornrot Treads",
+  "ko": "부패가시 발보호대",
+  "method": "boss",
+  "slot": 10,
+  "ilvl": 65,
+  "set": null
+ },
+ {
+  "id": 278253,
+  "en": "Fallen Grove Sabatons",
+  "ko": "몰락한 숲의 발덮개",
+  "method": "boss",
+  "slot": 10,
+  "ilvl": 65,
+  "set": null
+ },
+ {
+  "id": 278216,
+  "en": "Bulwark of Lost Seasons",
+  "ko": "잃어버린 계절의 보루",
+  "method": "boss",
+  "slot": 13,
+  "ilvl": 70,
+  "set": null
+ },
+ {
+  "id": 278258,
+  "en": "Greathelm of the Colossus",
+  "ko": "거신의 철갑투구",
+  "method": "stats",
+  "slot": 1,
+  "ilvl": 68,
+  "set": null
+ },
+ {
+  "id": 278263,
+  "en": "Spritewing Mantle",
+  "ko": "요마날개 어깨덧옷",
+  "method": "stats",
+  "slot": 3,
+  "ilvl": 68,
+  "set": null
+ },
+ {
+  "id": 278526,
+  "en": "Pauldrons of Zin-Azshari",
+  "ko": "진아즈샤리의 견갑",
+  "method": "stats",
+  "slot": 3,
+  "ilvl": 68,
+  "set": null
+ },
+ {
+  "id": 278259,
+  "en": "Phantom Commander Cloak",
+  "ko": "유령 사령관의 망토",
+  "method": "stats",
+  "slot": 4,
+  "ilvl": 68,
+  "set": null
+ },
+ {
+  "id": 278539,
+  "en": "Astral Veil",
+  "ko": "천공의 장막",
+  "method": "stats",
+  "slot": 4,
+  "ilvl": 68,
+  "set": null
+ },
+ {
+  "id": 278255,
+  "en": "Echoesworn Brigandine",
+  "ko": "메아리서약 사슬리벳 갑옷",
+  "method": "stats",
+  "slot": 5,
+  "ilvl": 68,
+  "set": null
+ },
+ {
+  "id": 278257,
+  "en": "Spiritbound Wristguards",
+  "ko": "영혼결속 손목보호구",
+  "method": "stats",
+  "slot": 6,
+  "ilvl": 68,
+  "set": null
+ },
+ {
+  "id": 278264,
+  "en": "Vaelorian's Clutches",
+  "ko": "바엘로리안의 손아귀",
+  "method": "stats",
+  "slot": 7,
+  "ilvl": 68,
+  "set": null
+ },
+ {
+  "id": 278256,
+  "en": "Belt of Endless Marches",
+  "ko": "끝없는 행군의 허리띠",
+  "method": "stats",
+  "slot": 8,
+  "ilvl": 68,
+  "set": null
+ },
+ {
+  "id": 279489,
+  "en": "Starcaller Cord",
+  "ko": "별소환사 장식끈",
+  "method": "stats",
+  "slot": 8,
+  "ilvl": 68,
+  "set": null
+ },
+ {
+  "id": 278268,
+  "en": "Girdle of Living Granite",
+  "ko": "살아 있는 화강암의 요대",
+  "method": "stats",
+  "slot": 8,
+  "ilvl": 68,
+  "set": null
+ },
+ {
+  "id": 278520,
+  "en": "Moonscribe Trousers",
+  "ko": "달빛 서기의 긴바지",
+  "method": "stats",
+  "slot": 9,
+  "ilvl": 68,
+  "set": null
+ },
+ {
+  "id": 278267,
+  "en": "Legguards of the Last Stand",
+  "ko": "최후의 저항 다리보호대",
+  "method": "stats",
+  "slot": 9,
+  "ilvl": 68,
+  "set": null
+ },
+ {
+  "id": 278266,
+  "en": "Legionstriders",
+  "ko": "군단 디딤장화",
+  "method": "stats",
+  "slot": 10,
+  "ilvl": 68,
+  "set": null
+ },
+ {
+  "id": 278254,
+  "en": "Footwraps of the Fallen Watch",
+  "ko": "전사한 경계자의 발등싸개",
+  "method": "stats",
+  "slot": 10,
+  "ilvl": 68,
+  "set": null
+ },
+ {
+  "id": 278269,
+  "en": "Basaltus' Seal",
+  "ko": "바살투스의 인장",
+  "method": "stats",
+  "slot": 11,
+  "ilvl": 68,
+  "set": null
+ },
+ {
+  "id": 278273,
+  "en": "Roostkeeper's Visage",
+  "ko": "횃대지기의 안면",
+  "method": "stats",
+  "slot": 1,
+  "ilvl": 70,
+  "set": null
+ },
+ {
+  "id": 278280,
+  "en": "Tempestwing Circlet",
+  "ko": "폭풍날개 머리장식",
+  "method": "stats",
+  "slot": 1,
+  "ilvl": 70,
+  "set": null
+ },
+ {
+  "id": 278546,
+  "en": "Shockseed Amulet",
+  "ko": "전격씨앗 아뮬렛",
+  "method": "stats",
+  "slot": 2,
+  "ilvl": 70,
+  "set": null
+ },
+ {
+  "id": 278298,
+  "en": "Skywarden Pendant",
+  "ko": "하늘감시관 펜던트",
+  "method": "stats",
+  "slot": 2,
+  "ilvl": 70,
+  "set": null
+ },
+ {
+  "id": 278297,
+  "en": "Thundercrest Pauldrons",
+  "ko": "천둥벼슬 견갑",
+  "method": "stats",
+  "slot": 3,
+  "ilvl": 70,
+  "set": null
+ },
+ {
+  "id": 278275,
+  "en": "Cuirass of the Broken Oath",
+  "ko": "깨어진 서약의 흉갑",
+  "method": "stats",
+  "slot": 5,
+  "ilvl": 70,
+  "set": null
+ },
+ {
+  "id": 278296,
+  "en": "Aerieguard Breastplate",
+  "ko": "둥지수호자 가슴보호갑",
+  "method": "stats",
+  "slot": 5,
+  "ilvl": 70,
+  "set": null
+ },
+ {
+  "id": 278537,
+  "en": "Great-Horn Gauntlets",
+  "ko": "거대뿔 건틀릿",
+  "method": "stats",
+  "slot": 7,
+  "ilvl": 70,
+  "set": null
+ },
+ {
+  "id": 278277,
+  "en": "Huntmaster's Gauntlets",
+  "ko": "사냥지배자의 건틀릿",
+  "method": "stats",
+  "slot": 7,
+  "ilvl": 70,
+  "set": null
+ },
+ {
+  "id": 278295,
+  "en": "Girdle of Soothing Winds",
+  "ko": "위안의 바람 요대",
+  "method": "stats",
+  "slot": 8,
+  "ilvl": 70,
+  "set": null
+ },
+ {
+  "id": 278272,
+  "en": "Belt of Restorative Gales",
+  "ko": "회복의 돌풍 허리띠",
+  "method": "stats",
+  "slot": 8,
+  "ilvl": 70,
+  "set": null
+ },
+ {
+  "id": 278294,
+  "en": "Dusksong Dungarees",
+  "ko": "황혼노래 작업복",
+  "method": "stats",
+  "slot": 9,
+  "ilvl": 70,
+  "set": null
+ },
+ {
+  "id": 278274,
+  "en": "Summitrider Footpads",
+  "ko": "정상기수 발보호구",
+  "method": "stats",
+  "slot": 10,
+  "ilvl": 70,
+  "set": null
+ },
+ {
+  "id": 278547,
+  "en": "Nighthunt Signet",
+  "ko": "밤의 사냥 인장",
+  "method": "stats",
+  "slot": 11,
+  "ilvl": 70,
+  "set": null
+ },
+ {
+  "id": 278417,
+  "en": "Helm of the Murkwatch",
+  "ko": "진창감시 투구",
+  "method": "boss",
+  "slot": 1,
+  "ilvl": 65,
+  "set": null
+ },
+ {
+  "id": 278425,
+  "en": "Patient Terror Pauldrons",
+  "ko": "인내하는 공포의 견갑",
+  "method": "boss",
+  "slot": 3,
+  "ilvl": 65,
+  "set": null
+ },
+ {
+  "id": 278422,
+  "en": "Gloomhide Chestguard",
+  "ko": "암울가죽 가슴보호대",
+  "method": "boss",
+  "slot": 5,
+  "ilvl": 65,
+  "set": null
+ },
+ {
+  "id": 278420,
+  "en": "Robe of Unseen Whispers",
+  "ko": "보이지 않는 속삭임의 로브",
+  "method": "boss",
+  "slot": 5,
+  "ilvl": 65,
+  "set": null
+ },
+ {
+  "id": 278510,
+  "en": "Thunderwake Handguards",
+  "ko": "천둥의 자취 손보호대",
+  "method": "boss",
+  "slot": 7,
+  "ilvl": 65,
+  "set": null
+ },
+ {
+  "id": 278413,
+  "en": "Mirewoven Mitts",
+  "ko": "수렁매듭 반장갑",
+  "method": "boss",
+  "slot": 7,
+  "ilvl": 65,
+  "set": null
+ },
+ {
+  "id": 278416,
+  "en": "Belt of Faded Steps",
+  "ko": "희미해진 발자취의 허리띠",
+  "method": "boss",
+  "slot": 8,
+  "ilvl": 65,
+  "set": null
+ },
+ {
+  "id": 278414,
+  "en": "Miststalker Leggings",
+  "ko": "안개추적자 다리보호구",
+  "method": "boss",
+  "slot": 9,
+  "ilvl": 65,
+  "set": null
+ },
+ {
+  "id": 278503,
+  "en": "Boots of Hidden Tracks",
+  "ko": "감춰진 자취의 장화",
+  "method": "boss",
+  "slot": 10,
+  "ilvl": 75,
+  "set": null
+ },
+ {
+  "id": 278432,
+  "en": "Helm of the Empty Vessel",
+  "ko": "빈 그릇의 투구",
+  "method": "boss",
+  "slot": 1,
+  "ilvl": 68,
+  "set": null
+ },
+ {
+  "id": 278442,
+  "en": "Sunken Spaulders",
+  "ko": "가라앉은 어깨덮개",
+  "method": "boss",
+  "slot": 3,
+  "ilvl": 68,
+  "set": null
+ },
+ {
+  "id": 278431,
+  "en": "Pauldrons of the Hollow God",
+  "ko": "텅 빈 신의 견갑",
+  "method": "boss",
+  "slot": 3,
+  "ilvl": 68,
+  "set": null
+ },
+ {
+  "id": 278435,
+  "en": "Bands of the Abyss",
+  "ko": "심연의 손목매듭",
+  "method": "boss",
+  "slot": 6,
+  "ilvl": 68,
+  "set": null
+ },
+ {
+  "id": 278434,
+  "en": "Specterskin Bracers",
+  "ko": "망령가죽 팔보호구",
+  "method": "boss",
+  "slot": 6,
+  "ilvl": 68,
+  "set": null
+ },
+ {
+  "id": 278545,
+  "en": "Dawnbloom Bracers",
+  "ko": "새벽꽃 팔보호구",
+  "method": "boss",
+  "slot": 6,
+  "ilvl": 68,
+  "set": null
+ },
+ {
+  "id": 278430,
+  "en": "Rothide Handguards",
+  "ko": "썩은가죽 손보호대",
+  "method": "boss",
+  "slot": 7,
+  "ilvl": 68,
+  "set": null
+ },
+ {
+  "id": 278438,
+  "en": "Soulwake Gauntlets",
+  "ko": "영혼의 자취 건틀릿",
+  "method": "boss",
+  "slot": 7,
+  "ilvl": 68,
+  "set": null
+ },
+ {
+  "id": 278428,
+  "en": "Cincture of Possession",
+  "ko": "빙의의 덧띠",
+  "method": "boss",
+  "slot": 8,
+  "ilvl": 68,
+  "set": null
+ },
+ {
+  "id": 279491,
+  "en": "Stagspeaker Sash",
+  "ko": "수사슴교감자의 장식띠",
+  "method": "boss",
+  "slot": 8,
+  "ilvl": 68,
+  "set": null
+ },
+ {
+  "id": 278436,
+  "en": "Leggings of Borrowed Flesh",
+  "ko": "빌린 살점의 다리보호구",
+  "method": "boss",
+  "slot": 9,
+  "ilvl": 68,
+  "set": null
+ },
+ {
+  "id": 279492,
+  "en": "Boots of Gentle Rain",
+  "ko": "보슬비 장화",
+  "method": "boss",
+  "slot": 10,
+  "ilvl": 68,
+  "set": null
+ },
+ {
+  "id": 278439,
+  "en": "Monolith Sabatons",
+  "ko": "비석 발덮개",
+  "method": "boss",
+  "slot": 10,
+  "ilvl": 68,
+  "set": null
+ },
+ {
+  "id": 278433,
+  "en": "Loop of Lingering Echoes",
+  "ko": "맴도는 메아리의 실반지",
+  "method": "boss",
+  "slot": 11,
+  "ilvl": 68,
+  "set": null
+ },
+ {
+  "id": 278450,
+  "en": "Phantomspeaker Mask",
+  "ko": "망령교감자의 가면",
+  "method": "stats",
+  "slot": 1,
+  "ilvl": 70,
+  "set": null
+ },
+ {
+  "id": 278449,
+  "en": "Tunic of the Restless",
+  "ko": "잠들지 못하는 자의 튜닉",
+  "method": "stats",
+  "slot": 5,
+  "ilvl": 70,
+  "set": null
+ },
+ {
+  "id": 278445,
+  "en": "Vambraces of Bound Spirit",
+  "ko": "결속된 영혼의 완갑",
+  "method": "stats",
+  "slot": 6,
+  "ilvl": 70,
+  "set": null
+ },
+ {
+  "id": 278474,
+  "en": "Legplates of Mourning",
+  "ko": "애도의 다리갑옷",
+  "method": "stats",
+  "slot": 9,
+  "ilvl": 70,
+  "set": null
+ },
+ {
+  "id": 278318,
+  "en": "Headdress of Enduring Faith",
+  "ko": "굳건한 신념의 머리장식",
+  "method": "stats",
+  "slot": 1,
+  "ilvl": 68,
+  "set": null
+ },
+ {
+  "id": 278315,
+  "en": "Helm of the Unbreakable",
+  "ko": "불굴의 투구",
+  "method": "stats",
+  "slot": 1,
+  "ilvl": 68,
+  "set": null
+ },
+ {
+  "id": 278312,
+  "en": "Frozen Shoulderpads",
+  "ko": "얼어붙은 어깨덧대",
+  "method": "stats",
+  "slot": 3,
+  "ilvl": 68,
+  "set": null
+ },
+ {
+  "id": 278317,
+  "en": "Shroud of Vitality",
+  "ko": "활력의 외투",
+  "method": "stats",
+  "slot": 4,
+  "ilvl": 68,
+  "set": null
+ },
+ {
+  "id": 278544,
+  "en": "Wildfang Chainmail",
+  "ko": "야생송곳니 쇠사슬갑옷",
+  "method": "stats",
+  "slot": 5,
+  "ilvl": 68,
+  "set": null
+ },
+ {
+  "id": 278541,
+  "en": "Vest of Unshackled Beasts",
+  "ko": "속박 풀린 야수들의 조끼",
+  "method": "stats",
+  "slot": 5,
+  "ilvl": 68,
+  "set": null
+ },
+ {
+  "id": 278321,
+  "en": "Snowdrift Bindings",
+  "ko": "눈더미 손목띠",
+  "method": "stats",
+  "slot": 6,
+  "ilvl": 68,
+  "set": null
+ },
+ {
+  "id": 278322,
+  "en": "Bearclaw Bracers",
+  "ko": "곰발톱 팔보호구",
+  "method": "stats",
+  "slot": 6,
+  "ilvl": 68,
+  "set": null
+ },
+ {
+  "id": 278320,
+  "en": "Waistband of Ala'ro",
+  "ko": "알라로의 허리보호띠",
+  "method": "stats",
+  "slot": 8,
+  "ilvl": 68,
+  "set": null
+ },
+ {
+  "id": 278319,
+  "en": "Leggings of the White Summit",
+  "ko": "하얀 정상의 다리보호구",
+  "method": "stats",
+  "slot": 9,
+  "ilvl": 68,
+  "set": null
+ },
+ {
+  "id": 278480,
+  "en": "Foreststalker Treads",
+  "ko": "숲추적자 발보호대",
+  "method": "stats",
+  "slot": 10,
+  "ilvl": 68,
+  "set": null
+ },
+ {
+  "id": 278524,
+  "en": "Moon Guard Warhelm",
+  "ko": "달빛 수호자 전쟁투구",
+  "method": "stats",
+  "slot": 1,
+  "ilvl": 65,
+  "set": null
+ },
+ {
+  "id": 278302,
+  "en": "Crown of the Crescent Hunt",
+  "ko": "초승달 사냥의 왕관",
+  "method": "stats",
+  "slot": 1,
+  "ilvl": 65,
+  "set": null
+ },
+ {
+  "id": 279487,
+  "en": "Shoulders of the First Priestess",
+  "ko": "초대 여사제의 어깨보호구",
+  "method": "stats",
+  "slot": 3,
+  "ilvl": 65,
+  "set": null
+ },
+ {
+  "id": 278307,
+  "en": "Starshaper Vestments",
+  "ko": "별을 빚는 자의 예복",
+  "method": "stats",
+  "slot": 5,
+  "ilvl": 65,
+  "set": null
+ },
+ {
+  "id": 278300,
+  "en": "Astral Bindings",
+  "ko": "천공의 손목띠",
+  "method": "stats",
+  "slot": 6,
+  "ilvl": 65,
+  "set": null
+ },
+ {
+  "id": 278309,
+  "en": "Starfall Leggings",
+  "ko": "별똥별 다리보호구",
+  "method": "stats",
+  "slot": 9,
+  "ilvl": 65,
+  "set": null
+ },
+ {
+  "id": 278306,
+  "en": "Moonstep Slippers",
+  "ko": "달걸음 끌신",
+  "method": "stats",
+  "slot": 10,
+  "ilvl": 65,
+  "set": null
+ },
+ {
+  "id": 278311,
+  "en": "Ring of Last Light",
+  "ko": "마지막 빛의 반지",
+  "method": "stats",
+  "slot": 11,
+  "ilvl": 65,
+  "set": null
+ },
+ {
+  "id": 278410,
+  "en": "Spaulders of the King's Hunt",
+  "ko": "왕의 사냥 어깨덮개",
+  "method": "boss",
+  "slot": 3,
+  "ilvl": 70,
+  "set": null
+ },
+ {
+  "id": 278412,
+  "en": "Cloak of the Unerring",
+  "ko": "백발백중의 망토",
+  "method": "boss",
+  "slot": 4,
+  "ilvl": 70,
+  "set": null
+ },
+ {
+  "id": 278390,
+  "en": "Godhunter Grips",
+  "ko": "신 사냥꾼의 손장갑",
+  "method": "boss",
+  "slot": 7,
+  "ilvl": 70,
+  "set": null
+ },
+ {
+  "id": 279488,
+  "en": "Nightsaber Leggings",
+  "ko": "흑호 다리보호구",
+  "method": "stats",
+  "slot": 9,
+  "ilvl": 70,
+  "set": null
+ },
+ {
+  "id": 278443,
+  "en": "Leggings of Ancient Council",
+  "ko": "고대 의회의 다리보호구",
+  "method": "stats",
+  "slot": 9,
+  "ilvl": 70,
+  "set": null
+ },
+ {
+  "id": 278456,
+  "en": "Rootbinder's Boots",
+  "ko": "뿌리결속자의 장화",
+  "method": "stats",
+  "slot": 10,
+  "ilvl": 70,
+  "set": null
+ },
+ {
+  "id": 278409,
+  "en": "Ashleaf Treads",
+  "ko": "잿빛잎 발보호대",
+  "method": "stats",
+  "slot": 10,
+  "ilvl": 70,
+  "set": null
+ },
+ {
+  "id": 278394,
+  "en": "Drake Root Pauldrons",
+  "ko": "비룡뿌리 견갑",
+  "method": "boss",
+  "slot": 3,
+  "ilvl": 72,
+  "set": null
+ },
+ {
+  "id": 278429,
+  "en": "Dreambound Husk",
+  "ko": "꿈결속 껍질",
+  "method": "boss",
+  "slot": 5,
+  "ilvl": 72,
+  "set": null
+ },
+ {
+  "id": 278473,
+  "en": "Sky-Shorn Bracers",
+  "ko": "갈라진 하늘의 팔보호구",
+  "method": "boss",
+  "slot": 6,
+  "ilvl": 72,
+  "set": null
+ },
+ {
+  "id": 278464,
+  "en": "Gloves of Bitter Service",
+  "ko": "고된 복무의 장갑",
+  "method": "boss",
+  "slot": 7,
+  "ilvl": 72,
+  "set": null
+ },
+ {
+  "id": 278405,
+  "en": "Despair's End",
+  "ko": "절망의 끝",
+  "method": "boss",
+  "slot": 13,
+  "ilvl": 70,
+  "set": null
+ },
+ {
+  "id": 279517,
+  "en": "Frost Giant Belt",
+  "ko": "서리 거인의 허리띠",
+  "method": "stats",
+  "slot": 8,
+  "ilvl": 65,
+  "set": null
+ },
+ {
+  "id": 278615,
+  "en": "Crown of the Hollow Queen",
+  "ko": "공허한 여왕의 왕관",
+  "method": "boss",
+  "slot": 1,
+  "ilvl": 65,
+  "set": null
+ },
+ {
+  "id": 278607,
+  "en": "Auroral Epaulets",
+  "ko": "서광의 견장",
+  "method": "boss",
+  "slot": 3,
+  "ilvl": 65,
+  "set": null
+ },
+ {
+  "id": 18204,
+  "en": "Eskhandar's Pelt",
+  "ko": "에스칸다르의 모피",
+  "method": "boss",
+  "slot": 4,
+  "ilvl": 65,
+  "set": 261
+ },
+ {
+  "id": 278657,
+  "en": "Deepwell Armguards",
+  "ko": "깊은우물 손목보호대",
+  "method": "boss",
+  "slot": 6,
+  "ilvl": 65,
+  "set": null
+ },
+ {
+  "id": 278616,
+  "en": "Winterhide Cinch",
+  "ko": "겨울가죽 허리끈",
+  "method": "boss",
+  "slot": 8,
+  "ilvl": 65,
+  "set": null
+ },
+ {
+  "id": 278936,
+  "en": "Mask of the Dreadmother",
+  "ko": "공포어미의 복면",
+  "method": "boss",
+  "slot": 1,
+  "ilvl": 68,
+  "set": null
+ },
+ {
+  "id": 278660,
+  "en": "Twin Fang Mantle",
+  "ko": "쌍송곳니 어깨덧옷",
+  "method": "boss",
+  "slot": 3,
+  "ilvl": 68,
+  "set": null
+ },
+ {
+  "id": 278942,
+  "en": "Gravesilk Mantle",
+  "ko": "무덤비단 어깨덧옷",
+  "method": "boss",
+  "slot": 3,
+  "ilvl": 68,
+  "set": null
+ },
+ {
+  "id": 278935,
+  "en": "Scarletfang Vest",
+  "ko": "진홍빛 송곳니 조끼",
+  "method": "boss",
+  "slot": 5,
+  "ilvl": 68,
+  "set": null
+ },
+ {
+  "id": 278938,
+  "en": "Venomclasp Gauntlets",
+  "ko": "맹독죔쇠 건틀릿",
+  "method": "boss",
+  "slot": 7,
+  "ilvl": 68,
+  "set": null
+ },
+ {
+  "id": 278659,
+  "en": "Webwoven Sash",
+  "ko": "그물엮음 장식띠",
+  "method": "boss",
+  "slot": 8,
+  "ilvl": 68,
+  "set": null
+ },
+ {
+  "id": 278934,
+  "en": "Dreadspun Legwraps",
+  "ko": "공포로 자아낸 다리싸개",
+  "method": "boss",
+  "slot": 9,
+  "ilvl": 68,
+  "set": null
+ },
+ {
+  "id": 278939,
+  "en": "The Hanging Thread",
+  "ko": "매달린 실",
+  "method": "boss",
+  "slot": 12,
+  "ilvl": 68,
+  "set": null
+ },
+ {
+  "id": 278959,
+  "en": "Skyhowl Spaulder",
+  "ko": "하늘울음 어깨덮개",
+  "method": "boss",
+  "slot": 3,
+  "ilvl": 65,
+  "set": null
+ },
+ {
+  "id": 278962,
+  "en": "Omenfur Pelt",
+  "ko": "불길털 모피",
+  "method": "boss",
+  "slot": 4,
+  "ilvl": 65,
+  "set": null
+ },
+ {
+  "id": 279497,
+  "en": "Warbelt of the Wildlord",
+  "ko": "야생군주의 전쟁허리띠",
+  "method": "boss",
+  "slot": 8,
+  "ilvl": 75,
+  "set": null
+ },
+ {
+  "id": 278929,
+  "en": "Moonmist Mask",
+  "ko": "달안개 복면",
+  "method": "boss",
+  "slot": 1,
+  "ilvl": 68,
+  "set": null
+ },
+ {
+  "id": 278933,
+  "en": "Riptide Pendant",
+  "ko": "성난 해일 펜던트",
+  "method": "boss",
+  "slot": 2,
+  "ilvl": 68,
+  "set": null
+ },
+ {
+  "id": 278931,
+  "en": "Breastplate of the Drowned Moon",
+  "ko": "물에 잠긴 달의 가슴보호갑",
+  "method": "boss",
+  "slot": 5,
+  "ilvl": 68,
+  "set": null
+ },
+ {
+  "id": 278928,
+  "en": "Manaflow Bracers",
+  "ko": "마나흐름 팔보호구",
+  "method": "boss",
+  "slot": 6,
+  "ilvl": 68,
+  "set": null
+ },
+ {
+  "id": 279495,
+  "en": "Leggings of Overwhelming Power",
+  "ko": "압도적인 힘의 다리보호구",
+  "method": "boss",
+  "slot": 9,
+  "ilvl": 75,
+  "set": null
+ },
+ {
+  "id": 278932,
+  "en": "Undertow Legplates",
+  "ko": "역류의 다리갑옷",
+  "method": "boss",
+  "slot": 9,
+  "ilvl": 68,
+  "set": null
+ },
+ {
+  "id": 278930,
+  "en": "Stillwater Striders",
+  "ko": "고요한 수면의 성큼장화",
+  "method": "boss",
+  "slot": 10,
+  "ilvl": 68,
+  "set": null
+ },
+ {
+  "id": 278662,
+  "en": "Garb of Endless Gleam",
+  "ko": "끝없는 광채의 의복",
+  "method": "boss",
+  "slot": 5,
+  "ilvl": 65,
+  "set": null
+ },
+ {
+  "id": 279494,
+  "en": "Vambraces of Echoing Stone",
+  "ko": "메아리치는 돌의 완갑",
+  "method": "boss",
+  "slot": 6,
+  "ilvl": 75,
+  "set": null
+ },
+ {
+  "id": 278918,
+  "en": "Gemcutter's Grips",
+  "ko": "보석세공인의 손장갑",
+  "method": "boss",
+  "slot": 7,
+  "ilvl": 65,
+  "set": null
+ },
+ {
+  "id": 278663,
+  "en": "Cabochon-Stitched Leggings",
+  "ko": "둥근 보석을 박은 다리보호구",
+  "method": "boss",
+  "slot": 9,
+  "ilvl": 65,
+  "set": null
+ },
+ {
+  "id": 278920,
+  "en": "Talusguard Legplates",
+  "ko": "산비탈 경계 다리갑옷",
+  "method": "boss",
+  "slot": 9,
+  "ilvl": 65,
+  "set": null
+ },
+ {
+  "id": 278919,
+  "en": "Pulsewalker Boots",
+  "ko": "파동방랑자 장화",
+  "method": "boss",
+  "slot": 10,
+  "ilvl": 65,
+  "set": null
+ },
+ {
+  "id": 278921,
+  "en": "Ring of Violet Diamonds",
+  "ko": "보랏빛 다이아몬드 반지",
+  "method": "boss",
+  "slot": 11,
+  "ilvl": 65,
+  "set": null
+ },
+ {
+  "id": 278658,
+  "en": "Crystalline Rampart",
+  "ko": "수정 방벽 방패",
+  "method": "boss",
+  "slot": 13,
+  "ilvl": 70,
+  "set": null
+ },
+ {
+  "id": 18205,
+  "en": "Eskhandar's Collar",
+  "ko": "에스칸다르의 목줄",
+  "method": "boss",
+  "slot": 2,
+  "ilvl": 68,
+  "set": 261
+ },
+ {
+  "id": 17078,
+  "en": "Sapphiron Drape",
+  "ko": "사피론 망토",
+  "method": "boss",
+  "slot": 4,
+  "ilvl": 68,
+  "set": null
+ },
+ {
+  "id": 18813,
+  "en": "Ring of Binding",
+  "ko": "결속의 반지",
+  "method": "boss",
+  "slot": 11,
+  "ilvl": 68,
+  "set": null
+ },
+ {
+  "id": 17064,
+  "en": "Shard of the Scale",
+  "ko": "비늘의 파편",
+  "method": "boss",
+  "slot": 12,
+  "ilvl": 68,
+  "set": 241
+ },
+ {
+  "id": 17067,
+  "en": "Ancient Cornerstone Grimoire",
+  "ko": "고대의 흑마법서",
+  "method": "boss",
+  "slot": 13,
+  "ilvl": 70,
+  "set": null
+ },
+ {
+  "id": 278202,
+  "en": "Dreampiercer",
+  "ko": "꿈관통창",
+  "method": "boss",
+  "slot": 13,
+  "ilvl": 70,
+  "set": null
+ },
+ {
+  "id": 278217,
+  "en": "Wyr'raendor, the Rotcleaver",
+  "ko": "위르라엔도르 - 부패의 분쇄기",
+  "method": "boss",
+  "slot": 13,
+  "ilvl": 70,
+  "set": null
+ },
+ {
+  "id": 280206,
+  "en": "Abysswalker Greathammer",
+  "ko": "심연방랑자 거대망치",
+  "method": "boss",
+  "slot": 13,
+  "ilvl": 70,
+  "set": null
+ },
+ {
+  "id": 278228,
+  "en": "Halberd of Regret",
+  "ko": "후회의 미늘창",
+  "method": "boss",
+  "slot": 13,
+  "ilvl": 70,
+  "set": null
+ },
+ {
+  "id": 278229,
+  "en": "Soulrip Staff",
+  "ko": "영혼 해체의 지팡이",
+  "method": "stats",
+  "slot": 13,
+  "ilvl": 70,
+  "set": null
+ },
+ {
+  "id": 278664,
+  "en": "Gallowsbough",
+  "ko": "교수대 가지",
+  "method": "boss",
+  "slot": 13,
+  "ilvl": 70,
+  "set": null
+ },
+ {
+  "id": 278669,
+  "en": "Blackmaw Chopper",
+  "ko": "검은아귀 절단도끼",
+  "method": "boss",
+  "slot": 13,
+  "ilvl": 70,
+  "set": null
+ },
+ {
+  "id": 278661,
+  "en": "Hexcalibur",
+  "ko": "헥스칼리버",
+  "method": "boss",
+  "slot": 13,
+  "ilvl": 70,
+  "set": null
+ },
+ {
+  "id": 278614,
+  "en": "Strataspike",
+  "ko": "지층쐐기",
+  "method": "boss",
+  "slot": 13,
+  "ilvl": 70,
+  "set": null
+ },
+ {
+  "id": 278209,
+  "en": "Bandalar's Grasp",
+  "ko": "반달라의 손아귀",
+  "method": "boss",
+  "slot": 13,
+  "ilvl": 70,
+  "set": null
+ },
+ {
+  "id": 18202,
+  "en": "Eskhandar's Left Claw",
+  "ko": "에스칸다르의 왼발톱",
+  "method": "boss",
+  "slot": 13,
+  "ilvl": 70,
+  "set": 261
+ },
+ {
+  "id": 278218,
+  "en": "Rumination",
+  "ko": "묵상",
+  "method": "stats",
+  "slot": 13,
+  "ilvl": 70,
+  "set": null
+ },
+ {
+  "id": 278220,
+  "en": "Stormwraith's Talon",
+  "ko": "폭풍망령의 갈퀴발톱",
+  "method": "stats",
+  "slot": 13,
+  "ilvl": 70,
+  "set": null
+ },
+ {
+  "id": 278227,
+  "en": "Dreadmire Hatchet",
+  "ko": "공포수렁 손도끼",
+  "method": "boss",
+  "slot": 13,
+  "ilvl": 70,
+  "set": null
+ },
+ {
+  "id": 278222,
+  "en": "Beastbreaker",
+  "ko": "야수파괴자",
+  "method": "stats",
+  "slot": 13,
+  "ilvl": 70,
+  "set": null
+ },
+ {
+  "id": 278221,
+  "en": "Eventide Blade",
+  "ko": "어스름 칼날",
+  "method": "stats",
+  "slot": 13,
+  "ilvl": 70,
+  "set": null
+ },
+ {
+  "id": 278447,
+  "en": "Sacred Glade Talwar",
+  "ko": "신성한 숲 탈와르",
+  "method": "stats",
+  "slot": 13,
+  "ilvl": 70,
+  "set": null
+ },
+ {
+  "id": 278454,
+  "en": "Astralthorn Dagger",
+  "ko": "천공가시 단검",
+  "method": "stats",
+  "slot": 13,
+  "ilvl": 70,
+  "set": null
+ },
+ {
+  "id": 278555,
+  "en": "Deepscar Knucklebreaker",
+  "ko": "깊은흉터 손마디분쇄기",
+  "method": "boss",
+  "slot": 13,
+  "ilvl": 70,
+  "set": null
+ },
+ {
+  "id": 278668,
+  "en": "The Tangleclaw",
+  "ko": "덩굴발톱",
+  "method": "boss",
+  "slot": 13,
+  "ilvl": 70,
+  "set": null
+ },
+ {
+  "id": 17068,
+  "en": "Deathbringer",
+  "ko": "죽음의 인도자",
+  "method": "boss",
+  "slot": 13,
+  "ilvl": 70,
+  "set": null
+ },
+ {
+  "id": 17075,
+  "en": "Vis'kag the Bloodletter",
+  "ko": "혈문도 비스카그",
+  "method": "boss",
+  "slot": 13,
+  "ilvl": 70,
+  "set": null
+ },
+ {
+  "id": 278260,
+  "en": "Wraithfang Knives",
+  "ko": "망령송곳니 단검",
+  "method": "stats",
+  "slot": 14,
+  "ilvl": 70,
+  "set": null
+ },
+ {
+  "id": 278219,
+  "en": "Featherstorm Longbow",
+  "ko": "깃털폭풍 장궁",
+  "method": "stats",
+  "slot": 14,
+  "ilvl": 70,
+  "set": null
+ },
+ {
+  "id": 278226,
+  "en": "Wand of Forgotten Wails",
+  "ko": "잊힌 통곡의 마법봉",
+  "method": "boss",
+  "slot": 14,
+  "ilvl": 70,
+  "set": null
+ },
+ {
+  "id": 278305,
+  "en": "Wand of Pale Light",
+  "ko": "창백한 빛의 마법봉",
+  "method": "stats",
+  "slot": 14,
+  "ilvl": 70,
+  "set": null
+ },
+ {
+  "id": 278666,
+  "en": "Crystalstring Hornbow",
+  "ko": "수정시위 뿔활",
+  "method": "boss",
+  "slot": 14,
+  "ilvl": 70,
+  "set": null
+ },
+ {
+  "id": 278667,
+  "en": "Sorrow's Reflection",
+  "ko": "슬픔의 반영",
+  "method": "boss",
+  "slot": 14,
+  "ilvl": 70,
+  "set": null
+ },
+ {
+  "id": 280877,
+  "en": "Grimstitch Mask",
+  "ko": "섬뜩하게 꿰맨 복면",
+  "method": "set",
+  "slot": 1,
+  "ilvl": 68,
+  "set": 2099
+ },
+ {
+  "id": 280876,
+  "en": "Grimstitch Spaulders",
+  "ko": "섬뜩하게 꿰맨 어깨덮개",
+  "method": "set",
+  "slot": 3,
+  "ilvl": 70,
+  "set": 2099
+ },
+ {
+  "id": 280879,
+  "en": "Grimstitch Chestpiece",
+  "ko": "섬뜩하게 꿰맨 가슴보호구",
+  "method": "set",
+  "slot": 5,
+  "ilvl": 72,
+  "set": 2099
+ },
+ {
+  "id": 280875,
+  "en": "Grimstitch Gloves",
+  "ko": "섬뜩하게 꿰맨 장갑",
+  "method": "set",
+  "slot": 7,
+  "ilvl": 70,
+  "set": 2099
+ },
+ {
+  "id": 280872,
+  "en": "Grimstitch Pants",
+  "ko": "섬뜩하게 꿰맨 바지",
+  "method": "set",
+  "slot": 9,
+  "ilvl": 72,
+  "set": 2099
+ },
+ {
+  "id": 280878,
+  "en": "Grimstitch Boots",
+  "ko": "섬뜩하게 꿰맨 장화",
+  "method": "set",
+  "slot": 10,
+  "ilvl": 70,
+  "set": 2099
+ },
+ {
+  "id": 280986,
+  "en": "Grovekeeper Headdress",
+  "ko": "숲지기 머리장식",
+  "method": "set",
+  "slot": 1,
+  "ilvl": 68,
+  "set": 2113
+ },
+ {
+  "id": 280987,
+  "en": "Grovekeeper Spaulders",
+  "ko": "숲지기 어깨덮개",
+  "method": "set",
+  "slot": 3,
+  "ilvl": 70,
+  "set": 2113
+ },
+ {
+  "id": 280988,
+  "en": "Grovekeeper Armor",
+  "ko": "숲지기 갑옷",
+  "method": "set",
+  "slot": 5,
+  "ilvl": 72,
+  "set": 2113
+ },
+ {
+  "id": 280991,
+  "en": "Grovekeeper Gauntlets",
+  "ko": "숲지기 건틀릿",
+  "method": "set",
+  "slot": 7,
+  "ilvl": 70,
+  "set": 2113
+ },
+ {
+  "id": 280989,
+  "en": "Grovekeeper Leggings",
+  "ko": "숲지기 다리보호구",
+  "method": "set",
+  "slot": 9,
+  "ilvl": 72,
+  "set": 2113
+ },
+ {
+  "id": 280990,
+  "en": "Grovekeeper Treads",
+  "ko": "숲지기 발보호대",
+  "method": "set",
+  "slot": 10,
+  "ilvl": 70,
+  "set": 2113
+ },
+ {
+  "id": 280992,
+  "en": "Grovekeeper Antlers",
+  "ko": "숲지기 뿔투구",
+  "method": "set",
+  "slot": 1,
+  "ilvl": 68,
+  "set": 2115
+ },
+ {
+  "id": 280993,
+  "en": "Grovekeeper Mantle",
+  "ko": "숲지기 어깨덧옷",
+  "method": "set",
+  "slot": 3,
+  "ilvl": 70,
+  "set": 2115
+ },
+ {
+  "id": 280994,
+  "en": "Grovekeeper Leathers",
+  "ko": "숲지기 가죽옷",
+  "method": "set",
+  "slot": 5,
+  "ilvl": 72,
+  "set": 2115
+ },
+ {
+  "id": 280997,
+  "en": "Grovekeeper Mitts",
+  "ko": "숲지기 반장갑",
+  "method": "set",
+  "slot": 7,
+  "ilvl": 70,
+  "set": 2115
+ },
+ {
+  "id": 280995,
+  "en": "Grovekeeper Kilt",
+  "ko": "숲지기 킬트",
+  "method": "set",
+  "slot": 9,
+  "ilvl": 72,
+  "set": 2115
+ },
+ {
+  "id": 280996,
+  "en": "Grovekeeper Sandals",
+  "ko": "숲지기 덧신",
+  "method": "set",
+  "slot": 10,
+  "ilvl": 70,
+  "set": 2115
+ },
+ {
+  "id": 280977,
+  "en": "Grovekeeper Cover",
+  "ko": "숲지기 머리덮개",
+  "method": "set",
+  "slot": 1,
+  "ilvl": 68,
+  "set": 2112
+ },
+ {
+  "id": 280976,
+  "en": "Grovekeeper Pauldrons",
+  "ko": "숲지기 견갑",
+  "method": "set",
+  "slot": 3,
+  "ilvl": 70,
+  "set": 2112
+ },
+ {
+  "id": 280974,
+  "en": "Grovekeeper Chestguard",
+  "ko": "숲지기 가슴보호대",
+  "method": "set",
+  "slot": 5,
+  "ilvl": 72,
+  "set": 2112
+ },
+ {
+  "id": 280965,
+  "en": "Grovekeeper Handguards",
+  "ko": "숲지기 손보호대",
+  "method": "set",
+  "slot": 7,
+  "ilvl": 70,
+  "set": 2112
+ },
+ {
+  "id": 280971,
+  "en": "Grovekeeper Legguards",
+  "ko": "숲지기 다리보호대",
+  "method": "set",
+  "slot": 9,
+  "ilvl": 72,
+  "set": 2112
+ },
+ {
+  "id": 280967,
+  "en": "Grovekeeper Boots",
+  "ko": "숲지기 장화",
+  "method": "set",
+  "slot": 10,
+  "ilvl": 70,
+  "set": 2112
+ },
+ {
+  "id": 280998,
+  "en": "Grovekeeper Cowl",
+  "ko": "숲지기 수도두건",
+  "method": "set",
+  "slot": 1,
+  "ilvl": 68,
+  "set": 2114
+ },
+ {
+  "id": 280999,
+  "en": "Grovekeeper Shoulderpads",
+  "ko": "숲지기 어깨덧대",
+  "method": "set",
+  "slot": 3,
+  "ilvl": 70,
+  "set": 2114
+ },
+ {
+  "id": 281000,
+  "en": "Grovekeeper Vest",
+  "ko": "숲지기 조끼",
+  "method": "set",
+  "slot": 5,
+  "ilvl": 72,
+  "set": 2114
+ },
+ {
+  "id": 281003,
+  "en": "Grovekeeper Grips",
+  "ko": "숲지기 손장갑",
+  "method": "set",
+  "slot": 7,
+  "ilvl": 70,
+  "set": 2114
+ },
+ {
+  "id": 281001,
+  "en": "Grovekeeper Trousers",
+  "ko": "숲지기 긴바지",
+  "method": "set",
+  "slot": 9,
+  "ilvl": 72,
+  "set": 2114
+ },
+ {
+  "id": 281002,
+  "en": "Grovekeeper Stompers",
+  "ko": "숲지기 디딤장화",
+  "method": "set",
+  "slot": 10,
+  "ilvl": 70,
+  "set": 2114
+ },
+ {
+  "id": 280455,
+  "en": "Manaflare Crown",
+  "ko": "마나섬광 왕관",
+  "method": "set",
+  "slot": 1,
+  "ilvl": 68,
+  "set": 2098
+ },
+ {
+  "id": 280454,
+  "en": "Manaflare Mantle",
+  "ko": "마나섬광 어깨덧옷",
+  "method": "set",
+  "slot": 3,
+  "ilvl": 70,
+  "set": 2098
+ },
+ {
+  "id": 280451,
+  "en": "Manaflare Gloves",
+  "ko": "마나섬광 장갑",
+  "method": "set",
+  "slot": 7,
+  "ilvl": 70,
+  "set": 2098
+ },
+ {
+  "id": 280453,
+  "en": "Manaflare Pants",
+  "ko": "마나섬광 바지",
+  "method": "set",
+  "slot": 9,
+  "ilvl": 72,
+  "set": 2098
+ },
+ {
+  "id": 280452,
+  "en": "Manaflare Boots",
+  "ko": "마나섬광 장화",
+  "method": "set",
+  "slot": 10,
+  "ilvl": 70,
+  "set": 2098
+ },
+ {
+  "id": 280898,
+  "en": "Wildstalker's Helm",
+  "ko": "야생추적자 투구",
+  "method": "set",
+  "slot": 1,
+  "ilvl": 68,
+  "set": 2101
+ },
+ {
+  "id": 280897,
+  "en": "Wildstalker's Spaulders",
+  "ko": "야생추적자 어깨덮개",
+  "method": "set",
+  "slot": 3,
+  "ilvl": 70,
+  "set": 2101
+ },
+ {
+  "id": 280896,
+  "en": "Wildstalker's Breastplate",
+  "ko": "야생추적자 가슴보호갑",
+  "method": "set",
+  "slot": 5,
+  "ilvl": 72,
+  "set": 2101
+ },
+ {
+  "id": 280893,
+  "en": "Wildstalker's Gauntlets",
+  "ko": "야생추적자 건틀릿",
+  "method": "set",
+  "slot": 7,
+  "ilvl": 70,
+  "set": 2101
+ },
+ {
+  "id": 280895,
+  "en": "Wildstalker's Legguards",
+  "ko": "야생추적자 다리보호대",
+  "method": "set",
+  "slot": 9,
+  "ilvl": 72,
+  "set": 2101
+ },
+ {
+  "id": 280894,
+  "en": "Wildstalker's Greaves",
+  "ko": "야생추적자 경갑",
+  "method": "set",
+  "slot": 10,
+  "ilvl": 70,
+  "set": 2101
+ },
+ {
+  "id": 280918,
+  "en": "Halo of Conviction",
+  "ko": "신념의 후광",
+  "method": "set",
+  "slot": 1,
+  "ilvl": 68,
+  "set": 2104
+ },
+ {
+  "id": 280917,
+  "en": "Pauldrons of Conviction",
+  "ko": "신념의 견갑",
+  "method": "set",
+  "slot": 3,
+  "ilvl": 70,
+  "set": 2104
+ },
+ {
+  "id": 280913,
+  "en": "Handguards of Conviction",
+  "ko": "신념의 손보호대",
+  "method": "set",
+  "slot": 7,
+  "ilvl": 70,
+  "set": 2104
+ },
+ {
+  "id": 280915,
+  "en": "Leggings of Conviction",
+  "ko": "신념의 다리보호구",
+  "method": "set",
+  "slot": 9,
+  "ilvl": 72,
+  "set": 2104
+ },
+ {
+  "id": 280914,
+  "en": "Boots of Conviction",
+  "ko": "신념의 장화",
+  "method": "set",
+  "slot": 10,
+  "ilvl": 70,
+  "set": 2104
+ },
+ {
+  "id": 280924,
+  "en": "Crown of Conviction",
+  "ko": "신념의 왕관",
+  "method": "set",
+  "slot": 1,
+  "ilvl": 68,
+  "set": 2105
+ },
+ {
+  "id": 280923,
+  "en": "Mantle of Conviction",
+  "ko": "신념의 어깨덧옷",
+  "method": "set",
+  "slot": 3,
+  "ilvl": 70,
+  "set": 2105
+ },
+ {
+  "id": 280920,
+  "en": "Gloves of Conviction",
+  "ko": "신념의 장갑",
+  "method": "set",
+  "slot": 7,
+  "ilvl": 70,
+  "set": 2105
+ },
+ {
+  "id": 280922,
+  "en": "Pants of Conviction",
+  "ko": "신념의 바지",
+  "method": "set",
+  "slot": 9,
+  "ilvl": 72,
+  "set": 2105
+ },
+ {
+  "id": 280921,
+  "en": "Treads of Conviction",
+  "ko": "신념의 발보호대",
+  "method": "set",
+  "slot": 10,
+  "ilvl": 70,
+  "set": 2105
+ },
+ {
+  "id": 280936,
+  "en": "Justice Headpiece",
+  "ko": "정의의 머리장식",
+  "method": "set",
+  "slot": 1,
+  "ilvl": 68,
+  "set": 2107
+ },
+ {
+  "id": 280935,
+  "en": "Justice Epaulets",
+  "ko": "정의의 견장",
+  "method": "set",
+  "slot": 3,
+  "ilvl": 70,
+  "set": 2107
+ },
+ {
+  "id": 280934,
+  "en": "Justice Tunic",
+  "ko": "정의의 튜닉",
+  "method": "set",
+  "slot": 5,
+  "ilvl": 72,
+  "set": 2107
+ },
+ {
+  "id": 280931,
+  "en": "Justice Gloves",
+  "ko": "정의의 장갑",
+  "method": "set",
+  "slot": 7,
+  "ilvl": 70,
+  "set": 2107
+ },
+ {
+  "id": 280933,
+  "en": "Justice Legplates",
+  "ko": "정의의 다리갑옷",
+  "method": "set",
+  "slot": 9,
+  "ilvl": 72,
+  "set": 2107
+ },
+ {
+  "id": 280932,
+  "en": "Justice Treads",
+  "ko": "정의의 발보호대",
+  "method": "set",
+  "slot": 10,
+  "ilvl": 70,
+  "set": 2107
+ },
+ {
+  "id": 280930,
+  "en": "Justice Crown",
+  "ko": "정의의 왕관",
+  "method": "set",
+  "slot": 1,
+  "ilvl": 68,
+  "set": 2106
+ },
+ {
+  "id": 280929,
+  "en": "Justice Spaulders",
+  "ko": "정의의 어깨덮개",
+  "method": "set",
+  "slot": 3,
+  "ilvl": 70,
+  "set": 2106
+ },
+ {
+  "id": 280928,
+  "en": "Justice Breastplate",
+  "ko": "정의의 가슴보호갑",
+  "method": "set",
+  "slot": 5,
+  "ilvl": 72,
+  "set": 2106
+ },
+ {
+  "id": 280925,
+  "en": "Justice Gauntlets",
+  "ko": "정의의 건틀릿",
+  "method": "set",
+  "slot": 7,
+  "ilvl": 70,
+  "set": 2106
+ },
+ {
+  "id": 280927,
+  "en": "Justice Leggings",
+  "ko": "정의의 다리보호구",
+  "method": "set",
+  "slot": 9,
+  "ilvl": 72,
+  "set": 2106
+ },
+ {
+  "id": 280926,
+  "en": "Justice Greaves",
+  "ko": "정의의 경갑",
+  "method": "set",
+  "slot": 10,
+  "ilvl": 70,
+  "set": 2106
+ },
+ {
+  "id": 280937,
+  "en": "Justice Greathelm",
+  "ko": "정의의 철갑투구",
+  "method": "set",
+  "slot": 1,
+  "ilvl": 68,
+  "set": 2108
+ },
+ {
+  "id": 280942,
+  "en": "Justice Pauldrons",
+  "ko": "정의의 견갑",
+  "method": "set",
+  "slot": 3,
+  "ilvl": 70,
+  "set": 2108
+ },
+ {
+  "id": 280941,
+  "en": "Justice Chestguard",
+  "ko": "정의의 가슴보호대",
+  "method": "set",
+  "slot": 5,
+  "ilvl": 72,
+  "set": 2108
+ },
+ {
+  "id": 280938,
+  "en": "Justice Handguards",
+  "ko": "정의의 손보호대",
+  "method": "set",
+  "slot": 7,
+  "ilvl": 70,
+  "set": 2108
+ },
+ {
+  "id": 280940,
+  "en": "Justice Legguards",
+  "ko": "정의의 다리보호대",
+  "method": "set",
+  "slot": 9,
+  "ilvl": 72,
+  "set": 2108
+ },
+ {
+  "id": 280939,
+  "en": "Justice Sabatons",
+  "ko": "정의의 발덮개",
+  "method": "set",
+  "slot": 10,
+  "ilvl": 70,
+  "set": 2108
+ },
+ {
+  "id": 280904,
+  "en": "Helm of Glory",
+  "ko": "영광의 투구",
+  "method": "set",
+  "slot": 1,
+  "ilvl": 68,
+  "set": 2102
+ },
+ {
+  "id": 280903,
+  "en": "Shoulders of Glory",
+  "ko": "영광의 어깨보호구",
+  "method": "set",
+  "slot": 3,
+  "ilvl": 70,
+  "set": 2102
+ },
+ {
+  "id": 280902,
+  "en": "Breastplate of Glory",
+  "ko": "영광의 가슴보호갑",
+  "method": "set",
+  "slot": 5,
+  "ilvl": 72,
+  "set": 2102
+ },
+ {
+  "id": 280899,
+  "en": "Gauntlets of Glory",
+  "ko": "영광의 건틀릿",
+  "method": "set",
+  "slot": 7,
+  "ilvl": 70,
+  "set": 2102
+ },
+ {
+  "id": 280901,
+  "en": "Legplates of Glory",
+  "ko": "영광의 다리갑옷",
+  "method": "set",
+  "slot": 9,
+  "ilvl": 72,
+  "set": 2102
+ },
+ {
+  "id": 280900,
+  "en": "Greaves of Glory",
+  "ko": "영광의 경갑",
+  "method": "set",
+  "slot": 10,
+  "ilvl": 70,
+  "set": 2102
+ },
+ {
+  "id": 280910,
+  "en": "Greathelm of Glory",
+  "ko": "영광의 철갑투구",
+  "method": "set",
+  "slot": 1,
+  "ilvl": 68,
+  "set": 2103
+ },
+ {
+  "id": 280909,
+  "en": "Pauldrons of Glory",
+  "ko": "영광의 견갑",
+  "method": "set",
+  "slot": 3,
+  "ilvl": 70,
+  "set": 2103
+ },
+ {
+  "id": 280908,
+  "en": "Chestguard of Glory",
+  "ko": "영광의 가슴보호대",
+  "method": "set",
+  "slot": 5,
+  "ilvl": 72,
+  "set": 2103
+ },
+ {
+  "id": 280905,
+  "en": "Handguards of Glory",
+  "ko": "영광의 손보호대",
+  "method": "set",
+  "slot": 7,
+  "ilvl": 70,
+  "set": 2103
+ },
+ {
+  "id": 280907,
+  "en": "Legguards of Glory",
+  "ko": "영광의 다리보호대",
+  "method": "set",
+  "slot": 9,
+  "ilvl": 72,
+  "set": 2103
+ },
+ {
+  "id": 280906,
+  "en": "Sabatons of Glory",
+  "ko": "영광의 발덮개",
+  "method": "set",
+  "slot": 10,
+  "ilvl": 70,
+  "set": 2103
+ },
+ {
+  "id": 280951,
+  "en": "Spiritcaller Helmet",
+  "ko": "영혼소환사의 보호모",
+  "method": "set",
+  "slot": 1,
+  "ilvl": 68,
+  "set": 2109
+ },
+ {
+  "id": 280944,
+  "en": "Spiritcaller Epaulets",
+  "ko": "영혼소환사의 견장",
+  "method": "set",
+  "slot": 3,
+  "ilvl": 70,
+  "set": 2109
+ },
+ {
+  "id": 280950,
+  "en": "Spiritcaller Breastplate",
+  "ko": "영혼소환사의 가슴보호갑",
+  "method": "set",
+  "slot": 5,
+  "ilvl": 72,
+  "set": 2109
+ },
+ {
+  "id": 280949,
+  "en": "Spiritcaller Gauntlets",
+  "ko": "영혼소환사의 건틀릿",
+  "method": "set",
+  "slot": 7,
+  "ilvl": 70,
+  "set": 2109
+ },
+ {
+  "id": 280947,
+  "en": "Spiritcaller Pants",
+  "ko": "영혼소환사의 바지",
+  "method": "set",
+  "slot": 9,
+  "ilvl": 72,
+  "set": 2109
+ },
+ {
+  "id": 280945,
+  "en": "Spiritcaller Greaves",
+  "ko": "영혼소환사의 경갑",
+  "method": "set",
+  "slot": 10,
+  "ilvl": 70,
+  "set": 2109
+ },
+ {
+  "id": 280957,
+  "en": "Spiritcaller Crown",
+  "ko": "영혼소환사의 왕관",
+  "method": "set",
+  "slot": 1,
+  "ilvl": 68,
+  "set": 2110
+ },
+ {
+  "id": 280956,
+  "en": "Spiritcaller Spaulders",
+  "ko": "영혼소환사의 어깨덮개",
+  "method": "set",
+  "slot": 3,
+  "ilvl": 70,
+  "set": 2110
+ },
+ {
+  "id": 280955,
+  "en": "Spiritcaller Armor",
+  "ko": "영혼소환사의 갑옷",
+  "method": "set",
+  "slot": 5,
+  "ilvl": 72,
+  "set": 2110
+ },
+ {
+  "id": 280952,
+  "en": "Spiritcaller Grips",
+  "ko": "영혼소환사의 손장갑",
+  "method": "set",
+  "slot": 7,
+  "ilvl": 70,
+  "set": 2110
+ },
+ {
+  "id": 280954,
+  "en": "Spiritcaller Leggings",
+  "ko": "영혼소환사의 다리보호구",
+  "method": "set",
+  "slot": 9,
+  "ilvl": 72,
+  "set": 2110
+ },
+ {
+  "id": 280953,
+  "en": "Spiritcaller Treads",
+  "ko": "영혼소환사의 발보호대",
+  "method": "set",
+  "slot": 10,
+  "ilvl": 70,
+  "set": 2110
+ },
+ {
+  "id": 280963,
+  "en": "Spiritcaller Headdress",
+  "ko": "영혼소환사의 머리장식",
+  "method": "set",
+  "slot": 1,
+  "ilvl": 68,
+  "set": 2111
+ },
+ {
+  "id": 280962,
+  "en": "Spiritcaller Mantle",
+  "ko": "영혼소환사의 어깨덧옷",
+  "method": "set",
+  "slot": 3,
+  "ilvl": 70,
+  "set": 2111
+ },
+ {
+  "id": 280961,
+  "en": "Spiritcaller Embrace",
+  "ko": "영혼소환사의 포옹",
+  "method": "set",
+  "slot": 5,
+  "ilvl": 72,
+  "set": 2111
+ },
+ {
+  "id": 280958,
+  "en": "Spiritcaller Gloves",
+  "ko": "영혼소환사의 장갑",
+  "method": "set",
+  "slot": 7,
+  "ilvl": 70,
+  "set": 2111
+ },
+ {
+  "id": 280960,
+  "en": "Spiritcaller Kilt",
+  "ko": "영혼소환사의 킬트",
+  "method": "set",
+  "slot": 9,
+  "ilvl": 72,
+  "set": 2111
+ },
+ {
+  "id": 280959,
+  "en": "Spiritcaller Boots",
+  "ko": "영혼소환사의 장화",
+  "method": "set",
+  "slot": 10,
+  "ilvl": 70,
+  "set": 2111
+ },
+ {
+  "id": 280887,
+  "en": "Demonheart Skullcap",
+  "ko": "악마심장 해골모자",
+  "method": "set",
+  "slot": 1,
+  "ilvl": 68,
+  "set": 2100
+ },
+ {
+  "id": 280882,
+  "en": "Demonheart Spaulders",
+  "ko": "악마심장 어깨갑옷",
+  "method": "set",
+  "slot": 3,
+  "ilvl": 70,
+  "set": 2100
+ },
+ {
+  "id": 280888,
+  "en": "Demonheart Gloves",
+  "ko": "악마심장 장갑",
+  "method": "set",
+  "slot": 7,
+  "ilvl": 70,
+  "set": 2100
+ },
+ {
+  "id": 280886,
+  "en": "Demonheart Leggings",
+  "ko": "악마심장 다리보호구",
+  "method": "set",
+  "slot": 9,
+  "ilvl": 72,
+  "set": 2100
+ },
+ {
+  "id": 280889,
+  "en": "Demonheart Boots",
+  "ko": "악마심장 장화",
+  "method": "set",
+  "slot": 10,
+  "ilvl": 70,
+  "set": 2100
+ },
+ {
+  "id": 278278,
+  "en": "Libram of the Wild Sky",
+  "ko": "야생 하늘의 성서",
+  "method": "name+slot+level",
+  "slot": 14,
+  "ilvl": 70,
+  "set": null
+ },
+ {
+  "id": 278440,
+  "en": "Totem of The Undergrove",
+  "ko": "아랫숲의 토템",
+  "method": "name+slot+level",
+  "slot": 14,
+  "ilvl": 68,
+  "set": null
+ },
+ {
+  "id": 278421,
+  "en": "Spaulders of Lost Paths",
+  "ko": "잃어버린 길의 어깨덮개",
+  "method": "name+slot+level",
+  "slot": 3,
+  "ilvl": 65,
+  "set": null
+ },
+ {
+  "id": 278504,
+  "en": "Gharalis' Nightmare",
+  "ko": "가랄리스의 악몽",
+  "method": "name+slot+level",
+  "slot": 2,
+  "ilvl": 75,
+  "set": null
+ },
+ {
+  "id": 278475,
+  "en": "Gorget of Remorse",
+  "ko": "회한의 목가리개",
+  "method": "name+slot+level",
+  "slot": 2,
+  "ilvl": 72,
+  "set": null
+ },
+ {
+  "id": 278927,
+  "en": "Purified Loop",
+  "ko": "정화된 실반지",
+  "method": "name+slot+level",
+  "slot": 11,
+  "ilvl": 68,
+  "set": null
+ },
+ {
+  "id": 278960,
+  "en": "Crown of the Blackmaw",
+  "ko": "검은아귀의 왕관",
+  "method": "name+slot+level",
+  "slot": 1,
+  "ilvl": 65,
+  "set": null
+ },
+ {
+  "id": 278961,
+  "en": "Earthshaker Sabatons",
+  "ko": "대지진의 발덮개",
+  "method": "name+slot+level",
+  "slot": 10,
+  "ilvl": 65,
+  "set": null
+ },
+ {
+  "id": 18203,
+  "en": "Eskhandar's Right Claw",
+  "ko": "에스칸다르의 오른발톱",
+  "method": "name+slot+level",
+  "slot": 13,
+  "ilvl": 70,
+  "set": 261
+ },
+ {
+  "id": 291869,
+  "en": "Wild God's Blessing",
+  "ko": "야생 신의 축복",
+  "method": "name+slot+level",
+  "slot": 12,
+  "ilvl": 72,
+  "set": null
+ }
+]

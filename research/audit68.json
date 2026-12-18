@@ -1,0 +1,2360 @@
+{
+ "zones": [
+  16597,
+  16871,
+  2159
+ ],
+ "raid": [
+  [
+   17064,
+   "Shard of the Scale",
+   "비늘의 파편"
+  ],
+  [
+   17067,
+   "Ancient Cornerstone Grimoire",
+   "고대의 흑마법서"
+  ],
+  [
+   17068,
+   "Deathbringer",
+   "죽음의 인도자"
+  ],
+  [
+   17075,
+   "Vis'kag the Bloodletter",
+   "혈문도 비스카그"
+  ],
+  [
+   17078,
+   "Sapphiron Drape",
+   "사피론 망토"
+  ],
+  [
+   18202,
+   "Eskhandar's Left Claw",
+   "에스칸다르의 왼발톱"
+  ],
+  [
+   18203,
+   "Eskhandar's Right Claw",
+   "에스칸다르의 오른발톱"
+  ],
+  [
+   18204,
+   "Eskhandar's Pelt",
+   "에스칸다르의 모피"
+  ],
+  [
+   18205,
+   "Eskhandar's Collar",
+   "에스칸다르의 목줄"
+  ],
+  [
+   18813,
+   "Ring of Binding",
+   "결속의 반지"
+  ],
+  [
+   278202,
+   "Dreampiercer",
+   "꿈관통창"
+  ],
+  [
+   278203,
+   "Moonwoven Leggings",
+   null
+  ],
+  [
+   278204,
+   "Wildkeeper's Cord",
+   "야생지기의 장식끈"
+  ],
+  [
+   278205,
+   "Longwatch Handguards",
+   null
+  ],
+  [
+   278206,
+   "Dreamcaller's Visage",
+   null
+  ],
+  [
+   278207,
+   "Ironoak Breastplate",
+   "무쇠참나무 가슴보호갑"
+  ],
+  [
+   278208,
+   "Seed of Eternity",
+   null
+  ],
+  [
+   278209,
+   "Bandalar's Grasp",
+   "반달라의 손아귀"
+  ],
+  [
+   278210,
+   "Moonwake Bands",
+   "달의 자취 손목매듭"
+  ],
+  [
+   278211,
+   "Grovewalker Treads",
+   "숲방랑자 발보호대"
+  ],
+  [
+   278212,
+   "Mantle of the Greatstag",
+   "큰사슴의 어깨덧옷"
+  ],
+  [
+   278213,
+   "Stormroot Bindings",
+   "폭풍뿌리 손목띠"
+  ],
+  [
+   278214,
+   "Rootbreaker Boots",
+   "뿌리파괴자 장화"
+  ],
+  [
+   278215,
+   "Drape of the Black Thorn",
+   "검은 가시의 외투"
+  ],
+  [
+   278216,
+   "Bulwark of Lost Seasons",
+   "잃어버린 계절의 보루"
+  ],
+  [
+   278217,
+   "Wyr'raendor, the Rotcleaver",
+   "위르라엔도르 - 부패의 분쇄기"
+  ],
+  [
+   278218,
+   "Rumination",
+   "묵상"
+  ],
+  [
+   278219,
+   "Featherstorm Longbow",
+   "깃털폭풍 장궁"
+  ],
+  [
+   278220,
+   "Stormwraith's Talon",
+   "폭풍망령의 갈퀴발톱"
+  ],
+  [
+   278221,
+   "Eventide Blade",
+   "어스름 칼날"
+  ],
+  [
+   278222,
+   "Beastbreaker",
+   "야수파괴자"
+  ],
+  [
+   278226,
+   "Wand of Forgotten Wails",
+   "잊힌 통곡의 마법봉"
+  ],
+  [
+   278227,
+   "Dreadmire Hatchet",
+   "공포수렁 손도끼"
+  ],
+  [
+   278228,
+   "Halberd of Regret",
+   "후회의 미늘창"
+  ],
+  [
+   278229,
+   "Soulrip Staff",
+   "영혼 해체의 지팡이"
+  ],
+  [
+   278236,
+   "Robe of Withered Boughs",
+   "시든 가지의 로브"
+  ],
+  [
+   278237,
+   "Mask of Festering Madness",
+   "곪아가는 광기의 복면"
+  ],
+  [
+   278238,
+   "Thornrot Treads",
+   "부패가시 발보호대"
+  ],
+  [
+   278239,
+   "Grips of Fading Life",
+   null
+  ],
+  [
+   278240,
+   "Rootbound Girdle",
+   null
+  ],
+  [
+   278247,
+   "Hood of Twisted Renewal",
+   "뒤틀린 재생의 두건"
+  ],
+  [
+   278248,
+   "Leggings of Forgotten Duty",
+   "잊힌 책무의 다리보호구"
+  ],
+  [
+   278250,
+   "Sporebloom Bracers",
+   "포자꽃 팔보호구"
+  ],
+  [
+   278251,
+   "Blightbark Hauberk",
+   "역병껍질 갑옷"
+  ],
+  [
+   278253,
+   "Fallen Grove Sabatons",
+   "몰락한 숲의 발덮개"
+  ],
+  [
+   278254,
+   "Footwraps of the Fallen Watch",
+   "전사한 경계자의 발등싸개"
+  ],
+  [
+   278255,
+   "Echoesworn Brigandine",
+   "메아리서약 사슬리벳 갑옷"
+  ],
+  [
+   278256,
+   "Belt of Endless Marches",
+   "끝없는 행군의 허리띠"
+  ],
+  [
+   278257,
+   "Spiritbound Wristguards",
+   "영혼결속 손목보호구"
+  ],
+  [
+   278258,
+   "Greathelm of the Colossus",
+   "거신의 철갑투구"
+  ],
+  [
+   278259,
+   "Phantom Commander Cloak",
+   "유령 사령관의 망토"
+  ],
+  [
+   278260,
+   "Wraithfang Knives",
+   "망령송곳니 단검"
+  ],
+  [
+   278263,
+   "Spritewing Mantle",
+   "요마날개 어깨덧옷"
+  ],
+  [
+   278264,
+   "Vaelorian's Clutches",
+   "바엘로리안의 손아귀"
+  ],
+  [
+   278266,
+   "Legionstriders",
+   "군단 디딤장화"
+  ],
+  [
+   278267,
+   "Legguards of the Last Stand",
+   "최후의 저항 다리보호대"
+  ],
+  [
+   278268,
+   "Girdle of Living Granite",
+   "살아 있는 화강암의 요대"
+  ],
+  [
+   278269,
+   "Basaltus' Seal",
+   "바살투스의 인장"
+  ],
+  [
+   278270,
+   "Decayer's Drape",
+   "부패자의 외투"
+  ],
+  [
+   278271,
+   "Seed of Unreason",
+   "부조리의 씨앗"
+  ],
+  [
+   278272,
+   "Belt of Restorative Gales",
+   "회복의 돌풍 허리띠"
+  ],
+  [
+   278273,
+   "Roostkeeper's Visage",
+   "횃대지기의 안면"
+  ],
+  [
+   278274,
+   "Summitrider Footpads",
+   "정상기수 발보호구"
+  ],
+  [
+   278275,
+   "Cuirass of the Broken Oath",
+   "깨어진 서약의 흉갑"
+  ],
+  [
+   278277,
+   "Huntmaster's Gauntlets",
+   "사냥지배자의 건틀릿"
+  ],
+  [
+   278278,
+   "Libram of the Wild Sky",
+   "야생 하늘의 성서"
+  ],
+  [
+   278280,
+   "Tempestwing Circlet",
+   "폭풍날개 머리장식"
+  ],
+  [
+   278294,
+   "Dusksong Dungarees",
+   "황혼노래 작업복"
+  ],
+  [
+   278295,
+   "Girdle of Soothing Winds",
+   "위안의 바람 요대"
+  ],
+  [
+   278296,
+   "Aerieguard Breastplate",
+   "둥지수호자 가슴보호갑"
+  ],
+  [
+   278297,
+   "Thundercrest Pauldrons",
+   "천둥벼슬 견갑"
+  ],
+  [
+   278298,
+   "Skywarden Pendant",
+   "하늘감시관 펜던트"
+  ],
+  [
+   278299,
+   "Robe of Veiled Stars",
+   null
+  ],
+  [
+   278300,
+   "Astral Bindings",
+   "천공의 손목띠"
+  ],
+  [
+   278301,
+   "Phasewalkers",
+   null
+  ],
+  [
+   278302,
+   "Crown of the Crescent Hunt",
+   "초승달 사냥의 왕관"
+  ],
+  [
+   278303,
+   "Shattering Star Girdle",
+   null
+  ],
+  [
+   278304,
+   "Prism of Duality",
+   null
+  ],
+  [
+   278305,
+   "Wand of Pale Light",
+   "창백한 빛의 마법봉"
+  ],
+  [
+   278306,
+   "Moonstep Slippers",
+   "달걸음 끌신"
+  ],
+  [
+   278307,
+   "Starshaper Vestments",
+   "별을 빚는 자의 예복"
+  ],
+  [
+   278309,
+   "Starfall Leggings",
+   "별똥별 다리보호구"
+  ],
+  [
+   278310,
+   "Gauntlets of Lunar Resolve",
+   null
+  ],
+  [
+   278311,
+   "Ring of Last Light",
+   "마지막 빛의 반지"
+  ],
+  [
+   278312,
+   "Frozen Shoulderpads",
+   "얼어붙은 어깨덧대"
+  ],
+  [
+   278313,
+   "Cowl of Winter's Grace",
+   null
+  ],
+  [
+   278314,
+   "Chain of the Dark Elder",
+   null
+  ],
+  [
+   278315,
+   "Helm of the Unbreakable",
+   "불굴의 투구"
+  ],
+  [
+   278317,
+   "Shroud of Vitality",
+   "활력의 외투"
+  ],
+  [
+   278318,
+   "Headdress of Enduring Faith",
+   "굳건한 신념의 머리장식"
+  ],
+  [
+   278319,
+   "Leggings of the White Summit",
+   "하얀 정상의 다리보호구"
+  ],
+  [
+   278320,
+   "Waistband of Ala'ro",
+   "알라로의 허리보호띠"
+  ],
+  [
+   278321,
+   "Snowdrift Bindings",
+   "눈더미 손목띠"
+  ],
+  [
+   278322,
+   "Bearclaw Bracers",
+   "곰발톱 팔보호구"
+  ],
+  [
+   278389,
+   "Wildweave Pants",
+   null
+  ],
+  [
+   278390,
+   "Godhunter Grips",
+   "신 사냥꾼의 손장갑"
+  ],
+  [
+   278394,
+   "Drake Root Pauldrons",
+   "비룡뿌리 견갑"
+  ],
+  [
+   278405,
+   "Despair's End",
+   "절망의 끝"
+  ],
+  [
+   278407,
+   "Gloves of Flourishing Grace",
+   null
+  ],
+  [
+   278409,
+   "Ashleaf Treads",
+   "잿빛잎 발보호대"
+  ],
+  [
+   278410,
+   "Spaulders of the King's Hunt",
+   "왕의 사냥 어깨덮개"
+  ],
+  [
+   278412,
+   "Cloak of the Unerring",
+   "백발백중의 망토"
+  ],
+  [
+   278413,
+   "Mirewoven Mitts",
+   "수렁매듭 반장갑"
+  ],
+  [
+   278414,
+   "Miststalker Leggings",
+   "안개추적자 다리보호구"
+  ],
+  [
+   278416,
+   "Belt of Faded Steps",
+   "희미해진 발자취의 허리띠"
+  ],
+  [
+   278417,
+   "Helm of the Murkwatch",
+   "진창감시 투구"
+  ],
+  [
+   278418,
+   "Suffocating Gauntlets",
+   null
+  ],
+  [
+   278419,
+   "Old Gloomlurker Eye",
+   null
+  ],
+  [
+   278420,
+   "Robe of Unseen Whispers",
+   "보이지 않는 속삭임의 로브"
+  ],
+  [
+   278421,
+   "Spaulders of Lost Paths",
+   "잃어버린 길의 어깨덮개"
+  ],
+  [
+   278422,
+   "Gloomhide Chestguard",
+   "암울가죽 가슴보호대"
+  ],
+  [
+   278424,
+   "Girdle of the Drowned",
+   null
+  ],
+  [
+   278425,
+   "Patient Terror Pauldrons",
+   "인내하는 공포의 견갑"
+  ],
+  [
+   278426,
+   "Gloomrunner's Ring",
+   null
+  ],
+  [
+   278427,
+   "Worldspine Maul",
+   null
+  ],
+  [
+   278428,
+   "Cincture of Possession",
+   "빙의의 덧띠"
+  ],
+  [
+   278429,
+   "Dreambound Husk",
+   "꿈결속 껍질"
+  ],
+  [
+   278430,
+   "Rothide Handguards",
+   "썩은가죽 손보호대"
+  ],
+  [
+   278431,
+   "Pauldrons of the Hollow God",
+   "텅 빈 신의 견갑"
+  ],
+  [
+   278432,
+   "Helm of the Empty Vessel",
+   "빈 그릇의 투구"
+  ],
+  [
+   278433,
+   "Loop of Lingering Echoes",
+   "맴도는 메아리의 실반지"
+  ],
+  [
+   278434,
+   "Specterskin Bracers",
+   "망령가죽 팔보호구"
+  ],
+  [
+   278435,
+   "Bands of the Abyss",
+   "심연의 손목매듭"
+  ],
+  [
+   278436,
+   "Leggings of Borrowed Flesh",
+   "빌린 살점의 다리보호구"
+  ],
+  [
+   278438,
+   "Soulwake Gauntlets",
+   "영혼의 자취 건틀릿"
+  ],
+  [
+   278439,
+   "Monolith Sabatons",
+   "비석 발덮개"
+  ],
+  [
+   278440,
+   "Totem of The Undergrove",
+   "아랫숲의 토템"
+  ],
+  [
+   278442,
+   "Sunken Spaulders",
+   "가라앉은 어깨덮개"
+  ],
+  [
+   278443,
+   "Leggings of Ancient Council",
+   "고대 의회의 다리보호구"
+  ],
+  [
+   278445,
+   "Vambraces of Bound Spirit",
+   "결속된 영혼의 완갑"
+  ],
+  [
+   278447,
+   "Sacred Glade Talwar",
+   "신성한 숲 탈와르"
+  ],
+  [
+   278449,
+   "Tunic of the Restless",
+   "잠들지 못하는 자의 튜닉"
+  ],
+  [
+   278450,
+   "Phantomspeaker Mask",
+   "망령교감자의 가면"
+  ],
+  [
+   278453,
+   "Whisperchain Amulet",
+   null
+  ],
+  [
+   278454,
+   "Astralthorn Dagger",
+   "천공가시 단검"
+  ],
+  [
+   278456,
+   "Rootbinder's Boots",
+   "뿌리결속자의 장화"
+  ],
+  [
+   278457,
+   "Starsong Circlet",
+   null
+  ],
+  [
+   278464,
+   "Gloves of Bitter Service",
+   "고된 복무의 장갑"
+  ],
+  [
+   278473,
+   "Sky-Shorn Bracers",
+   "갈라진 하늘의 팔보호구"
+  ],
+  [
+   278474,
+   "Legplates of Mourning",
+   "애도의 다리갑옷"
+  ],
+  [
+   278475,
+   "Gorget of Remorse",
+   "회한의 목가리개"
+  ],
+  [
+   278480,
+   "Foreststalker Treads",
+   "숲추적자 발보호대"
+  ],
+  [
+   278481,
+   "Final Bloom Spaulders",
+   null
+  ],
+  [
+   278496,
+   "Starbreaker Gauntlets",
+   "별파괴자 건틀릿"
+  ],
+  [
+   278497,
+   "Cord of Ancient Burden",
+   "고대의 번뇌 장식끈"
+  ],
+  [
+   278501,
+   "Blackthorne Boots",
+   null
+  ],
+  [
+   278503,
+   "Boots of Hidden Tracks",
+   "감춰진 자취의 장화"
+  ],
+  [
+   278504,
+   "Gharalis' Nightmare",
+   "가랄리스의 악몽"
+  ],
+  [
+   278505,
+   "Shackles of Lost Sisters",
+   null
+  ],
+  [
+   278508,
+   "Last Seer's Handwraps",
+   null
+  ],
+  [
+   278509,
+   "Vest of the Lightless Sky",
+   "빛 없는 하늘의 조끼"
+  ],
+  [
+   278510,
+   "Thunderwake Handguards",
+   "천둥의 자취 손보호대"
+  ],
+  [
+   278511,
+   "Kaldorei Resistance Leggings",
+   "칼도레이 저항군 다리보호구"
+  ],
+  [
+   278513,
+   "Belt of Fallen Kingdoms",
+   null
+  ],
+  [
+   278514,
+   "Shroud of Bygone Thrones",
+   null
+  ],
+  [
+   278519,
+   "Votive Ring",
+   null
+  ],
+  [
+   278520,
+   "Moonscribe Trousers",
+   "달빛 서기의 긴바지"
+  ],
+  [
+   278524,
+   "Moon Guard Warhelm",
+   "달빛 수호자 전쟁투구"
+  ],
+  [
+   278526,
+   "Pauldrons of Zin-Azshari",
+   "진아즈샤리의 견갑"
+  ],
+  [
+   278537,
+   "Great-Horn Gauntlets",
+   "거대뿔 건틀릿"
+  ],
+  [
+   278538,
+   "Oath of Elune",
+   null
+  ],
+  [
+   278539,
+   "Astral Veil",
+   "천공의 장막"
+  ],
+  [
+   278541,
+   "Vest of Unshackled Beasts",
+   "속박 풀린 야수들의 조끼"
+  ],
+  [
+   278542,
+   "Dreamsap Wristguards",
+   null
+  ],
+  [
+   278544,
+   "Wildfang Chainmail",
+   "야생송곳니 쇠사슬갑옷"
+  ],
+  [
+   278545,
+   "Dawnbloom Bracers",
+   "새벽꽃 팔보호구"
+  ],
+  [
+   278546,
+   "Shockseed Amulet",
+   "전격씨앗 아뮬렛"
+  ],
+  [
+   278547,
+   "Nighthunt Signet",
+   "밤의 사냥 인장"
+  ],
+  [
+   278555,
+   "Deepscar Knucklebreaker",
+   "깊은흉터 손마디분쇄기"
+  ],
+  [
+   278607,
+   "Auroral Epaulets",
+   "서광의 견장"
+  ],
+  [
+   278611,
+   "Legguards of Bitter Cold",
+   null
+  ],
+  [
+   278614,
+   "Strataspike",
+   "지층쐐기"
+  ],
+  [
+   278615,
+   "Crown of the Hollow Queen",
+   "공허한 여왕의 왕관"
+  ],
+  [
+   278616,
+   "Winterhide Cinch",
+   "겨울가죽 허리끈"
+  ],
+  [
+   278656,
+   "Snowrunners",
+   null
+  ],
+  [
+   278657,
+   "Deepwell Armguards",
+   "깊은우물 손목보호대"
+  ],
+  [
+   278658,
+   "Crystalline Rampart",
+   "수정 방벽 방패"
+  ],
+  [
+   278659,
+   "Webwoven Sash",
+   "그물엮음 장식띠"
+  ],
+  [
+   278660,
+   "Twin Fang Mantle",
+   "쌍송곳니 어깨덧옷"
+  ],
+  [
+   278661,
+   "Hexcalibur",
+   "헥스칼리버"
+  ],
+  [
+   278662,
+   "Garb of Endless Gleam",
+   "끝없는 광채의 의복"
+  ],
+  [
+   278663,
+   "Cabochon-Stitched Leggings",
+   "둥근 보석을 박은 다리보호구"
+  ],
+  [
+   278664,
+   "Gallowsbough",
+   "교수대 가지"
+  ],
+  [
+   278666,
+   "Crystalstring Hornbow",
+   "수정시위 뿔활"
+  ],
+  [
+   278667,
+   "Sorrow's Reflection",
+   "슬픔의 반영"
+  ],
+  [
+   278668,
+   "The Tangleclaw",
+   "덩굴발톱"
+  ],
+  [
+   278669,
+   "Blackmaw Chopper",
+   "검은아귀 절단도끼"
+  ],
+  [
+   278914,
+   "Crystalheart Skullcap",
+   null
+  ],
+  [
+   278918,
+   "Gemcutter's Grips",
+   "보석세공인의 손장갑"
+  ],
+  [
+   278919,
+   "Pulsewalker Boots",
+   "파동방랑자 장화"
+  ],
+  [
+   278920,
+   "Talusguard Legplates",
+   "산비탈 경계 다리갑옷"
+  ],
+  [
+   278921,
+   "Ring of Violet Diamonds",
+   "보랏빛 다이아몬드 반지"
+  ],
+  [
+   278927,
+   "Purified Loop",
+   "정화된 실반지"
+  ],
+  [
+   278928,
+   "Manaflow Bracers",
+   "마나흐름 팔보호구"
+  ],
+  [
+   278929,
+   "Moonmist Mask",
+   "달안개 복면"
+  ],
+  [
+   278930,
+   "Stillwater Striders",
+   "고요한 수면의 성큼장화"
+  ],
+  [
+   278931,
+   "Breastplate of the Drowned Moon",
+   "물에 잠긴 달의 가슴보호갑"
+  ],
+  [
+   278932,
+   "Undertow Legplates",
+   "역류의 다리갑옷"
+  ],
+  [
+   278933,
+   "Riptide Pendant",
+   "성난 해일 펜던트"
+  ],
+  [
+   278934,
+   "Dreadspun Legwraps",
+   "공포로 자아낸 다리싸개"
+  ],
+  [
+   278935,
+   "Scarletfang Vest",
+   "진홍빛 송곳니 조끼"
+  ],
+  [
+   278936,
+   "Mask of the Dreadmother",
+   "공포어미의 복면"
+  ],
+  [
+   278938,
+   "Venomclasp Gauntlets",
+   "맹독죔쇠 건틀릿"
+  ],
+  [
+   278939,
+   "The Hanging Thread",
+   "매달린 실"
+  ],
+  [
+   278942,
+   "Gravesilk Mantle",
+   "무덤비단 어깨덧옷"
+  ],
+  [
+   278947,
+   "Hands of the Ancestors",
+   null
+  ],
+  [
+   278958,
+   "Greatbear Legguards",
+   null
+  ],
+  [
+   278959,
+   "Skyhowl Spaulder",
+   "하늘울음 어깨덮개"
+  ],
+  [
+   278960,
+   "Crown of the Blackmaw",
+   "검은아귀의 왕관"
+  ],
+  [
+   278961,
+   "Earthshaker Sabatons",
+   "대지진의 발덮개"
+  ],
+  [
+   278962,
+   "Omenfur Pelt",
+   "불길털 모피"
+  ],
+  [
+   278963,
+   "Totem of Elders",
+   null
+  ],
+  [
+   278991,
+   "Ancient Verdict",
+   null
+  ],
+  [
+   278992,
+   "Barrow Bastion",
+   null
+  ],
+  [
+   279047,
+   "Black Court Bindings",
+   null
+  ],
+  [
+   279482,
+   "Mantle of Malignant Ascension",
+   null
+  ],
+  [
+   279484,
+   "Shawl of the Seventh Vision",
+   null
+  ],
+  [
+   279485,
+   "Gloves of Unbound Thought",
+   "속박 풀린 사념의 장갑"
+  ],
+  [
+   279486,
+   "Dynastic Breastplate",
+   "왕조의 가슴보호갑"
+  ],
+  [
+   279487,
+   "Shoulders of the First Priestess",
+   "초대 여사제의 어깨보호구"
+  ],
+  [
+   279488,
+   "Nightsaber Leggings",
+   "흑호 다리보호구"
+  ],
+  [
+   279489,
+   "Starcaller Cord",
+   "별소환사 장식끈"
+  ],
+  [
+   279491,
+   "Stagspeaker Sash",
+   "수사슴교감자의 장식띠"
+  ],
+  [
+   279492,
+   "Boots of Gentle Rain",
+   "보슬비 장화"
+  ],
+  [
+   279493,
+   "Chillhowl's Dominion",
+   null
+  ],
+  [
+   279494,
+   "Vambraces of Echoing Stone",
+   "메아리치는 돌의 완갑"
+  ],
+  [
+   279495,
+   "Leggings of Overwhelming Power",
+   "압도적인 힘의 다리보호구"
+  ],
+  [
+   279496,
+   "Broodweaver's Sabatons",
+   null
+  ],
+  [
+   279497,
+   "Warbelt of the Wildlord",
+   "야생군주의 전쟁허리띠"
+  ],
+  [
+   279511,
+   "Rootsilk Cuffs",
+   null
+  ],
+  [
+   279512,
+   "Ring of Feral Hunger",
+   null
+  ],
+  [
+   279513,
+   "Dream's Divide",
+   null
+  ],
+  [
+   279514,
+   "Springtide Sash",
+   null
+  ],
+  [
+   279515,
+   "Howling Peak Helm",
+   null
+  ],
+  [
+   279516,
+   "Overgrowth Leggings",
+   null
+  ],
+  [
+   279517,
+   "Frost Giant Belt",
+   "서리 거인의 허리띠"
+  ],
+  [
+   279518,
+   "Nordrassil's Ward",
+   null
+  ],
+  [
+   279519,
+   "Gift of Cenarius",
+   null
+  ],
+  [
+   280206,
+   "Abysswalker Greathammer",
+   "심연방랑자 거대망치"
+  ],
+  [
+   280207,
+   "Amalgamation Splitter",
+   null
+  ],
+  [
+   291869,
+   "Wild God's Blessing",
+   "야생 신의 축복"
+  ]
+ ],
+ "boss": [
+  [
+   10184,
+   "Onyxia"
+  ],
+  [
+   249787,
+   "Anara Chillwind"
+  ],
+  [
+   249790,
+   "Bandalar, Summit Guardian"
+  ],
+  [
+   250070,
+   "Old Gloomlurker"
+  ],
+  [
+   250074,
+   "Tracker Stillwind"
+  ],
+  [
+   250075,
+   "Gharalis the Abyssal"
+  ],
+  [
+   250076,
+   "Ancient of Decay"
+  ],
+  [
+   250077,
+   "Kathris"
+  ],
+  [
+   250078,
+   "Nythus the Dreambound"
+  ],
+  [
+   250079,
+   "Valdrus Blackthorne"
+  ],
+  [
+   250081,
+   "Vaelorian"
+  ],
+  [
+   253861,
+   "Elder Minderel"
+  ],
+  [
+   257638,
+   "Sylvestris Dusksong"
+  ],
+  [
+   259866,
+   "Well of Sorrow"
+  ],
+  [
+   259867,
+   "Chillhowl"
+  ],
+  [
+   259902,
+   "Khalith the Dreadspinner"
+  ],
+  [
+   259904,
+   "Elder Tangleclaw"
+  ],
+  [
+   259907,
+   "Amethrax"
+  ]
+ ],
+ "talentMissing": [
+  [
+   "10060",
+   "Power Infusion",
+   1
+  ],
+  [
+   "11180",
+   "Winter's Chill",
+   1
+  ],
+  [
+   "11180",
+   "Winter's Chill",
+   2
+  ],
+  [
+   "11180",
+   "Winter's Chill",
+   3
+  ],
+  [
+   "11180",
+   "Winter's Chill",
+   4
+  ],
+  [
+   "11180",
+   "Winter's Chill",
+   5
+  ],
+  [
+   "11252",
+   "Arcane Shielding",
+   1
+  ],
+  [
+   "11252",
+   "Arcane Shielding",
+   2
+  ],
+  [
+   "12292",
+   "Sweeping Strikes",
+   1
+  ],
+  [
+   "12294",
+   "Mortal Strike",
+   1
+  ],
+  [
+   "12312",
+   "Improved Shield Wall",
+   1
+  ],
+  [
+   "12312",
+   "Improved Shield Wall",
+   2
+  ],
+  [
+   "12317",
+   "Enrage",
+   1
+  ],
+  [
+   "12317",
+   "Enrage",
+   2
+  ],
+  [
+   "12317",
+   "Enrage",
+   3
+  ],
+  [
+   "12317",
+   "Enrage",
+   4
+  ],
+  [
+   "12317",
+   "Enrage",
+   5
+  ],
+  [
+   "12862",
+   "Improved Slam",
+   1
+  ],
+  [
+   "12862",
+   "Improved Slam",
+   2
+  ],
+  [
+   "13705",
+   "Precision",
+   1
+  ],
+  [
+   "13958",
+   "Master of Deception",
+   1
+  ],
+  [
+   "13958",
+   "Master of Deception",
+   2
+  ],
+  [
+   "13958",
+   "Master of Deception",
+   3
+  ],
+  [
+   "13960",
+   "Hack and Slash",
+   1
+  ],
+  [
+   "13960",
+   "Hack and Slash",
+   2
+  ],
+  [
+   "13960",
+   "Hack and Slash",
+   3
+  ],
+  [
+   "13960",
+   "Hack and Slash",
+   4
+  ],
+  [
+   "13960",
+   "Hack and Slash",
+   5
+  ],
+  [
+   "13976",
+   "Initiative",
+   1
+  ],
+  [
+   "13976",
+   "Initiative",
+   2
+  ],
+  [
+   "13976",
+   "Initiative",
+   3
+  ],
+  [
+   "13983",
+   "Setup",
+   1
+  ],
+  [
+   "13983",
+   "Setup",
+   2
+  ],
+  [
+   "13983",
+   "Setup",
+   3
+  ],
+  [
+   "14079",
+   "Improved Ambush",
+   2
+  ],
+  [
+   "14156",
+   "Ruthlessness",
+   1
+  ],
+  [
+   "14156",
+   "Ruthlessness",
+   2
+  ],
+  [
+   "14156",
+   "Ruthlessness",
+   3
+  ],
+  [
+   "14168",
+   "Improved Expose Armor",
+   1
+  ],
+  [
+   "14168",
+   "Improved Expose Armor",
+   2
+  ],
+  [
+   "14251",
+   "Riposte",
+   1
+  ],
+  [
+   "14278",
+   "Ghostly Strike",
+   1
+  ],
+  [
+   "14750",
+   "Improved Mana Burn",
+   1
+  ],
+  [
+   "14750",
+   "Improved Mana Burn",
+   2
+  ],
+  [
+   "16040",
+   "Reverberation",
+   1
+  ],
+  [
+   "16040",
+   "Reverberation",
+   2
+  ],
+  [
+   "16040",
+   "Reverberation",
+   3
+  ],
+  [
+   "16040",
+   "Reverberation",
+   4
+  ],
+  [
+   "16040",
+   "Reverberation",
+   5
+  ],
+  [
+   "16166",
+   "Lightning Mastery",
+   1
+  ],
+  [
+   "16178",
+   "Purification",
+   1
+  ],
+  [
+   "16178",
+   "Purification",
+   2
+  ],
+  [
+   "16178",
+   "Purification",
+   3
+  ],
+  [
+   "16178",
+   "Purification",
+   4
+  ],
+  [
+   "16178",
+   "Purification",
+   5
+  ],
+  [
+   "16182",
+   "Improved Healing Wave",
+   2
+  ],
+  [
+   "16182",
+   "Improved Healing Wave",
+   3
+  ],
+  [
+   "16182",
+   "Improved Healing Wave",
+   4
+  ],
+  [
+   "16182",
+   "Improved Healing Wave",
+   5
+  ],
+  [
+   "16262",
+   "Improved Ghost Wolf",
+   1
+  ],
+  [
+   "16262",
+   "Improved Ghost Wolf",
+   2
+  ],
+  [
+   "16511",
+   "Hemorrhage",
+   1
+  ],
+  [
+   "16578",
+   "Elemental Alacrity",
+   1
+  ],
+  [
+   "16578",
+   "Elemental Alacrity",
+   2
+  ],
+  [
+   "16578",
+   "Elemental Alacrity",
+   3
+  ],
+  [
+   "16757",
+   "Arctic Reach",
+   1
+  ],
+  [
+   "16757",
+   "Arctic Reach",
+   2
+  ],
+  [
+   "16929",
+   "Thick Hide",
+   1
+  ],
+  [
+   "16929",
+   "Thick Hide",
+   2
+  ],
+  [
+   "16929",
+   "Thick Hide",
+   3
+  ],
+  [
+   "16947",
+   "Feral Instinct",
+   1
+  ],
+  [
+   "16947",
+   "Feral Instinct",
+   2
+  ],
+  [
+   "16947",
+   "Feral Instinct",
+   3
+  ],
+  [
+   "17056",
+   "Furor",
+   1
+  ],
+  [
+   "17056",
+   "Furor",
+   2
+  ],
+  [
+   "17056",
+   "Furor",
+   3
+  ],
+  [
+   "17056",
+   "Furor",
+   4
+  ],
+  [
+   "17056",
+   "Furor",
+   5
+  ],
+  [
+   "18551",
+   "Mental Strength",
+   1
+  ],
+  [
+   "18551",
+   "Mental Strength",
+   2
+  ],
+  [
+   "18551",
+   "Mental Strength",
+   3
+  ],
+  [
+   "18551",
+   "Mental Strength",
+   4
+  ],
+  [
+   "18551",
+   "Mental Strength",
+   5
+  ],
+  [
+   "18788",
+   "Demonic Sacrifice",
+   1
+  ],
+  [
+   "20177",
+   "Reckoning",
+   1
+  ],
+  [
+   "20177",
+   "Reckoning",
+   2
+  ],
+  [
+   "20177",
+   "Reckoning",
+   3
+  ],
+  [
+   "20177",
+   "Reckoning",
+   4
+  ],
+  [
+   "20177",
+   "Reckoning",
+   5
+  ],
+  [
+   "20189",
+   "Precision",
+   1
+  ],
+  [
+   "20257",
+   "Divine Intellect",
+   1
+  ],
+  [
+   "20257",
+   "Divine Intellect",
+   2
+  ],
+  [
+   "20257",
+   "Divine Intellect",
+   3
+  ],
+  [
+   "20257",
+   "Divine Intellect",
+   4
+  ],
+  [
+   "20257",
+   "Divine Intellect",
+   5
+  ],
+  [
+   "20375",
+   "Seal of Command",
+   1
+  ],
+  [
+   "20925",
+   "Holy Shield",
+   1
+  ],
+  [
+   "30894",
+   "Heightened Senses",
+   1
+  ],
+  [
+   "30894",
+   "Heightened Senses",
+   2
+  ],
+  [
+   "399956",
+   "Mutilate",
+   1
+  ],
+  [
+   "400588",
+   "Missile Barrage",
+   1
+  ],
+  [
+   "400588",
+   "Missile Barrage",
+   2
+  ],
+  [
+   "400647",
+   "Fingers of Frost",
+   1
+  ],
+  [
+   "400647",
+   "Fingers of Frost",
+   2
+  ],
+  [
+   "408248",
+   "Eclipse",
+   1
+  ],
+  [
+   "408248",
+   "Eclipse",
+   2
+  ],
+  [
+   "408248",
+   "Eclipse",
+   3
+  ],
+  [
+   "426065",
+   "Infusion of Light",
+   1
+  ],
+  [
+   "426065",
+   "Infusion of Light",
+   2
+  ],
+  [
+   "1225228",
+   "Bane of Havoc",
+   1
+  ],
+  [
+   "1238122",
+   "Feral Charge",
+   1
+  ],
+  [
+   "1290261",
+   "Weaponmaster",
+   1
+  ],
+  [
+   "1290261",
+   "Weaponmaster",
+   2
+  ],
+  [
+   "1290261",
+   "Weaponmaster",
+   3
+  ],
+  [
+   "1290261",
+   "Weaponmaster",
+   4
+  ],
+  [
+   "1290261",
+   "Weaponmaster",
+   5
+  ],
+  [
+   "1293695",
+   "Demonic Brand",
+   1
+  ],
+  [
+   "1293695",
+   "Demonic Brand",
+   2
+  ],
+  [
+   "1293695",
+   "Demonic Brand",
+   3
+  ],
+  [
+   "1310222",
+   "Spearing Strike",
+   1
+  ],
+  [
+   "1310911",
+   "Light's Vigil",
+   1
+  ],
+  [
+   "1311084",
+   "Champion of the Light",
+   1
+  ],
+  [
+   "1311084",
+   "Champion of the Light",
+   2
+  ],
+  [
+   "1311084",
+   "Champion of the Light",
+   3
+  ],
+  [
+   "1311084",
+   "Champion of the Light",
+   4
+  ],
+  [
+   "1311084",
+   "Champion of the Light",
+   5
+  ],
+  [
+   "1316709",
+   "Death Mark",
+   1
+  ],
+  [
+   "1323967",
+   "Gore Drinker",
+   1
+  ],
+  [
+   "1323967",
+   "Gore Drinker",
+   2
+  ],
+  [
+   "1328370",
+   "Turn Evil",
+   1
+  ],
+  [
+   "1328370",
+   "Turn Evil",
+   2
+  ],
+  [
+   "1329284",
+   "Flash of Steel",
+   1
+  ],
+  [
+   "1329284",
+   "Flash of Steel",
+   2
+  ],
+  [
+   "1329284",
+   "Flash of Steel",
+   3
+  ],
+  [
+   "1329284",
+   "Flash of Steel",
+   4
+  ],
+  [
+   "1329284",
+   "Flash of Steel",
+   5
+  ]
+ ],
+ "talentRanks": 1292,
+ "consumables": [
+  [
+   23164,
+   "Bubbly Beverage"
+  ]
+ ],
+ "effects": {
+  "raid": {
+   "total": 60,
+   "missing": [
+    1305405,
+    1306158,
+    1306622,
+    1306687,
+    1306681,
+    1306786,
+    1307199,
+    1307208,
+    1306900,
+    1308023,
+    1308516,
+    1308511,
+    1308351,
+    1308352,
+    1308769,
+    1308770,
+    1308816,
+    1308020,
+    1307940
+   ]
+  },
+  "consumables": {
+   "total": 368,
+   "missing": [
+    1248384,
+    1249503,
+    1248387,
+    1248383,
+    1248378,
+    1248380,
+    1248379,
+    1248382,
+    1248389,
+    2823,
+    2824,
+    1248381,
+    1248386,
+    1248391,
+    2023,
+    1248392,
+    1249506,
+    1249501,
+    1248377,
+    1248390,
+    1249500,
+    1249513,
+    8679,
+    8686,
+    8688,
+    1249509,
+    11338,
+    11339,
+    11340,
+    11355,
+    11356,
+    1248388,
+    1248395,
+    1248394,
+    16666,
+    17291,
+    17626,
+    17627,
+    17628,
+    17629,
+    1249512,
+    1249522,
+    1249515,
+    1249516,
+    19199,
+    21955,
+    1248396,
+    1248401,
+    27869,
+    25351,
+    1249504,
+    1249507,
+    29006,
+    30088,
+    30089,
+    30090,
+    1249920,
+    1249921,
+    1249922,
+    1249923,
+    1249924,
+    1249925,
+    1249914,
+    1249915,
+    1249916,
+    1249917,
+    1249918,
+    1249919,
+    1248397,
+    1248400,
+    1248398,
+    1248399,
+    1248393,
+    1293740,
+    1293741,
+    1293742,
+    1293743,
+    1295688,
+    1249510,
+    1302306,
+    1302309,
+    1302310,
+    1319311
+   ]
+  }
+ },
+ "unresolved": [
+  [
+   278203,
+   "Moonwoven Leggings",
+   "ID에 대응하는 한국어 명칭 미확정"
+  ],
+  [
+   278205,
+   "Longwatch Handguards",
+   "ID에 대응하는 한국어 명칭 미확정"
+  ],
+  [
+   278206,
+   "Dreamcaller's Visage",
+   "ID에 대응하는 한국어 명칭 미확정"
+  ],
+  [
+   278208,
+   "Seed of Eternity",
+   "ID에 대응하는 한국어 명칭 미확정"
+  ],
+  [
+   278239,
+   "Grips of Fading Life",
+   "ID에 대응하는 한국어 명칭 미확정"
+  ],
+  [
+   278240,
+   "Rootbound Girdle",
+   "ID에 대응하는 한국어 명칭 미확정"
+  ],
+  [
+   278299,
+   "Robe of Veiled Stars",
+   "ID에 대응하는 한국어 명칭 미확정"
+  ],
+  [
+   278301,
+   "Phasewalkers",
+   "ID에 대응하는 한국어 명칭 미확정"
+  ],
+  [
+   278303,
+   "Shattering Star Girdle",
+   "ID에 대응하는 한국어 명칭 미확정"
+  ],
+  [
+   278304,
+   "Prism of Duality",
+   "ID에 대응하는 한국어 명칭 미확정"
+  ],
+  [
+   278310,
+   "Gauntlets of Lunar Resolve",
+   "ID에 대응하는 한국어 명칭 미확정"
+  ],
+  [
+   278313,
+   "Cowl of Winter's Grace",
+   "ID에 대응하는 한국어 명칭 미확정"
+  ],
+  [
+   278314,
+   "Chain of the Dark Elder",
+   "ID에 대응하는 한국어 명칭 미확정"
+  ],
+  [
+   278389,
+   "Wildweave Pants",
+   "ID에 대응하는 한국어 명칭 미확정"
+  ],
+  [
+   278407,
+   "Gloves of Flourishing Grace",
+   "ID에 대응하는 한국어 명칭 미확정"
+  ],
+  [
+   278418,
+   "Suffocating Gauntlets",
+   "ID에 대응하는 한국어 명칭 미확정"
+  ],
+  [
+   278419,
+   "Old Gloomlurker Eye",
+   "ID에 대응하는 한국어 명칭 미확정"
+  ],
+  [
+   278424,
+   "Girdle of the Drowned",
+   "ID에 대응하는 한국어 명칭 미확정"
+  ],
+  [
+   278426,
+   "Gloomrunner's Ring",
+   "ID에 대응하는 한국어 명칭 미확정"
+  ],
+  [
+   278427,
+   "Worldspine Maul",
+   "ID에 대응하는 한국어 명칭 미확정"
+  ],
+  [
+   278453,
+   "Whisperchain Amulet",
+   "ID에 대응하는 한국어 명칭 미확정"
+  ],
+  [
+   278457,
+   "Starsong Circlet",
+   "ID에 대응하는 한국어 명칭 미확정"
+  ],
+  [
+   278481,
+   "Final Bloom Spaulders",
+   "ID에 대응하는 한국어 명칭 미확정"
+  ],
+  [
+   278501,
+   "Blackthorne Boots",
+   "ID에 대응하는 한국어 명칭 미확정"
+  ],
+  [
+   278505,
+   "Shackles of Lost Sisters",
+   "ID에 대응하는 한국어 명칭 미확정"
+  ],
+  [
+   278508,
+   "Last Seer's Handwraps",
+   "ID에 대응하는 한국어 명칭 미확정"
+  ],
+  [
+   278513,
+   "Belt of Fallen Kingdoms",
+   "ID에 대응하는 한국어 명칭 미확정"
+  ],
+  [
+   278514,
+   "Shroud of Bygone Thrones",
+   "ID에 대응하는 한국어 명칭 미확정"
+  ],
+  [
+   278519,
+   "Votive Ring",
+   "ID에 대응하는 한국어 명칭 미확정"
+  ],
+  [
+   278538,
+   "Oath of Elune",
+   "ID에 대응하는 한국어 명칭 미확정"
+  ],
+  [
+   278542,
+   "Dreamsap Wristguards",
+   "ID에 대응하는 한국어 명칭 미확정"
+  ],
+  [
+   278611,
+   "Legguards of Bitter Cold",
+   "ID에 대응하는 한국어 명칭 미확정"
+  ],
+  [
+   278656,
+   "Snowrunners",
+   "ID에 대응하는 한국어 명칭 미확정"
+  ],
+  [
+   278914,
+   "Crystalheart Skullcap",
+   "ID에 대응하는 한국어 명칭 미확정"
+  ],
+  [
+   278947,
+   "Hands of the Ancestors",
+   "ID에 대응하는 한국어 명칭 미확정"
+  ],
+  [
+   278958,
+   "Greatbear Legguards",
+   "ID에 대응하는 한국어 명칭 미확정"
+  ],
+  [
+   278963,
+   "Totem of Elders",
+   "ID에 대응하는 한국어 명칭 미확정"
+  ],
+  [
+   278991,
+   "Ancient Verdict",
+   "ID에 대응하는 한국어 명칭 미확정"
+  ],
+  [
+   278992,
+   "Barrow Bastion",
+   "ID에 대응하는 한국어 명칭 미확정"
+  ],
+  [
+   279047,
+   "Black Court Bindings",
+   "ID에 대응하는 한국어 명칭 미확정"
+  ],
+  [
+   279482,
+   "Mantle of Malignant Ascension",
+   "ID에 대응하는 한국어 명칭 미확정"
+  ],
+  [
+   279484,
+   "Shawl of the Seventh Vision",
+   "ID에 대응하는 한국어 명칭 미확정"
+  ],
+  [
+   279493,
+   "Chillhowl's Dominion",
+   "ID에 대응하는 한국어 명칭 미확정"
+  ],
+  [
+   279496,
+   "Broodweaver's Sabatons",
+   "ID에 대응하는 한국어 명칭 미확정"
+  ],
+  [
+   279511,
+   "Rootsilk Cuffs",
+   "ID에 대응하는 한국어 명칭 미확정"
+  ],
+  [
+   279512,
+   "Ring of Feral Hunger",
+   "ID에 대응하는 한국어 명칭 미확정"
+  ],
+  [
+   279513,
+   "Dream's Divide",
+   "ID에 대응하는 한국어 명칭 미확정"
+  ],
+  [
+   279514,
+   "Springtide Sash",
+   "ID에 대응하는 한국어 명칭 미확정"
+  ],
+  [
+   279515,
+   "Howling Peak Helm",
+   "ID에 대응하는 한국어 명칭 미확정"
+  ],
+  [
+   279516,
+   "Overgrowth Leggings",
+   "ID에 대응하는 한국어 명칭 미확정"
+  ],
+  [
+   279518,
+   "Nordrassil's Ward",
+   "ID에 대응하는 한국어 명칭 미확정"
+  ],
+  [
+   279519,
+   "Gift of Cenarius",
+   "ID에 대응하는 한국어 명칭 미확정"
+  ],
+  [
+   280207,
+   "Amalgamation Splitter",
+   "ID에 대응하는 한국어 명칭 미확정"
+  ]
+ ],
+ "tier": 104,
+ "unlinkedSource": 82
+}

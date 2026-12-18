@@ -41,7 +41,11 @@ jobs:
           node --check wowsims-forever-ko.user.js
           node wowsims-ko/build.mjs --check
           node wowsims-ko/tests.origins.mjs
+          node wowsims-ko/tests.public.mjs
           node --test wowsims-ko/tests.release.mjs
+      - name: Verify public coffee settings before release
+        if: steps.scope.outputs.publish == 'true'
+        run: node wowsims-ko/check-coffee-endpoint.mjs
       - name: Check version and build update metadata
         if: steps.scope.outputs.publish == 'true'
         id: release

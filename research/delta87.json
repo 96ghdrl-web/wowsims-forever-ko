@@ -1,0 +1,52 @@
+{
+  "current": "v1.0.87",
+  "previous": "v1.0.86",
+  "sha256": {
+    "db86.json": "c9f6af91b2ff25e07abe723a07c60b84afd0d171667efd7ee36f71572f03063f",
+    "db87.json": "cb7c73b44bfb85a6cabafb8a05ceeeba548a39ef3edf99545f22520fb7d4ae1a",
+    "tooltips86.json": "41002bd87eae022da413db3f3f3509c7366c6e8ca5ae9a703ff29d95aad89105",
+    "tooltips87.json": "734605d7dbca7b67f158a1c8ffc8210e5831e306bffea7656f9f6c9588ec42a4"
+  },
+  "items": {
+    "total": 7894,
+    "added": [
+      [
+        278917,
+        "Drape of the Black March"
+      ],
+      [
+        278922,
+        "Legion Commander Mantle"
+      ],
+      [
+        278926,
+        "Fallen World Girdle"
+      ],
+      [
+        278973,
+        "Warhide Vest"
+      ],
+      [
+        278990,
+        "Left Tusk of Umbrinoth"
+      ]
+    ],
+    "removed": [],
+    "changed": []
+  },
+  "otherCollections": [],
+  "tooltipDelta": {
+    "spells": [
+      "1309320"
+    ],
+    "items": [
+      "278917",
+      "278922",
+      "278926",
+      "278973",
+      "278990"
+    ],
+    "sets": [],
+    "enchants": []
+  }
+}

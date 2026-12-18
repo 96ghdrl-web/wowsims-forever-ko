@@ -1,0 +1,3024 @@
+{
+  "upstream": "v1.0.86",
+  "delta": {
+    "items": {
+      "total": 7889,
+      "added": [
+        [
+          276786,
+          "Quel'Shalla, the Perfect Darkness"
+        ],
+        [
+          278915,
+          "Pauldrons of Shattered Summits"
+        ],
+        [
+          280573,
+          "Right Tusk of Umbrinoth"
+        ]
+      ],
+      "changed": 2
+    },
+    "randomSuffixes": {
+      "total": 269,
+      "added": [],
+      "changed": 0
+    },
+    "enchants": {
+      "total": 248,
+      "added": [],
+      "changed": 33
+    },
+    "zones": {
+      "total": 138,
+      "added": [],
+      "changed": 0
+    },
+    "npcs": {
+      "total": 979,
+      "added": [],
+      "changed": 0
+    },
+    "factions": {
+      "total": 15,
+      "added": [],
+      "changed": 0
+    },
+    "itemEffectRandPropPoints": {
+      "total": 241,
+      "added": [],
+      "changed": 240
+    },
+    "itemIcons": {
+      "total": 436,
+      "added": [],
+      "changed": 0
+    },
+    "spellIcons": {
+      "total": 2545,
+      "added": [],
+      "changed": 0
+    },
+    "encounters": {
+      "total": 5,
+      "added": [],
+      "changed": 4
+    },
+    "consumables": {
+      "total": 436,
+      "added": [],
+      "changed": 0
+    },
+    "spellEffects": {
+      "total": 72,
+      "added": [],
+      "changed": 0
+    },
+    "setBonusProcRates": {
+      "total": 38,
+      "added": [],
+      "changed": 37
+    }
+  },
+  "changedTooltips": {
+    "spells": [
+      "1308764",
+      "1309318",
+      "1309321",
+      "1309322",
+      "1309323"
+    ],
+    "items": [
+      "276786",
+      "278915",
+      "280573"
+    ],
+    "sets": [],
+    "enchants": []
+  },
+  "coverage": {
+    "inventory": {
+      "total": 7889,
+      "direct": 7318
+    },
+    "quality": {
+      "1": {
+        "total": 2,
+        "direct": 2
+      },
+      "2": {
+        "total": 2462,
+        "direct": 2356
+      },
+      "3": {
+        "total": 3618,
+        "direct": 3348
+      },
+      "4": {
+        "total": 1798,
+        "direct": 1603
+      },
+      "5": {
+        "total": 9,
+        "direct": 9
+      }
+    },
+    "consumables": {
+      "total": 436,
+      "direct": 435
+    },
+    "spellNames": {
+      "total": 2545,
+      "direct": 2545
+    },
+    "enchants": {
+      "total": 248,
+      "direct": 243
+    },
+    "sources": {
+      "zone": {
+        "total": 138,
+        "direct": 98
+      },
+      "npc": {
+        "total": 979,
+        "direct": 918
+      },
+      "quest": {
+        "total": 781,
+        "direct": 760
+      }
+    },
+    "suffixes": 269,
+    "sets": 198,
+    "talentRankReference": {
+      "total": 1292,
+      "mapped": 1192
+    },
+    "uiEntries": 792,
+    "landingEntries": 40,
+    "foodRules": {
+      "total": 119,
+      "direct": 119
+    }
+  },
+  "remainingItems": [
+    [
+      647,
+      "Destiny",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      809,
+      "Bloodrazor",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      833,
+      "Lifestone",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      869,
+      "Dazzling Longsword",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      942,
+      "Freezing Band",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      943,
+      "Warden Staff",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      1168,
+      "Skullflame Shield",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      1169,
+      "Blackskull Shield",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      1728,
+      "Teebu's Blazing Longsword",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      1979,
+      "Wall of the Dead",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      1980,
+      "Underworld Band",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      1982,
+      "Nightblade",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      2099,
+      "Dwarven Hand Cannon",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      2164,
+      "Gut Ripper",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      2291,
+      "Kang the Decapitator",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      2824,
+      "Hurricane",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      2825,
+      "Bow of Searing Arrows",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      2915,
+      "Taran Icebreaker",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      3475,
+      "Cloak of Flames",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      9372,
+      "Sul'thraze the Lasher",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      12752,
+      "Cap of the Scarlet Savant",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      12756,
+      "Leggings of Arcana",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      12757,
+      "Breastplate of Bloodthirst",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      12895,
+      "Breastplate of the Chromatic Flight",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      12903,
+      "Legguards of the Chromatic Defier",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      12945,
+      "Legplates of the Chromatic Defier",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      14551,
+      "Edgemaster's Handguards",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      14553,
+      "Sash of Mercy",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      14554,
+      "Cloudkeeper Legplates",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      14555,
+      "Alcor's Sunrazor",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      14557,
+      "The Lion Horn of Stormwind",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      18320,
+      "Demondash Spaulders",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      18348,
+      "Quel'Serrar",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      20133,
+      "Skyfury Gauntlets",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      22345,
+      "Totem of Tides",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      208424,
+      "Sun Shades",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      228162,
+      "Deceit",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      228165,
+      "Dragonslayer's Javelin",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      253884,
+      "Template Item",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      260213,
+      "Great Bear Claw",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      260214,
+      "Staff of Wild Beasts",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      260215,
+      "Wild Malleus",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      260217,
+      "Eagle's Head Signet",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      260218,
+      "Malefactor's End",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      260308,
+      "Hyjal Postal Clasp",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      269027,
+      "Sonya's Darkened Glaive",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      270078,
+      "Guardian Staff",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      270081,
+      "Purified Ring",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      270095,
+      "Medal of Valor",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      270098,
+      "Dank Shoulderpads",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      270099,
+      "Magister Cowl",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      270115,
+      "Leggings of Freedom and Sorrow",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      270117,
+      "Shapeshifter's Helm",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      270119,
+      "Dark Iron Signet",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      270120,
+      "Boots of Requite",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      270121,
+      "Private Rocknot's Spare Bracers",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      270123,
+      "Ragnar's Favorite Hat",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      270124,
+      "Warpwood Bracers",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      270126,
+      "Conqueror's Pendant",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      270127,
+      "Incanter's Pantaloons",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      271718,
+      "Linken's Boots of Iron",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      274265,
+      "Brush Cutter",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      274270,
+      "Weed Whacker",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      274271,
+      "Deadhead Blade",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      274380,
+      "Decaying Flesh Bands",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      274381,
+      "Coldbringer Spine",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      274385,
+      "Abomination Chain",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      274431,
+      "Sandstorm Staff",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      274432,
+      "Stone Keeper Spire",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      274484,
+      "Axe of Inevitable Ruin",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      274598,
+      "Bloodslash Axe",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      274600,
+      "Berserker Shackles",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      274601,
+      "Harpoon of Command",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      274602,
+      "Brinebelly Leggings",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      274603,
+      "Dreadfrost Saber",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      274604,
+      "Frosty Blunderbuss",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      274605,
+      "Briny Sash",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      274606,
+      "Bloodspine Staff",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      274607,
+      "Viscera Spaulders",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      274608,
+      "Maw of Min'loth",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      274609,
+      "Serpentbane Crown",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      274610,
+      "Ritual-Binder's Gloves",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      274611,
+      "Robe of the Drowned",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      274612,
+      "Waterlogged Burial Shroud",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      274613,
+      "Priestess Cloak",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      274614,
+      "Knucklebone Ring",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      274615,
+      "Heart of the Primeval",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      274638,
+      "Sandfury Pauldrons",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      274639,
+      "Sacrificial Chain Vest",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      274641,
+      "Theka's Last Breath",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      274642,
+      "Blood Ritual Ring",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      274643,
+      "Gutcutter Hatchet",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      274644,
+      "Undying Headdress",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      274645,
+      "Desert Ziggurat Drape",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      274646,
+      "Arch of the Covenant",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      274647,
+      "Farraki Kris",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      274648,
+      "The Desert Rose",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      274651,
+      "Zealot Plate",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      274652,
+      "Wall of Water",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      274653,
+      "Deep Ritual Girdle",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      274654,
+      "Sandfury Guillotine",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      274655,
+      "Peacekeeper Wand",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      274657,
+      "Hydra Leather Legs",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      274658,
+      "Dune Hacker",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      274659,
+      "Bloodsand Belt",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      274660,
+      "Sandarr's Shoulders",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      274952,
+      "Jom-jom's Gabbar",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      274962,
+      "Crocskin Waders",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      274995,
+      "Slavecrusher Scepter",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      274996,
+      "Resistance Breaker Spaulder",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      274997,
+      "Chain of Binding",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      274998,
+      "Shadowlight Athame",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      274999,
+      "Shadecaster's Leggings",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      275000,
+      "Zarmok's Plated Signet",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      275001,
+      "Bloodied Gutslicer",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      275002,
+      "War Handler's Gaze",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      275003,
+      "Worgbinder's Treads",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      275004,
+      "Chain of the Corruptor",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      275005,
+      "Krol'dok Warplate Chest",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      275006,
+      "Krol'dok Warplate Helmet",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      275007,
+      "Mugg's Jabber",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      275008,
+      "Mugg's Crosser",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      275009,
+      "Emblem of Slamming",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      275010,
+      "Strongly Scented Hood",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      275011,
+      "Thud Hammer",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      275021,
+      "Prisoner Handwraps",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      275023,
+      "Bolder'ok Loincloth",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      275025,
+      "Dunston's Ogre Duster",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      275036,
+      "Pauldron of Order",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      275721,
+      "Rocketeer Leggings",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      275864,
+      "Putridus Wall",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      276069,
+      "Gravetoll Gavel",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      276071,
+      "The Black Helm",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      276072,
+      "Soulwoven Drape",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      276073,
+      "Band of the Damned",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      276394,
+      "Luxurious Smoking Jacket",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      276395,
+      "Grimm's Packing Gloves",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      276396,
+      "Ezra's Seal of Authenticity",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      276397,
+      "Hand of the Zealous",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      276398,
+      "Scarlet Malice",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      276399,
+      "Plate of the Scarlet Bastion",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      276403,
+      "Scarlet Bonebreaker",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      276404,
+      "Masterwork Crimson Hammer",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      276419,
+      "Lightcrest Hammer",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      276434,
+      "Black Guard Skullcap",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      276455,
+      "Swordsmith Mitts",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      276456,
+      "Plague Defiled Buckler",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      276632,
+      "Wit's Edge",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      276732,
+      "Alcaz Willcrusher",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      276733,
+      "Grips of Control",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      276734,
+      "Wrex's Pinky Ring",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      276735,
+      "Tidesong Wand",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      276736,
+      "Seascale Bracers",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      276738,
+      "Katerina's Shanker",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      276739,
+      "Cutthroat Chestguard",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      276741,
+      "Defias Enforcer's Shoulderpads",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      276742,
+      "Girdle of Extracted Answers",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      276743,
+      "Fingerbreaker Stamp",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      276744,
+      "Zarla's Snack Pouch",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      276745,
+      "Beastbond Robe",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      276786,
+      "Quel'Shalla, the Perfect Darkness",
+      "새 ID 또는 변경 원문의 한국어 표기 미확보"
+    ],
+    [
+      276877,
+      "Brewmancer Nightcap",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      276879,
+      "Backroom Bulwark",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      276884,
+      "Verek's Loyal Wraps",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      277556,
+      "Razza's Heart",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      277557,
+      "Skarr's Broken Gauntlet",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      277558,
+      "Mushgog's Crown of Thorns",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      277559,
+      "Shen'dralar Relic",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278203,
+      "Moonwoven Leggings",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278205,
+      "Longwatch Handguards",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278206,
+      "Dreamcaller's Visage",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278208,
+      "Seed of Eternity",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278223,
+      "Fang of the Forlorn",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278224,
+      "Yjn'raathma, Sword of the Still Wind",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278239,
+      "Grips of Fading Life",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278240,
+      "Rootbound Girdle",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278299,
+      "Robe of Veiled Stars",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278301,
+      "Phasewalkers",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278303,
+      "Shattering Star Girdle",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278304,
+      "Prism of Duality",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278308,
+      "Moonsplitter Cord",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278310,
+      "Gauntlets of Lunar Resolve",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278313,
+      "Cowl of Winter's Grace",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278314,
+      "Chain of the Dark Elder",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278316,
+      "Froststride Sabatons",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278323,
+      "Great Bear's Mark",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278389,
+      "Wildweave Pants",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278392,
+      "Grovemender's Cinch",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278393,
+      "Primeval Beast Girdle",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278395,
+      "Band of the Bound Wyrm",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278407,
+      "Gloves of Flourishing Grace",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278408,
+      "Chaps of Faded Reverie",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278411,
+      "Legplates of Predatory Instinct",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278418,
+      "Suffocating Gauntlets",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278419,
+      "Old Gloomlurker Eye",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278424,
+      "Girdle of the Drowned",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278426,
+      "Gloomrunner's Ring",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278427,
+      "Worldspine Maul",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278441,
+      "Dreamless Sky Epaulets",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278444,
+      "Boots of Emerald Lightning",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278446,
+      "Cloak of the Verdant Conclave",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278448,
+      "Lucid Slumber Leggings",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278451,
+      "Crown of Vigilance",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278452,
+      "Warplate of Burden",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278453,
+      "Whisperchain Amulet",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278455,
+      "Footwraps of Serenity",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278457,
+      "Starsong Circlet",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278458,
+      "Bracers of Natural Order",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278459,
+      "Direclaw Greaves",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278460,
+      "Idol of the Wild Court",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278461,
+      "Secare'alas, Edge of Shattering Skies",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278463,
+      "Shriekstep Slippers",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278476,
+      "Bark of the Scale",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278477,
+      "Sorlandris, Branch of a Thousand Shapes",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278478,
+      "Temerabor, Greatsword of Reckoning",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278481,
+      "Final Bloom Spaulders",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278486,
+      "Mortal King Legguards",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278487,
+      "Wild God's Favor",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278488,
+      "Thaloruun, Crown of the Wild King",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278495,
+      "King's Covenant",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278498,
+      "Astraea's Promise",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278499,
+      "Kindred Bands",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278500,
+      "Convergence Plate",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278501,
+      "Blackthorne Boots",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278502,
+      "Stillwind's Bindings",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278505,
+      "Shackles of Lost Sisters",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278506,
+      "Ring of Root and Star",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278507,
+      "Dream Prison Shackles",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278508,
+      "Last Seer's Handwraps",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278513,
+      "Belt of Fallen Kingdoms",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278514,
+      "Shroud of Bygone Thrones",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278519,
+      "Votive Ring",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278522,
+      "Footpads of the Sisterhood",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278538,
+      "Oath of Elune",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278540,
+      "Starlight Throwing Knives",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278542,
+      "Dreamsap Wristguards",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278548,
+      "Sash of the Broodmother",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278549,
+      "Bracers of Royal Authority",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278550,
+      "Regent's Veil",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278551,
+      "Matron's Call",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278552,
+      "Grips of Influence",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278553,
+      "Prestor's Stride",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278556,
+      "Sayaadstep Sandals",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278570,
+      "Mardenholde Armbands",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278608,
+      "Demonhide Harness",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278611,
+      "Legguards of Bitter Cold",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278613,
+      "Pit Lord Pauldrons",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278655,
+      "Felclaw Gauntlets",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278656,
+      "Snowrunners",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278665,
+      "Riftbite",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278670,
+      "Edge of Obsession",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278671,
+      "Parallax",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278678,
+      "Drazhuul, Harvester of Empires",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278913,
+      "Umbrinoth's Heart",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278914,
+      "Crystalheart Skullcap",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278915,
+      "Pauldrons of Shattered Summits",
+      "새 ID 또는 변경 원문의 한국어 표기 미확보"
+    ],
+    [
+      278916,
+      "Waistguard of Hidden Splendor",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278923,
+      "Grips of Tortured Worlds",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278924,
+      "Mooncrusher Handguards",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278925,
+      "Skullforged Pauldrons",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278937,
+      "Flickerstep Treads",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278940,
+      "Circlet of Preserved Moments",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278941,
+      "Songwood Grasps",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278943,
+      "Bracers of Elsewhere",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278944,
+      "Waistguard of the Inexorable",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278945,
+      "The Uncertain Circle",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278946,
+      "Deepburn Mantle",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278947,
+      "Hands of the Ancestors",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278951,
+      "Darklash Girdle",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278956,
+      "Doomseer Breastplate",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278957,
+      "Buriza-Do Kyanon",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278958,
+      "Greatbear Legguards",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278963,
+      "Totem of Elders",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278964,
+      "Darlissa's Embrace",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278965,
+      "Lover's Guile",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278966,
+      "Footpads of Secret Trysts",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278967,
+      "Kilt of Eternal Devotion",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278968,
+      "Mantle of Desire",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278969,
+      "Idol of Primal Attraction",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278970,
+      "Legwraps of Gathering Flame",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278971,
+      "Gloves of Distant Self",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278972,
+      "Hood of Fractured Halls",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278974,
+      "Dreadbound Sabatons",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278975,
+      "Inverted Stopwatch",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278976,
+      "Footpads of Final Judgment",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278977,
+      "Nightwarden Bindings",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278978,
+      "Bracers of Unending Watch",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278979,
+      "Warden's Resolve",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278980,
+      "Hunter's Trophy",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278981,
+      "Signet of Darkhallow",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278985,
+      "Felbrand",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278986,
+      "Defiance Waistcord",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278988,
+      "Legionmaster's Handgrips",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278991,
+      "Ancient Verdict",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      278992,
+      "Barrow Bastion",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      279047,
+      "Black Court Bindings",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      279448,
+      "Bloodsplattered Bandana",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      279473,
+      "Makeshift Belt",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      279480,
+      "Bigger Rock on Bigger Stick",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      279482,
+      "Mantle of Malignant Ascension",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      279484,
+      "Shawl of the Seventh Vision",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      279490,
+      "Vanguard Greathelm",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      279493,
+      "Chillhowl's Dominion",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      279496,
+      "Broodweaver's Sabatons",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      279498,
+      "Locket of Forbidden Love",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      279499,
+      "Paradox Band",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      279503,
+      "Talons of the Iron Raven",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      279511,
+      "Rootsilk Cuffs",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      279512,
+      "Ring of Feral Hunger",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      279513,
+      "Dream's Divide",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      279514,
+      "Springtide Sash",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      279515,
+      "Howling Peak Helm",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      279516,
+      "Overgrowth Leggings",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      279518,
+      "Nordrassil's Ward",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      279519,
+      "Gift of Cenarius",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      279824,
+      "Kor'kron Battle Gauntlets",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      279825,
+      "Theramore Defender's Gauntlets",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      279826,
+      "Marshdweller's Pants",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      279829,
+      "Naga Scale Spaulders",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      279852,
+      "Rock on Stick",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      279853,
+      "Stick No Rock",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      279854,
+      "Twilight Initiate's Belt",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      279855,
+      "Torn Cultist Cloak",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      279857,
+      "Kroog's Backscratcher",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      279859,
+      "Indoctrinated Choker",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      279860,
+      "Convert's Bindings",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      279863,
+      "Black Horn Necklace",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      279878,
+      "Apprentice Sorcerer's Slacks",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      279879,
+      "Rune-Etched Epaulets",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      279880,
+      "Ancient Voodoo Pouch",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      279881,
+      "Intrepid Explorer's Chainmail",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      279882,
+      "Rusted Troll War Belt",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      279883,
+      "Mutinous Cuffs",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      279884,
+      "South Seas Shroud",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      279885,
+      "Ceremonial Mallet",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      279886,
+      "Sacrificial Sword",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      279887,
+      "I'lalai Flayer",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      279891,
+      "Guidance of Ursoc",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      279892,
+      "Wisdom of Ursol",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      279893,
+      "Nama's Cherished Necklace",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      279901,
+      "Expeditionary Legplates",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      279902,
+      "Reinforced Muck Protectors",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      279903,
+      "Diemetradon Scale Spaulders",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      279904,
+      "Crystalline Pauldrons",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      279905,
+      "Ravasaur Hide Footpads",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      279906,
+      "Potent Treads",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      279908,
+      "Crystal-Infused Cleaver",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      279912,
+      "Faintly Glowing Orb",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      279930,
+      "Saltseer's Helm",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      279931,
+      "Lost Researcher's Hood",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      279932,
+      "Slime-Resistant Shroud",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      280009,
+      "Titanosaur Scale Pendant",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      280010,
+      "Gargantuan Wristguards",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      280012,
+      "Talon of Tor'Rel",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      280013,
+      "Frostfang Mail Vest",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      280014,
+      "Raptorscale Bulwark",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      280015,
+      "Venomvessel Ring",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      280016,
+      "Spiderchitin Wrap",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      280017,
+      "Octoclaw Chain Boots",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      280019,
+      "Dinofrill Casque",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      280021,
+      "Tooth of the Matriarch",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      280022,
+      "Scaleguard Scimitar",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      280023,
+      "Nanaya's Control Spire",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      280024,
+      "Legplates of Reinforced Crystal",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      280025,
+      "Leggings of Curation",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      280026,
+      "Albinofur Grips",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      280027,
+      "Crownroar Chestplate",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      280028,
+      "Heartflame Gauntlets",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      280029,
+      "Cinderedge Crescent",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      280031,
+      "Sparklance Wand",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      280045,
+      "Regal Direhorn Drape",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      280058,
+      "Impish Chain Hood",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      280059,
+      "Tuskblade Halberd",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      280060,
+      "Lucky Shovelnose Tuft",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      280061,
+      "Spike Crested Bracers",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      280062,
+      "Cloak of the Fleshborer",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      280063,
+      "Bloodfur Bulwark",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      280064,
+      "Withering Grips",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      280066,
+      "Trousers of the Ebon Giant",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      280067,
+      "Blackmaw Chain Belt",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      280068,
+      "Bloody Claws of Attack",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      280069,
+      "Shamanic Wristguards",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      280070,
+      "Veilpiercer Girdle",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      280071,
+      "Flamebreak Talisman",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      280072,
+      "Cowl of Dark Ambition",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      280073,
+      "Burnished Pridescales",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      280075,
+      "Bleak Eye Shoulderplates",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      280076,
+      "Horns of Varrox",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      280077,
+      "Fist of Revelation",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      280079,
+      "Lunarlight Robe",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      280080,
+      "Claymore of Two Moons",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      280081,
+      "Sad-Sack Sandals",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      280082,
+      "Staff of Sorrow",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      280083,
+      "Truesight Rifle",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      280085,
+      "Tunnelweb Pincer",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      280086,
+      "Octofinger Gauntlets",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      280205,
+      "Cloak of Wild Majesty",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      280207,
+      "Amalgamation Splitter",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      280208,
+      "Bracers of the Unmade King",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      280209,
+      "Gloves of Stolen Divinity",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      280210,
+      "Ritualforged Breastplate",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      280211,
+      "Bracers of Borrowed Power",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      280212,
+      "Band of Fallen Ambition",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      280213,
+      "Darkened Apotheosis Signet",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      280450,
+      "Manaflare Robes",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      280573,
+      "Right Tusk of Umbrinoth",
+      "새 ID 또는 변경 원문의 한국어 표기 미확보"
+    ],
+    [
+      280883,
+      "Demonheart Robes",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      280912,
+      "Robes of Conviction",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      280919,
+      "Garb of Conviction",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      281598,
+      "Rusthowl's Worn Collar",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      281599,
+      "Ragged Colors",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      281650,
+      "Dragonscale Buckler",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      281666,
+      "Robes of the Blind Cultist",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      281676,
+      "Rog'mar Trainee Shoulderpads",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      281896,
+      "Surveyor's Gloves",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      282004,
+      "Flesheater's Scales",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      282005,
+      "Saltwater Shawl",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      282009,
+      "Ravaged Leather Leggings",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      282014,
+      "Twisted Shadow Staff",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      282020,
+      "Stonegaze Wand",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      282021,
+      "Dreadscorn's Spaulders",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      282027,
+      "Scales of the Devourer",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      282049,
+      "Deathmaw's Guise",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      282071,
+      "Shin Slicers",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      282085,
+      "Dragonblood Greatsword",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      282094,
+      "Blackheart's Vest",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      282550,
+      "Combat Tuning Wrench",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      282556,
+      "Groundshaker's Bindings",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      282568,
+      "Fireflare Handwraps",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      282631,
+      "Xorothian Footwraps",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      282632,
+      "Scalding Staff",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      282633,
+      "Mastrogonde's Sinister Gown",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      282700,
+      "Shadow Scalper",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      282705,
+      "Ruul's Secondstone",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      283545,
+      "Moonchaser's Headdress",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      284040,
+      "Cliff Jumpers",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      284042,
+      "Eluvi'tor",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      284043,
+      "Dissolved Link Legguards",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      284046,
+      "Witherheart's Stabber",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      284050,
+      "High Elf's Recurve",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      284061,
+      "Berserker's Wraps",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      284064,
+      "Cliffbreaker's Pauldrons",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      284065,
+      "Crown of Maldazzar",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      284066,
+      "Husk of the Husk",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      284070,
+      "Dreadwhisper's Touch",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      284079,
+      "High Clerist's Seal",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      284091,
+      "Scarlet Forgemaster's Bindings",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      284104,
+      "Cultist's Cuffs",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      284105,
+      "Wildhammer Soldier's Spaulders",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      284157,
+      "Ranger Lord's Longsword",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      284158,
+      "Mossflayer Warlord's Girdle",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      284161,
+      "Treads of Rotting Flesh",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      284162,
+      "Mossflayer Witchdoctor's Robe",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      284197,
+      "Hide of Mongress",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      284199,
+      "Death Howl's Guise",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      284215,
+      "Ancient Lichen Vestments",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      284218,
+      "Slime-Coated Gloves",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      284231,
+      "Sayaad Charm",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      284270,
+      "Ancient Giant's Gaze",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      284283,
+      "Horn of Antilos",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      284285,
+      "Feardred's Gauntlets",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      284587,
+      "Ankle Slicers",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      284708,
+      "Demonstrike Emblem",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      284843,
+      "Sturdy Bearhide Legguards",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      284847,
+      "Hippogryph Down Leggings",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      284848,
+      "Diamond Studded Belt",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      284850,
+      "Naga Caster's Staff",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      284859,
+      "Silithid Sinew Crossbow",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      285047,
+      "Yeti Hide Stompers",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      285063,
+      "Black Brood Battleguards",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      285066,
+      "Ooze Rummagers",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      285088,
+      "Ooze Dripping Robes",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      285101,
+      "Rot-Fused Greaves",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      286408,
+      "Sword of Mourning",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      286428,
+      "Band of Bossman",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      286429,
+      "Big-Belly Belt",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      286430,
+      "Toofbreaker",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      286540,
+      "The Skyblade",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      286552,
+      "Sandcaster's Mantle",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      286554,
+      "Warleader's Signet",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      286556,
+      "Winds of Tanaris",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      286568,
+      "Blisterpaw Bones",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      286569,
+      "Firebird Leggings",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      286570,
+      "Silithid Flesh Bindings",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      286571,
+      "Silithid Hauberk",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      286590,
+      "Silithid Queen's Husk",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      286597,
+      "Calm Air Band",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      286609,
+      "Krellack's Carapace",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      286612,
+      "Sand-Covered Silk Sash",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      286613,
+      "King Mosh's Tooth",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      286614,
+      "Gruff's Tough Tongue",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      286616,
+      "Matriarch's Prowlers",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      286618,
+      "Clutchmother's Guards",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      286619,
+      "Big Basher's Belt",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      286639,
+      "Ambassador's Bloodrobes",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      286640,
+      "High Priestess's Kilt",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      286641,
+      "Cannibal's Cleaver",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      286645,
+      "Reforged Atal'ai Spear",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      286646,
+      "Gill's Gills",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      286649,
+      "Tidebound Dagger",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      286650,
+      "Pyromancer's Baton",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      286651,
+      "Flamestarter's Signet",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      286658,
+      "Umbral Scaled Belt",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      286662,
+      "Deep-Dweller's Grips",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      286978,
+      "Rotmender's Garb",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      286982,
+      "Unearthed Barrier",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      286983,
+      "Ancient Cleaver",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      286984,
+      "Mark of the Marsh",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      286985,
+      "Thicket Bindings",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      286986,
+      "Abandoned Leggings",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      286990,
+      "Arcane Remnant Leggings",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      286991,
+      "Roused Nature Footwraps",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      286992,
+      "Construct's Grips",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      286993,
+      "Suffused Bindings",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      286994,
+      "Tattered Kirin Tor Cloak",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      286995,
+      "Guardian's Emblem",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      286996,
+      "City Guard's Tarnished Blade",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      286997,
+      "Depth-Risen Leggings",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      286998,
+      "Deep Flora Bindings",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      286999,
+      "Deathcrawler's Chest",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      287000,
+      "Skin-Flayed Footguards",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      287001,
+      "Waterlogged Shoulderpads",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      287002,
+      "Risen Sentry's Links",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      287003,
+      "Corroded Handguards",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      287004,
+      "Touch of the Depths",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      287005,
+      "Sword of Dismemberment",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      287006,
+      "Resurged Axe",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      287007,
+      "Stretched Footpads",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      287008,
+      "Ogre Magi's Mantle",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      287009,
+      "Twilight Enforcer's Legs",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      287010,
+      "Outrider's Gloves",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      287011,
+      "Guise of Battle",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      287012,
+      "Krol'dok Warplate Gauntlets",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      287013,
+      "Krol'dok Warplate Legplates",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      287014,
+      "Krol'dok Warplate Pauldrons",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      287015,
+      "Supreme Smasher",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      287016,
+      "Shadow-Seer Orb",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      287017,
+      "Chaplain's Mitre",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      287020,
+      "Defias Enforcer's Chest",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      287021,
+      "Defias Enforcer's Prowlers",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      287022,
+      "Spaulders of Containment",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      287023,
+      "Iron-Wrought Cuffs",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      287024,
+      "Mark of Captivity",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      287025,
+      "Enchantresses' Spire",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      287026,
+      "Escape Plan",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      287028,
+      "Tormented Cuffs",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      287029,
+      "Nature Guardian's Legguards",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      287030,
+      "Blackmaw Bindings",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      287031,
+      "Spearfisher's Waders",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      287032,
+      "Den Champion's Binding",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      287034,
+      "Grove Subjugator's Blade",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      287036,
+      "Satyr's Touch",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      287037,
+      "Shaper's Robe",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      287038,
+      "Naturopathy Footpads",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      287039,
+      "Tattered Explorer's Cuffs",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      287040,
+      "Dinosaur Hide Belt",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      287041,
+      "Time-Forgotten Bindings",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      287042,
+      "Pauldrons of the Stone Guardian",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      287043,
+      "Predaceous Band",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      287044,
+      "Predator's Shroud",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      287045,
+      "Ancient Mattock",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      287046,
+      "Pylon Poker",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      287068,
+      "Excavated Dagger",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      287070,
+      "Skypierce Javelin",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      287071,
+      "Goblin Switchblade",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      287072,
+      "Bladewhisper's Namesake",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      287073,
+      "Orwin's Axe",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      287074,
+      "Lard's Lunch Slicer",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      287075,
+      "Belgrom's Revenge",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      287076,
+      "Noggle's Razorblade",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ],
+    [
+      287077,
+      "Demonbane Knife",
+      "같은 ID·원문에서 검증된 한국어 표기 미확보"
+    ]
+  ],
+  "foodRulesMissing": [],
+  "priorMissingReviewed": 568
+}

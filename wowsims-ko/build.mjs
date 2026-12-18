@@ -191,13 +191,42 @@ for(const [linkId,sourceId,en] of [
  if(record)add({...record,key:`spell:${linkId}`,category:'settings-spell'});
 }
 
+const native68=JSON.parse(readText('research/native68.json'));
+for(const [type,table,list] of [['spell','SpellName',native68.records],['item','ItemSparse',[[12450,'Juju Flurry','돌풍의 부적'],[20520,'Dark Rune','암흑의 룬'],[21177,'Symbol of Kings','왕의 징표']]]]){
+ for(const [id,en,ko] of list)if(!verifiedNames(type+':'+id,en))add({key:type+':'+id,en,ko,sourceId:id,category:type,method:'Forever DB2 '+native68.build,source:'https://wago.tools/db2/'+table+'/csv?build='+native68.build+'&locale=koKR'});
+}
+const raidSource='https://www.inven.co.kr/board/wow/6567/37883';
+const raid68=JSON.parse(readText('research/raid-names68.json'));
+const raidIds=new Set();
+for(const {id,en,ko,method} of raid68){
+ if(!Number.isSafeInteger(id)||!isKo(ko)||!en||raidIds.has(id)||verifiedNames('item:'+id,en))throw Error('Raid source conflict '+id);
+ raidIds.add(id);
+ add({key:'item:'+id,en,ko,category:'raid-gear',source:raidSource,sourceId:id,method:'Forever 1.0.68 + KR raid table · '+method});
+}
+const coffee=JSON.parse(readText('wowsims-ko/coffee-public.json'));
+if(Object.keys(coffee).length!==2||
+ !/^https:\/\/[a-z0-9]{20}\.supabase\.co\/rest\/v1\/rpc\/ko_coffee_prod_v1$/.test(coffee.url)||
+ !/^sb_publishable_[\w-]{16,}$/.test(coffee.key)){
+ throw new Error('Invalid public coffee endpoint');
+}
+const native85=JSON.parse(readText('research/native85.json'));
+for(const [type,id,en,ko,source] of native85.entries)if(!verifiedNames(type+':'+id,en)){
+ add({key:type+':'+id,en,ko,source,sourceId:id,category:type,method:'Forever v1.0.85 + Korean source'});
+}
 const rows = [...entries.values()];
 const coveredItems = new Set(db.items.filter(i=>verifiedNames(`item:${i.id}`,i.name)).map(i=>i.id));
 const coveredEnchants = db.enchants.filter(e=>verifiedNames(`item:${e.itemId}`,e.name)||verifiedNames(`spell:${e.spellId}`,e.name));
 const coveredEffects = new Set(rows.filter(r=>r.category==='equipped-enchant').map(r=>r.sourceId));
 const ui = JSON.parse(fs.readFileSync('wowsims-ko/ui-ko.json','utf8'));
 const landingUi = JSON.parse(fs.readFileSync('wowsims-ko/landing-ko.json','utf8'));
-const lootNames=[...localizationData.loot];
+const lootNames=[...localizationData.loot,{kind:'zone',id:16597,en:'Hyjal Summit',ko:'하이잘 정상',source:'https://wago.tools/db2/AreaTable/csv?build=1.60.1.71427&locale=koKR'}];
+for(const [id,en,ko] of [[16871,'The Barrow Deeps','지하굴'],[2159,"Onyxia's Lair",'오닉시아의 둥지']]){
+ if(!lootNames.some(r=>r.kind==='zone'&&r.id===id))lootNames.push({kind:'zone',id,en,ko,source:'https://wago.tools/db2/AreaTable/csv?build=1.60.1.71427&locale=koKR'});
+}
+for(const [kind,id,en,ko] of JSON.parse(readText('research/raid68.json'))){
+ if(!lootNames.some(r=>r.kind===kind&&r.id===id))lootNames.push({kind,id,en,ko,source:id===10184?'https://nether.wowhead.com/forever/tooltip/npc/10184?locale=1':raidSource});
+}
+for(const row of native85.loot)if(!lootNames.some(e=>e.kind===row.kind&&e.id===row.id))lootNames.push(row);
 const questSources=new Map(db.items.flatMap(item=>(item.sources||[]).filter(source=>source.quest).map(({quest})=>[quest.id,quest.name])));
 for(const row of remainingGear.loot){
  if(row.kind!=='quest'||clean(questSources.get(row.id))!==clean(row.en)||!isKo(row.ko))throw new Error(`Invalid gear quest localization ${row.id}`);
@@ -348,10 +377,15 @@ const manifest = {
 const manifestText = JSON.stringify(manifest,null,2)+'\n';
 const template = readText('wowsims-ko/userscript.template.js');
 const packedNames = rows.map(({key,en,ko})=>`    ${JSON.stringify([key,en,ko])}`).join(',\n');
-const packedTypes = Object.entries(Object.fromEntries(db.items.map(i=>[i.id,i.type])));
+const packedTypes = Object.entries(Object.fromEntries([...db.items,...raid68.map(i=>({...i,type:i.slot}))].map(i=>[i.id,i.type])));
 const typeLines = Array.from({length:Math.ceil(packedTypes.length/16)},(_,i)=>
  `    ${packedTypes.slice(i*16,i*16+16).map(([id,type])=>`${id}:${type}`).join(',')}`);
 const output = template.replace('/*__METADATA__*/',()=>metadata)
+ .replace('/*__PATTERNS68__*/',()=>JSON.stringify([...new Map([...native68.patterns,...native85.patterns])]))
+ .replace('/*__SET85__*/',()=>JSON.stringify(native85.display))
+ .replace('/*__FOOD_EFFECTS__*/',()=>readText('wowsims-ko/food-effects.js'))
+ .replace('/*__COFFEE__*/',()=>readText('wowsims-ko/coffee-public.js').replace('/*__COFFEE_CONFIG__*/',()=>JSON.stringify(coffee)))
+ .replace('/*__NATIVE68__*/',()=>JSON.stringify({...native68.lines,...native85.lines}))
  .replace('/*__VERIFIED_DATA__*/',()=>`[\n${packedNames}\n  ]`)
  .replace('/*__RANDOM_AFFIXES__*/',()=>JSON.stringify(randomOptions))
  .replace('/*__GEAR_TOOLTIP_NAMES__*/',()=>JSON.stringify(gearLocalization.tooltipNameCorrections.map(({id,previous,current})=>[`item:${id}`,previous,current])))

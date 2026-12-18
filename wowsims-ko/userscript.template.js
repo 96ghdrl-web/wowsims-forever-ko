@@ -3,7 +3,7 @@
 /* Names checked 2026-12-04 against Forever client DB2, Wowhead and Forever Assist.
  * Full provenance: verified-names.json shipped beside this file.
  * Site: https://github.com/wowsims/forever (MIT).
- * No script-owned requests, imported libraries, or changes to gear IDs or simulation inputs.
+ * Optional coffee display reads public settings. Gear IDs and simulation inputs are read-only.
  * The gear picker extends its transient search index. Wowhead still loads its own tooltips.
  */
 (() => {
@@ -134,7 +134,7 @@
   }
   const stats = new Map(Object.entries(tooltipStatNames).map(([en,ko])=>[normalize(en),ko]));
   const protectedSelector = 'script,style,noscript,textarea,input,select,option,code,pre,[contenteditable]:not([contenteditable="false"]),.monaco-editor';
-  const entitySelector = 'a[href*="wowhead.com/"], [data-wowhead]';
+  const entitySelector = 'a[href*="wowhead.com/"], [data-wowhead],[data-item-tooltip],[data-spell-tooltip]';
   const gameLabelSelector = '[data-testid="item-picker-name"],[data-testid="selector-modal-list-item-name"],[data-testid="metrics-action-name"],[data-testid="talent-picker-points"]';
   const uiRoots = '#root,[data-testid="sim-title-popup"],[role="dialog"],[role="alertdialog"],[role="menu"],[role="listbox"],[role="tooltip"],[role="status"],[role="alert"]';
   const landingRoots = '#homepage,head > title,.ui-landing-language-popup';
@@ -147,7 +147,7 @@
   const consumeScope = '[data-block="consumes-settings"], [data-testid="consumes-swap-imbue"], [data-testid="consumes-swap-weapon-imbue"], [data-testid="icon-enum-picker-menu"]';
   const lootScope='[data-testid="selector-modal-list-item-source-container"]';
   const settingsIconScope='[data-testid="buff-settings"],[data-block="player-settings"],[data-testid="icon-enum-picker-menu"]';
-  const wowheadTooltipSelector = '.wowhead-tooltip';
+  const wowheadTooltipSelector = '.wowhead-tooltip,.ui-game-tooltip';
   const talentIconSelector='[data-testid="talent-picker-root"],.ui-talent-picker-root';
   const resultActionLabels=new Map([['Melee','근접 자동 공격'],['Auto Attack','자동 공격'],['Shoot','사격']]);
   const tooltipLabels = new Map(Object.entries({
@@ -219,6 +219,10 @@
         const def=u.searchParams.get('def');
         return `${match[1]}:${match[2]}${def?':'+def:''}`;
       } catch { return null; }
+    }
+    for(const kind of ['item','spell']){
+      const id=el.getAttribute('data-'+kind+'-tooltip');
+      if(id&&/^\d+$/.test(id))return kind+':'+id;
     }
     const raw=el.getAttribute('data-wowhead');
     if (!raw) return null;
@@ -301,6 +305,9 @@
       ||preset.closest('[role="tabpanel"]')?.querySelector('[data-testid="talent-tree-title"]'));
     let korean=landingLabel(body,el) || simMenuLabel(body,el) || talentTreeLabel(body,el) || (translatedPreset&&settingsPresets.get(body)) || UI.get(body);
     if (!korean) {
+      const under=body.match(/^Under by(\s+[-+\d.,]+%?)?$/);
+      if(under)korean='부족'+(under[1]||'');
+
       const points=body.match(/^Points Remaining\s*:\s*(\d+)$/);
       const tree=body.match(/^(Elemental|Enhancement|Restoration)\s+(\d+)$/);
       const filters=body.match(/^Filters \((\d+)\)$/);
@@ -469,7 +476,7 @@
   function refreshGameTooltips(entities) {
     const rows = new Map();
     if(enabled) for(const el of entities){
-      if(el.closest(wowheadTooltipSelector))continue;
+      if(el.closest(wowheadTooltipSelector)||el.matches("[data-item-tooltip],[data-spell-tooltip]"))continue;
       const key=identity(el);
       if(el.matches(talentIconSelector)){
         const rank=Math.max(1,Number(el.getAttribute('data-points')||0));
@@ -580,13 +587,81 @@
   document.addEventListener('input',event=>{
     if(event.target instanceof Element&&event.target.matches(gearSearchSelector))syncGearSearch();
   },true);
+  const nativeLines=new Map(Object.entries(/*__NATIVE68__*/));
+  const nativeSetNames=new Map(Object.entries(/*__SET85__*/));
+  const raidNames=new Map();
+  for(const [key,entries] of byKey)if(key.startsWith('item:'))for(const {en,ko} of entries){
+    if(!raidNames.has(en)||raidNames.get(en)===ko)raidNames.set(en,ko);else raidNames.set(en,null);
+  }
+  const variableLines=new Map();
+  for(const [en,ko] of /*__PATTERNS68__*/){
+    const start=en.split('#')[0].slice(0,6);
+    if(start.length<6)continue;
+    const pattern=en.split('#').map(s=>s.replace(/[.*+?^$()|[\]{}\\]/g,'\\$&')).join('([+-]?\\d+(?:[.,]\\d+)*)');
+    if(!variableLines.has(start))variableLines.set(start,[]);
+    variableLines.get(start).push([new RegExp('^'+pattern+'$'),ko]);
+  }
+  function gameLine(text){
+    if(nativeLines.has(text))return nativeLines.get(text);
+    for(const [pattern,ko] of variableLines.get(text.slice(0,6))||[]){
+      const match=text.match(pattern);
+      if(match)return ko.replace(/#(\d+)/g,(_,i)=>match[Number(i)+1]);
+    }
+  }
+  const nativeLabels=new Map(Object.entries({'Well Fed':'포만감','Food':'음식','Drink':'음료','Reagents:':'재료:','Talent':'특성','Next rank':'다음 등급','View on Wowhead':'Wowhead에서 보기','Instant':'즉시 시전','Self':'자신','Passive':'지속효과','Set:':'세트 효과:'}));
+  /*__FOOD_EFFECTS__*/
+  function nativeText(text){
+    const rank=text.match(/^Rank (\d+)$/);if(rank)return rank[1]+' 레벨';
+    const yards=text.match(/^(\d+) yd range$/);if(yards)return '사정거리 '+yards[1]+'미터';
+    const hint=text.match(/^(Ctrl|Alt|Shift|Cmd)\+click to view on Wowhead$/);if(hint)return hint[1]+'+클릭으로 Wowhead에서 보기';
+    const mobNames={'Elementals':'정령','Plants':'식물','Undead':'언데드','Beasts':'야수','Demons':'악마','Dragonkin':'용족','Giants':'거인','Humanoids':'인간형','Mechanical units':'기계'};
+    const attack=text.match(/^\+([\d.,]+) (Attack Power|ranged Attack Power) against (.+)\.$/);
+    if(attack&&mobNames[attack[3]])return mobNames[attack[3]]+' 대상 '+(attack[2]==='Attack Power'?'전투력':'원거리 전투력')+' +'+attack[1];
+    const defense=text.match(/^Increased Defense \+([\d.,]+)\.$/);
+    if(defense)return '방어 숙련도 +'+defense[1];
+    const damage=text.match(/^Deal(s)? ([\d.,]+) to ([\d.,]+) (Nature|Fire|Frost|Shadow|Holy|Arcane) damage to the target and their nearest ally\.$/);
+    if(damage)return '대상과 대상의 가장 가까운 아군에게 '+damage[2]+'~'+damage[3]+'의 '+(UI.get(damage[4])||damage[4])+' 피해를 입힙니다.';
+    const multiple=text.match(/^Deals ([\d.,]+) times as much damage to (\w+) and (\w+)\.$/);
+    if(multiple&&mobNames[multiple[2]]&&mobNames[multiple[3]])return mobNames[multiple[2]]+'과(와) '+mobNames[multiple[3]]+'에게 '+multiple[1]+'배의 피해를 입힙니다.';
+    const wind=text.match(/^Imbue the Shaman's weapon with wind\. Each hit has a (\d+)% chance of granting you (\d+) extra attacks with ([\d.,]+) extra melee attack power\. Lasts for (\d+) minutes\.$/);
+    if(wind)return '주술사의 무기에 바람의 기운을 부여합니다. 매 공격 시 '+wind[1]+'%의 확률로 근접 전투력이 '+wind[3]+'만큼 증가한 상태에서 '+wind[2]+'회의 추가 공격을 가합니다. '+wind[4]+'분 동안 지속됩니다.';
+    const formula=text.match(/^Formula: (.+)$/);
+    if(formula)return '주문식: '+formula[1];
+    const mountainous=text.match(/^Strength increased by ([\d.,]+) in Mountainous areas\.$/);
+    if(mountainous)return '산악 지역에서 힘이 '+mountainous[1]+'만큼 증가합니다.';
+    const vengeance=text.match(/^Increases Attack Power by ([\d.,]+) for ([\d.,]+) sec\. This effect is doubled against Demons\.$/);
+    if(vengeance)return vengeance[2]+'초 동안 전투력이 '+vengeance[1]+'만큼 증가합니다. 악마를 상대할 때 효과가 두 배가 됩니다.';
+    const demon=text.match(/^Melee and ranged attacks against Demons have a chance to deal ([\d.,]+) to ([\d.,]+) Shadowflame damage\.$/);
+    if(demon)return '악마를 근접 또는 원거리 공격할 때 일정 확률로 '+demon[1]+'~'+demon[2]+'의 암흑불길 피해를 입힙니다.';
+    const flame=text.match(/^Deals ([\d.,]+) to ([\d.,]+) Shadowflame damage\.$/);
+    if(flame)return flame[1]+'~'+flame[2]+'의 암흑불길 피해를 입힙니다.';
+    const tree=text.match(/^Talent · (.+)$/);
+    if(tree)return '특성 · '+((tree[1]==='Restoration'&&location.pathname.includes('/shaman/')?'복원':null)||talentTrees.get(tree[1])||tree[1]);
+    const set=text.match(/^(.+) (\(\d+\/\d+\))$/);
+    if(set&&nativeLines.has(set[1]))return nativeLines.get(set[1])+' '+set[2];
+    const effect=text.match(/^(?:(?:\(\d+\) )?Set: |Equip: |Use: |Chance on hit: )?(.+?)( \([\d.]+ (?:Min|Sec|Hour) Cooldown\))?$/i);
+    const detail=effect&&(gameLine(effect[1])||foodEffect(effect[1]));
+    if(detail){
+      return text.slice(0,text.indexOf(effect[1])).replace('Set:','세트 효과:').replace('Equip:','착용 효과:').replace('Use:','사용 효과:').replace('Chance on hit:','발동 효과:')+detail+(effect[2]?effect[2].replace('Min Cooldown','분 재사용 대기시간').replace('Sec Cooldown','초 재사용 대기시간').replace('Hour Cooldown','시간 재사용 대기시간'):'');
+    }
+    return nativeLabels.get(text)||nativeSetNames.get(text)||raidNames.get(text)||lootByName.get(normalize(text))||UI.get(text);
+  }
   function translateTooltipLine(raw,node){
     if(!enabled)return raw;
     const body=raw.trim().replace(/\s+/g,' ');
     const parent=node.parentElement;
     let korean;
     const tooltipKey=tooltipAnchor?.isConnected&&identity(tooltipAnchor);
-    if(tooltipKey){
+    if(parent.closest('.ui-game-tooltip')){
+      if(parent.matches('.ui-game-tooltip-name')){
+        const key=identity(parent.closest('.ui-game-tooltip').querySelector('a[href*="wowhead.com"]'))||tooltipKey;
+        const localized=translate(raw,itemEntries(key,tooltipAnchor)||byKey.get(key?.split(':').slice(0,2).join(':')));
+        return localized!==raw?localized:(nativeSetNames.get(body)||raidNames.get(body)||(/^Formula: /.test(body)?body.replace(/^Formula: /,'주문식: '):raw));
+      }
+      const value=nativeText(body);
+      if(value)return raw.replace(body,()=>value);
+    }
+    if(tooltipKey&&!parent.closest('.ui-game-tooltip')){
       const correction=correctedDamage.find(row=>tooltipKey===`item:${row.itemId}`||tooltipKey===`spell:${row.spellId}`);
       if(correction&&(body===correction.en||body===correction.oldKo))return raw.replace(raw.trim(),correction.ko);
     }
@@ -622,9 +697,9 @@
     if(!korean){
       const prefix=body.match(/^(Equip|Use|Chance on hit):(?: (.+))?$/);
       if(prefix){
-        const detail=prefix[2]&&translateTooltipDetail(prefix[2]);
+        const detail=prefix[2]&&(translateTooltipDetail(prefix[2])||nativeText(prefix[2]));
         korean=`${tooltipEffectLabels[prefix[1]]}:${prefix[2]?' '+(detail||prefix[2]):''}`;
-      }else korean=translateTooltipDetail(body);
+      }else korean=translateTooltipDetail(body)||nativeText(body);
     }
     return korean?raw.match(/^\s*/)[0]+korean+(split&&split.endsWith('+')?'':raw.match(/\s*$/)[0]):raw;
   }
@@ -851,7 +926,8 @@
           caption.setAttribute('aria-hidden','true');
           link.append(caption);
         }
-        if(caption.textContent!==text)caption.textContent=text;
+        const title=/Patreon/.test(text)?'Patreon 후원':'애드온 받기';
+        if(caption.textContent!==title)caption.textContent=title;
       }else caption?.remove();
     }
   }
@@ -882,7 +958,7 @@
   const observer=new MutationObserver(schedule);
   if(isLanding){
     const badges=document.createElement('style');
-    badges.textContent='#homepage .ui-landing-nav-badge:has(.wowsims-ko-badge-caption){position:relative;color:#fff}#homepage .ui-landing-nav-badge:has(.wowsims-ko-badge-caption) img{opacity:0}#homepage .wowsims-ko-badge-caption{position:absolute;inset:0;display:grid;place-items:center;padding:0 0.45rem;border:1px solid currentColor;border-radius:0.4rem;background:#24242b;font-size:0.75rem;font-weight:600;text-align:center;line-height:1.15;pointer-events:none}';
+    badges.textContent='#homepage a.ui-landing-nav-badge:has(.wowsims-ko-badge-caption){display:inline-flex;gap:.35rem;align-items:center;flex-shrink:0;color:white;background:#24242b;border:1px solid #565665;border-radius:.4rem;padding:.32rem .5rem}#homepage a.ui-landing-nav-badge:has(.wowsims-ko-badge-caption) img{width:1.3rem;height:1.3rem;object-fit:cover;object-position:left center}#homepage .wowsims-ko-badge-caption{font-size:.8rem;white-space:nowrap;pointer-events:none}';
     document.head.append(badges);
   }
 
@@ -923,6 +999,20 @@
     .update-link{padding:3px 7px;border-radius:5px;background:#203652;color:#e1efff;font-size:12px;text-align:center;text-decoration:none}
     .update-link:hover{background:#2c496d}
     .panel{width:min(380px,calc(100vw - 24px));max-height:50dvh;overflow:auto;margin:0 0 7px;padding:12px}
+    .controls-body[hidden],.panel[hidden]{display:none}
+    .panel-fold-row{display:flex;justify-content:flex-end;margin-bottom:4px}
+    .panel-fold-row button{width:24px;height:20px;padding:0;font-size:10px;line-height:1}
+    .coffee-button{display:block;margin:7px 0 0 auto}
+    .coffee-dialog{position:fixed;box-sizing:border-box;width:min(250px,calc(100vw - 24px));max-height:calc(100dvh - 32px);overflow:auto;border:1px solid #57708a;border-radius:10px;background:#182638;color:#edf4ff;padding:15px;text-align:center}
+    .coffee-dialog::backdrop{background:#080f1c77}
+    .coffee-close{position:absolute;right:8px;top:8px}
+    .coffee-dialog h2{font-size:15px;margin:0}
+    .coffee-dialog [hidden]{display:none}
+    .coffee-thanks{font-size:11px;color:#b8c9df;margin:4px 0 12px}
+    .coffee-dialog dl{border-top:1px solid #40516a;padding-top:8px;margin:0 0 10px}
+    .coffee-dialog dt{font-size:11px;color:#b8c9df}
+    .coffee-dialog dd{margin:0 0 6px;overflow-wrap:anywhere;user-select:text}
+    .coffee-status{font-size:11px;margin:6px 0 0}.coffee-status:empty{display:none}
     .panel[hidden]{display:none}
     input{width:100%;padding:7px;border:1px solid #718096;border-radius:4px;background:#fff;color:#111}
     .note{color:#b8c5d7;font-size:12px;margin:6px 0}
@@ -967,8 +1057,33 @@
   updateLink.rel='noopener noreferrer';
   updateLink.textContent='최신 버전으로 업데이트';
   updateRow.append(updateLink);
-  controls.append(bar,versionLine,officialLine,updateRow);
+  /*__COFFEE__*/
+  const contents=document.createElement('div');
+  contents.className='controls-body';
+  contents.id='wowsims-ko-panel-content';
+  contents.append(bar,versionLine,officialLine,updateRow);
+  const foldRow=document.createElement('div');
+  foldRow.className='panel-fold-row';
+  let folded=getPref('panelCollapsed',false)===true;
+  const fold=button('',()=>{
+    folded=!folded;
+    savePref('panelCollapsed',folded);
+    if(folded){panel.hidden=true;search.setAttribute('aria-expanded','false');}
+    showFold();
+  });
+  function showFold(){
+    fold.textContent=folded?'▼':'▲';
+    fold.title=folded?'펼치기':'접기';
+    fold.setAttribute('aria-label',fold.title);
+    fold.setAttribute('aria-expanded',String(!folded));
+    contents.hidden=folded;
+  }
+  fold.setAttribute('aria-controls',contents.id);
+  showFold();
+  foldRow.append(fold);
+  controls.append(foldRow,contents);
   shadow.append(controls);
+  mountCoffee(controls);
   // The local host serves its own version. GitHub provides release information
   // when the user opens the official latest release link.
   if(loopback){

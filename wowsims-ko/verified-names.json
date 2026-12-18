@@ -1,19 +1,19 @@
 {
-  "version": "2.9.7",
+  "version": "2.9.9",
   "clientBuild": "1.60.1.71139",
   "sourceCommit": "fe67265b77c8c5ccda0ca425a96d56590222aee1",
   "checkedAt": "2026-12-04",
   "counts": {
-    "items": 7016,
+    "items": 7017,
     "totalItems": 7424,
     "enchants": 243,
     "totalEnchants": 248,
     "equippedEffects": 215,
-    "ui": 756,
-    "entries": 12601,
+    "ui": 792,
+    "entries": 13085,
     "landingUi": 40,
     "pickerItems": 711,
-    "localizedPickerItems": 682,
+    "localizedPickerItems": 683,
     "pickerEnchantTooltips": 158,
     "consumableNames": 438,
     "consumableTooltips": 439,
@@ -31,7 +31,7 @@
     "totalTalents": 467,
     "talentTooltipRanks": 1294,
     "totalTalentRanks": 1294,
-    "lootSourceNames": 1834,
+    "lootSourceNames": 1850,
     "settingsResultsSpells": 2405,
     "settingsResultsTooltips": 1308,
     "checkedDamageTooltips": 4955,
@@ -117608,6 +117608,4362 @@
       "method": "Forever client DB2",
       "key": "spell:24858",
       "category": "settings-spell"
+    },
+    {
+      "key": "spell:331",
+      "en": "Healing Wave",
+      "ko": "치유의 물결",
+      "sourceId": 331,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:332",
+      "en": "Healing Wave",
+      "ko": "치유의 물결",
+      "sourceId": 332,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:547",
+      "en": "Healing Wave",
+      "ko": "치유의 물결",
+      "sourceId": 547,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:913",
+      "en": "Healing Wave",
+      "ko": "치유의 물결",
+      "sourceId": 913,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:939",
+      "en": "Healing Wave",
+      "ko": "치유의 물결",
+      "sourceId": 939,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:959",
+      "en": "Healing Wave",
+      "ko": "치유의 물결",
+      "sourceId": 959,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:1064",
+      "en": "Chain Heal",
+      "ko": "연쇄 치유",
+      "sourceId": 1064,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:1495",
+      "en": "Mongoose Bite",
+      "ko": "살쾡이의 이빨",
+      "sourceId": 1495,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:1510",
+      "en": "Volley",
+      "ko": "연발 사격",
+      "sourceId": 1510,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:1978",
+      "en": "Serpent Sting",
+      "ko": "독사 쐐기",
+      "sourceId": 1978,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:2912",
+      "en": "Starfire",
+      "ko": "별빛섬광",
+      "sourceId": 2912,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:2973",
+      "en": "Raptor Strike",
+      "ko": "랩터의 일격",
+      "sourceId": 2973,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:5176",
+      "en": "Wrath",
+      "ko": "천벌",
+      "sourceId": 5176,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:5177",
+      "en": "Wrath",
+      "ko": "천벌",
+      "sourceId": 5177,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:5178",
+      "en": "Wrath",
+      "ko": "천벌",
+      "sourceId": 5178,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:5179",
+      "en": "Wrath",
+      "ko": "천벌",
+      "sourceId": 5179,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:5180",
+      "en": "Wrath",
+      "ko": "천벌",
+      "sourceId": 5180,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:6780",
+      "en": "Wrath",
+      "ko": "천벌",
+      "sourceId": 6780,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:8004",
+      "en": "Lesser Healing Wave",
+      "ko": "하급 치유의 물결",
+      "sourceId": 8004,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:8005",
+      "en": "Healing Wave",
+      "ko": "치유의 물결",
+      "sourceId": 8005,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:8008",
+      "en": "Lesser Healing Wave",
+      "ko": "하급 치유의 물결",
+      "sourceId": 8008,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:8010",
+      "en": "Lesser Healing Wave",
+      "ko": "하급 치유의 물결",
+      "sourceId": 8010,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:8905",
+      "en": "Wrath",
+      "ko": "천벌",
+      "sourceId": 8905,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:8921",
+      "en": "Moonfire",
+      "ko": "달빛섬광",
+      "sourceId": 8921,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:8924",
+      "en": "Moonfire",
+      "ko": "달빛섬광",
+      "sourceId": 8924,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:8925",
+      "en": "Moonfire",
+      "ko": "달빛섬광",
+      "sourceId": 8925,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:8926",
+      "en": "Moonfire",
+      "ko": "달빛섬광",
+      "sourceId": 8926,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:8927",
+      "en": "Moonfire",
+      "ko": "달빛섬광",
+      "sourceId": 8927,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:8928",
+      "en": "Moonfire",
+      "ko": "달빛섬광",
+      "sourceId": 8928,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:8929",
+      "en": "Moonfire",
+      "ko": "달빛섬광",
+      "sourceId": 8929,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:8949",
+      "en": "Starfire",
+      "ko": "별빛섬광",
+      "sourceId": 8949,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:8950",
+      "en": "Starfire",
+      "ko": "별빛섬광",
+      "sourceId": 8950,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:8951",
+      "en": "Starfire",
+      "ko": "별빛섬광",
+      "sourceId": 8951,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:9833",
+      "en": "Moonfire",
+      "ko": "달빛섬광",
+      "sourceId": 9833,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:9834",
+      "en": "Moonfire",
+      "ko": "달빛섬광",
+      "sourceId": 9834,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:9875",
+      "en": "Starfire",
+      "ko": "별빛섬광",
+      "sourceId": 9875,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:10395",
+      "en": "Healing Wave",
+      "ko": "치유의 물결",
+      "sourceId": 10395,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:10396",
+      "en": "Healing Wave",
+      "ko": "치유의 물결",
+      "sourceId": 10396,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:10461",
+      "en": "Healing Stream",
+      "ko": "치유의 물결",
+      "sourceId": 10461,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:10463",
+      "en": "Healing Stream Totem",
+      "ko": "치유의 토템",
+      "sourceId": 10463,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:10466",
+      "en": "Lesser Healing Wave",
+      "ko": "하급 치유의 물결",
+      "sourceId": 10466,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:10467",
+      "en": "Lesser Healing Wave",
+      "ko": "하급 치유의 물결",
+      "sourceId": 10467,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:10468",
+      "en": "Lesser Healing Wave",
+      "ko": "하급 치유의 물결",
+      "sourceId": 10468,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:10622",
+      "en": "Chain Heal",
+      "ko": "연쇄 치유",
+      "sourceId": 10622,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:10623",
+      "en": "Chain Heal",
+      "ko": "연쇄 치유",
+      "sourceId": 10623,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:13549",
+      "en": "Serpent Sting",
+      "ko": "독사 쐐기",
+      "sourceId": 13549,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:13550",
+      "en": "Serpent Sting",
+      "ko": "독사 쐐기",
+      "sourceId": 13550,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:13551",
+      "en": "Serpent Sting",
+      "ko": "독사 쐐기",
+      "sourceId": 13551,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:13552",
+      "en": "Serpent Sting",
+      "ko": "독사 쐐기",
+      "sourceId": 13552,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:13553",
+      "en": "Serpent Sting",
+      "ko": "독사 쐐기",
+      "sourceId": 13553,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:13554",
+      "en": "Serpent Sting",
+      "ko": "독사 쐐기",
+      "sourceId": 13554,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:13795",
+      "en": "Immolation Trap",
+      "ko": "제물의 덫",
+      "sourceId": 13795,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:13813",
+      "en": "Explosive Trap",
+      "ko": "폭발의 덫",
+      "sourceId": 13813,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:14260",
+      "en": "Raptor Strike",
+      "ko": "랩터의 일격",
+      "sourceId": 14260,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:14261",
+      "en": "Raptor Strike",
+      "ko": "랩터의 일격",
+      "sourceId": 14261,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:14262",
+      "en": "Raptor Strike",
+      "ko": "랩터의 일격",
+      "sourceId": 14262,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:14263",
+      "en": "Raptor Strike",
+      "ko": "랩터의 일격",
+      "sourceId": 14263,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:14264",
+      "en": "Raptor Strike",
+      "ko": "랩터의 일격",
+      "sourceId": 14264,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:14265",
+      "en": "Raptor Strike",
+      "ko": "랩터의 일격",
+      "sourceId": 14265,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:14267",
+      "en": "Wing Clip",
+      "ko": "날개 절단",
+      "sourceId": 14267,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:14269",
+      "en": "Mongoose Bite",
+      "ko": "살쾡이의 이빨",
+      "sourceId": 14269,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:14270",
+      "en": "Mongoose Bite",
+      "ko": "살쾡이의 이빨",
+      "sourceId": 14270,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:14294",
+      "en": "Volley",
+      "ko": "연발 사격",
+      "sourceId": 14294,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:14302",
+      "en": "Immolation Trap",
+      "ko": "제물의 덫",
+      "sourceId": 14302,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:14303",
+      "en": "Immolation Trap",
+      "ko": "제물의 덫",
+      "sourceId": 14303,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:14304",
+      "en": "Immolation Trap",
+      "ko": "제물의 덫",
+      "sourceId": 14304,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:14316",
+      "en": "Explosive Trap",
+      "ko": "폭발의 덫",
+      "sourceId": 14316,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:16814",
+      "en": "Starlight Wrath",
+      "ko": "별빛 천벌",
+      "sourceId": 16814,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:16821",
+      "en": "Moon and Stars",
+      "ko": "달과 별",
+      "sourceId": 16821,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:16914",
+      "en": "Hurricane",
+      "ko": "허리케인",
+      "sourceId": 16914,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:17401",
+      "en": "Hurricane",
+      "ko": "허리케인",
+      "sourceId": 17401,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:19434",
+      "en": "Aimed Shot",
+      "ko": "조준 사격",
+      "sourceId": 19434,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:20900",
+      "en": "Aimed Shot",
+      "ko": "조준 사격",
+      "sourceId": 20900,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:20901",
+      "en": "Aimed Shot",
+      "ko": "조준 사격",
+      "sourceId": 20901,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:20902",
+      "en": "Aimed Shot",
+      "ko": "조준 사격",
+      "sourceId": 20902,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:20903",
+      "en": "Aimed Shot",
+      "ko": "조준 사격",
+      "sourceId": 20903,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:21943",
+      "en": "Gloves of the Greatfather",
+      "ko": "겨울 할아버지 장갑",
+      "sourceId": 21943,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:24974",
+      "en": "Insect Swarm",
+      "ko": "곤충 떼",
+      "sourceId": 24974,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:24975",
+      "en": "Insect Swarm",
+      "ko": "곤충 떼",
+      "sourceId": 24975,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:24976",
+      "en": "Insect Swarm",
+      "ko": "곤충 떼",
+      "sourceId": 24976,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:25357",
+      "en": "Healing Wave",
+      "ko": "치유의 물결",
+      "sourceId": 25357,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:428424",
+      "en": "Phoenix Bindings",
+      "ko": "불사조 손목띠",
+      "sourceId": 428424,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:1239242",
+      "en": "Riptide",
+      "ko": "성난 해일",
+      "sourceId": 1239242,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:1239243",
+      "en": "Riptide",
+      "ko": "성난 해일",
+      "sourceId": 1239243,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:1278965",
+      "en": "Hurricane",
+      "ko": "허리케인",
+      "sourceId": 1278965,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:1278968",
+      "en": "Hurricane",
+      "ko": "허리케인",
+      "sourceId": 1278968,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:1279719",
+      "en": "Volley",
+      "ko": "연발 사격",
+      "sourceId": 1279719,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:1279721",
+      "en": "Volley",
+      "ko": "연발 사격",
+      "sourceId": 1279721,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "spell:1329285",
+      "en": "Boot Knife",
+      "ko": "장화 칼",
+      "sourceId": 1329285,
+      "category": "spell",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "item:12450",
+      "en": "Juju Flurry",
+      "ko": "돌풍의 부적",
+      "sourceId": 12450,
+      "category": "item",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "item:20520",
+      "en": "Dark Rune",
+      "ko": "암흑의 룬",
+      "sourceId": 20520,
+      "category": "item",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "item:21177",
+      "en": "Symbol of Kings",
+      "ko": "왕의 징표",
+      "sourceId": 21177,
+      "category": "item",
+      "method": "Forever DB2 1.60.1.71427",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "key": "item:278212",
+      "en": "Mantle of the Greatstag",
+      "ko": "큰사슴의 어깨덧옷",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278212,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278215",
+      "en": "Drape of the Black Thorn",
+      "ko": "검은 가시의 외투",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278215,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278509",
+      "en": "Vest of the Lightless Sky",
+      "ko": "빛 없는 하늘의 조끼",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278509,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278207",
+      "en": "Ironoak Breastplate",
+      "ko": "무쇠참나무 가슴보호갑",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278207,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278213",
+      "en": "Stormroot Bindings",
+      "ko": "폭풍뿌리 손목띠",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278213,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278210",
+      "en": "Moonwake Bands",
+      "ko": "달의 자취 손목매듭",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278210,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278496",
+      "en": "Starbreaker Gauntlets",
+      "ko": "별파괴자 건틀릿",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278496,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278204",
+      "en": "Wildkeeper's Cord",
+      "ko": "야생지기의 장식끈",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278204,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278211",
+      "en": "Grovewalker Treads",
+      "ko": "숲방랑자 발보호대",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278211,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278214",
+      "en": "Rootbreaker Boots",
+      "ko": "뿌리파괴자 장화",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278214,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278237",
+      "en": "Mask of Festering Madness",
+      "ko": "곪아가는 광기의 복면",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278237,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278247",
+      "en": "Hood of Twisted Renewal",
+      "ko": "뒤틀린 재생의 두건",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278247,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278271",
+      "en": "Seed of Unreason",
+      "ko": "부조리의 씨앗",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278271,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278270",
+      "en": "Decayer's Drape",
+      "ko": "부패자의 외투",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278270,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278251",
+      "en": "Blightbark Hauberk",
+      "ko": "역병껍질 갑옷",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278251,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278236",
+      "en": "Robe of Withered Boughs",
+      "ko": "시든 가지의 로브",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278236,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:279486",
+      "en": "Dynastic Breastplate",
+      "ko": "왕조의 가슴보호갑",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 279486,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278250",
+      "en": "Sporebloom Bracers",
+      "ko": "포자꽃 팔보호구",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278250,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:279485",
+      "en": "Gloves of Unbound Thought",
+      "ko": "속박 풀린 사념의 장갑",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 279485,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278497",
+      "en": "Cord of Ancient Burden",
+      "ko": "고대의 번뇌 장식끈",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278497,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278248",
+      "en": "Leggings of Forgotten Duty",
+      "ko": "잊힌 책무의 다리보호구",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278248,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278511",
+      "en": "Kaldorei Resistance Leggings",
+      "ko": "칼도레이 저항군 다리보호구",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278511,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278238",
+      "en": "Thornrot Treads",
+      "ko": "부패가시 발보호대",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278238,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278253",
+      "en": "Fallen Grove Sabatons",
+      "ko": "몰락한 숲의 발덮개",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278253,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278216",
+      "en": "Bulwark of Lost Seasons",
+      "ko": "잃어버린 계절의 보루",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278216,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278258",
+      "en": "Greathelm of the Colossus",
+      "ko": "거신의 철갑투구",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278258,
+      "method": "Forever 1.0.68 + KR raid table · stats"
+    },
+    {
+      "key": "item:278263",
+      "en": "Spritewing Mantle",
+      "ko": "요마날개 어깨덧옷",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278263,
+      "method": "Forever 1.0.68 + KR raid table · stats"
+    },
+    {
+      "key": "item:278526",
+      "en": "Pauldrons of Zin-Azshari",
+      "ko": "진아즈샤리의 견갑",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278526,
+      "method": "Forever 1.0.68 + KR raid table · stats"
+    },
+    {
+      "key": "item:278259",
+      "en": "Phantom Commander Cloak",
+      "ko": "유령 사령관의 망토",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278259,
+      "method": "Forever 1.0.68 + KR raid table · stats"
+    },
+    {
+      "key": "item:278539",
+      "en": "Astral Veil",
+      "ko": "천공의 장막",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278539,
+      "method": "Forever 1.0.68 + KR raid table · stats"
+    },
+    {
+      "key": "item:278255",
+      "en": "Echoesworn Brigandine",
+      "ko": "메아리서약 사슬리벳 갑옷",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278255,
+      "method": "Forever 1.0.68 + KR raid table · stats"
+    },
+    {
+      "key": "item:278257",
+      "en": "Spiritbound Wristguards",
+      "ko": "영혼결속 손목보호구",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278257,
+      "method": "Forever 1.0.68 + KR raid table · stats"
+    },
+    {
+      "key": "item:278264",
+      "en": "Vaelorian's Clutches",
+      "ko": "바엘로리안의 손아귀",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278264,
+      "method": "Forever 1.0.68 + KR raid table · stats"
+    },
+    {
+      "key": "item:278256",
+      "en": "Belt of Endless Marches",
+      "ko": "끝없는 행군의 허리띠",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278256,
+      "method": "Forever 1.0.68 + KR raid table · stats"
+    },
+    {
+      "key": "item:279489",
+      "en": "Starcaller Cord",
+      "ko": "별소환사 장식끈",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 279489,
+      "method": "Forever 1.0.68 + KR raid table · stats"
+    },
+    {
+      "key": "item:278268",
+      "en": "Girdle of Living Granite",
+      "ko": "살아 있는 화강암의 요대",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278268,
+      "method": "Forever 1.0.68 + KR raid table · stats"
+    },
+    {
+      "key": "item:278520",
+      "en": "Moonscribe Trousers",
+      "ko": "달빛 서기의 긴바지",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278520,
+      "method": "Forever 1.0.68 + KR raid table · stats"
+    },
+    {
+      "key": "item:278267",
+      "en": "Legguards of the Last Stand",
+      "ko": "최후의 저항 다리보호대",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278267,
+      "method": "Forever 1.0.68 + KR raid table · stats"
+    },
+    {
+      "key": "item:278266",
+      "en": "Legionstriders",
+      "ko": "군단 디딤장화",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278266,
+      "method": "Forever 1.0.68 + KR raid table · stats"
+    },
+    {
+      "key": "item:278254",
+      "en": "Footwraps of the Fallen Watch",
+      "ko": "전사한 경계자의 발등싸개",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278254,
+      "method": "Forever 1.0.68 + KR raid table · stats"
+    },
+    {
+      "key": "item:278269",
+      "en": "Basaltus' Seal",
+      "ko": "바살투스의 인장",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278269,
+      "method": "Forever 1.0.68 + KR raid table · stats"
+    },
+    {
+      "key": "item:278273",
+      "en": "Roostkeeper's Visage",
+      "ko": "횃대지기의 안면",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278273,
+      "method": "Forever 1.0.68 + KR raid table · stats"
+    },
+    {
+      "key": "item:278280",
+      "en": "Tempestwing Circlet",
+      "ko": "폭풍날개 머리장식",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278280,
+      "method": "Forever 1.0.68 + KR raid table · stats"
+    },
+    {
+      "key": "item:278546",
+      "en": "Shockseed Amulet",
+      "ko": "전격씨앗 아뮬렛",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278546,
+      "method": "Forever 1.0.68 + KR raid table · stats"
+    },
+    {
+      "key": "item:278298",
+      "en": "Skywarden Pendant",
+      "ko": "하늘감시관 펜던트",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278298,
+      "method": "Forever 1.0.68 + KR raid table · stats"
+    },
+    {
+      "key": "item:278297",
+      "en": "Thundercrest Pauldrons",
+      "ko": "천둥벼슬 견갑",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278297,
+      "method": "Forever 1.0.68 + KR raid table · stats"
+    },
+    {
+      "key": "item:278275",
+      "en": "Cuirass of the Broken Oath",
+      "ko": "깨어진 서약의 흉갑",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278275,
+      "method": "Forever 1.0.68 + KR raid table · stats"
+    },
+    {
+      "key": "item:278296",
+      "en": "Aerieguard Breastplate",
+      "ko": "둥지수호자 가슴보호갑",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278296,
+      "method": "Forever 1.0.68 + KR raid table · stats"
+    },
+    {
+      "key": "item:278537",
+      "en": "Great-Horn Gauntlets",
+      "ko": "거대뿔 건틀릿",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278537,
+      "method": "Forever 1.0.68 + KR raid table · stats"
+    },
+    {
+      "key": "item:278277",
+      "en": "Huntmaster's Gauntlets",
+      "ko": "사냥지배자의 건틀릿",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278277,
+      "method": "Forever 1.0.68 + KR raid table · stats"
+    },
+    {
+      "key": "item:278295",
+      "en": "Girdle of Soothing Winds",
+      "ko": "위안의 바람 요대",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278295,
+      "method": "Forever 1.0.68 + KR raid table · stats"
+    },
+    {
+      "key": "item:278272",
+      "en": "Belt of Restorative Gales",
+      "ko": "회복의 돌풍 허리띠",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278272,
+      "method": "Forever 1.0.68 + KR raid table · stats"
+    },
+    {
+      "key": "item:278294",
+      "en": "Dusksong Dungarees",
+      "ko": "황혼노래 작업복",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278294,
+      "method": "Forever 1.0.68 + KR raid table · stats"
+    },
+    {
+      "key": "item:278274",
+      "en": "Summitrider Footpads",
+      "ko": "정상기수 발보호구",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278274,
+      "method": "Forever 1.0.68 + KR raid table · stats"
+    },
+    {
+      "key": "item:278547",
+      "en": "Nighthunt Signet",
+      "ko": "밤의 사냥 인장",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278547,
+      "method": "Forever 1.0.68 + KR raid table · stats"
+    },
+    {
+      "key": "item:278417",
+      "en": "Helm of the Murkwatch",
+      "ko": "진창감시 투구",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278417,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278425",
+      "en": "Patient Terror Pauldrons",
+      "ko": "인내하는 공포의 견갑",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278425,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278422",
+      "en": "Gloomhide Chestguard",
+      "ko": "암울가죽 가슴보호대",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278422,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278420",
+      "en": "Robe of Unseen Whispers",
+      "ko": "보이지 않는 속삭임의 로브",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278420,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278510",
+      "en": "Thunderwake Handguards",
+      "ko": "천둥의 자취 손보호대",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278510,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278413",
+      "en": "Mirewoven Mitts",
+      "ko": "수렁매듭 반장갑",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278413,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278416",
+      "en": "Belt of Faded Steps",
+      "ko": "희미해진 발자취의 허리띠",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278416,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278414",
+      "en": "Miststalker Leggings",
+      "ko": "안개추적자 다리보호구",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278414,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278503",
+      "en": "Boots of Hidden Tracks",
+      "ko": "감춰진 자취의 장화",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278503,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278432",
+      "en": "Helm of the Empty Vessel",
+      "ko": "빈 그릇의 투구",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278432,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278442",
+      "en": "Sunken Spaulders",
+      "ko": "가라앉은 어깨덮개",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278442,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278431",
+      "en": "Pauldrons of the Hollow God",
+      "ko": "텅 빈 신의 견갑",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278431,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278435",
+      "en": "Bands of the Abyss",
+      "ko": "심연의 손목매듭",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278435,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278434",
+      "en": "Specterskin Bracers",
+      "ko": "망령가죽 팔보호구",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278434,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278545",
+      "en": "Dawnbloom Bracers",
+      "ko": "새벽꽃 팔보호구",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278545,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278430",
+      "en": "Rothide Handguards",
+      "ko": "썩은가죽 손보호대",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278430,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278438",
+      "en": "Soulwake Gauntlets",
+      "ko": "영혼의 자취 건틀릿",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278438,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278428",
+      "en": "Cincture of Possession",
+      "ko": "빙의의 덧띠",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278428,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:279491",
+      "en": "Stagspeaker Sash",
+      "ko": "수사슴교감자의 장식띠",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 279491,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278436",
+      "en": "Leggings of Borrowed Flesh",
+      "ko": "빌린 살점의 다리보호구",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278436,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:279492",
+      "en": "Boots of Gentle Rain",
+      "ko": "보슬비 장화",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 279492,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278439",
+      "en": "Monolith Sabatons",
+      "ko": "비석 발덮개",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278439,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278433",
+      "en": "Loop of Lingering Echoes",
+      "ko": "맴도는 메아리의 실반지",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278433,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278450",
+      "en": "Phantomspeaker Mask",
+      "ko": "망령교감자의 가면",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278450,
+      "method": "Forever 1.0.68 + KR raid table · stats"
+    },
+    {
+      "key": "item:278449",
+      "en": "Tunic of the Restless",
+      "ko": "잠들지 못하는 자의 튜닉",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278449,
+      "method": "Forever 1.0.68 + KR raid table · stats"
+    },
+    {
+      "key": "item:278445",
+      "en": "Vambraces of Bound Spirit",
+      "ko": "결속된 영혼의 완갑",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278445,
+      "method": "Forever 1.0.68 + KR raid table · stats"
+    },
+    {
+      "key": "item:278474",
+      "en": "Legplates of Mourning",
+      "ko": "애도의 다리갑옷",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278474,
+      "method": "Forever 1.0.68 + KR raid table · stats"
+    },
+    {
+      "key": "item:278318",
+      "en": "Headdress of Enduring Faith",
+      "ko": "굳건한 신념의 머리장식",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278318,
+      "method": "Forever 1.0.68 + KR raid table · stats"
+    },
+    {
+      "key": "item:278315",
+      "en": "Helm of the Unbreakable",
+      "ko": "불굴의 투구",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278315,
+      "method": "Forever 1.0.68 + KR raid table · stats"
+    },
+    {
+      "key": "item:278312",
+      "en": "Frozen Shoulderpads",
+      "ko": "얼어붙은 어깨덧대",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278312,
+      "method": "Forever 1.0.68 + KR raid table · stats"
+    },
+    {
+      "key": "item:278317",
+      "en": "Shroud of Vitality",
+      "ko": "활력의 외투",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278317,
+      "method": "Forever 1.0.68 + KR raid table · stats"
+    },
+    {
+      "key": "item:278544",
+      "en": "Wildfang Chainmail",
+      "ko": "야생송곳니 쇠사슬갑옷",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278544,
+      "method": "Forever 1.0.68 + KR raid table · stats"
+    },
+    {
+      "key": "item:278541",
+      "en": "Vest of Unshackled Beasts",
+      "ko": "속박 풀린 야수들의 조끼",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278541,
+      "method": "Forever 1.0.68 + KR raid table · stats"
+    },
+    {
+      "key": "item:278321",
+      "en": "Snowdrift Bindings",
+      "ko": "눈더미 손목띠",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278321,
+      "method": "Forever 1.0.68 + KR raid table · stats"
+    },
+    {
+      "key": "item:278322",
+      "en": "Bearclaw Bracers",
+      "ko": "곰발톱 팔보호구",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278322,
+      "method": "Forever 1.0.68 + KR raid table · stats"
+    },
+    {
+      "key": "item:278320",
+      "en": "Waistband of Ala'ro",
+      "ko": "알라로의 허리보호띠",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278320,
+      "method": "Forever 1.0.68 + KR raid table · stats"
+    },
+    {
+      "key": "item:278319",
+      "en": "Leggings of the White Summit",
+      "ko": "하얀 정상의 다리보호구",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278319,
+      "method": "Forever 1.0.68 + KR raid table · stats"
+    },
+    {
+      "key": "item:278480",
+      "en": "Foreststalker Treads",
+      "ko": "숲추적자 발보호대",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278480,
+      "method": "Forever 1.0.68 + KR raid table · stats"
+    },
+    {
+      "key": "item:278524",
+      "en": "Moon Guard Warhelm",
+      "ko": "달빛 수호자 전쟁투구",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278524,
+      "method": "Forever 1.0.68 + KR raid table · stats"
+    },
+    {
+      "key": "item:278302",
+      "en": "Crown of the Crescent Hunt",
+      "ko": "초승달 사냥의 왕관",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278302,
+      "method": "Forever 1.0.68 + KR raid table · stats"
+    },
+    {
+      "key": "item:279487",
+      "en": "Shoulders of the First Priestess",
+      "ko": "초대 여사제의 어깨보호구",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 279487,
+      "method": "Forever 1.0.68 + KR raid table · stats"
+    },
+    {
+      "key": "item:278307",
+      "en": "Starshaper Vestments",
+      "ko": "별을 빚는 자의 예복",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278307,
+      "method": "Forever 1.0.68 + KR raid table · stats"
+    },
+    {
+      "key": "item:278300",
+      "en": "Astral Bindings",
+      "ko": "천공의 손목띠",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278300,
+      "method": "Forever 1.0.68 + KR raid table · stats"
+    },
+    {
+      "key": "item:278309",
+      "en": "Starfall Leggings",
+      "ko": "별똥별 다리보호구",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278309,
+      "method": "Forever 1.0.68 + KR raid table · stats"
+    },
+    {
+      "key": "item:278306",
+      "en": "Moonstep Slippers",
+      "ko": "달걸음 끌신",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278306,
+      "method": "Forever 1.0.68 + KR raid table · stats"
+    },
+    {
+      "key": "item:278311",
+      "en": "Ring of Last Light",
+      "ko": "마지막 빛의 반지",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278311,
+      "method": "Forever 1.0.68 + KR raid table · stats"
+    },
+    {
+      "key": "item:278410",
+      "en": "Spaulders of the King's Hunt",
+      "ko": "왕의 사냥 어깨덮개",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278410,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278412",
+      "en": "Cloak of the Unerring",
+      "ko": "백발백중의 망토",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278412,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278390",
+      "en": "Godhunter Grips",
+      "ko": "신 사냥꾼의 손장갑",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278390,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:279488",
+      "en": "Nightsaber Leggings",
+      "ko": "흑호 다리보호구",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 279488,
+      "method": "Forever 1.0.68 + KR raid table · stats"
+    },
+    {
+      "key": "item:278443",
+      "en": "Leggings of Ancient Council",
+      "ko": "고대 의회의 다리보호구",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278443,
+      "method": "Forever 1.0.68 + KR raid table · stats"
+    },
+    {
+      "key": "item:278456",
+      "en": "Rootbinder's Boots",
+      "ko": "뿌리결속자의 장화",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278456,
+      "method": "Forever 1.0.68 + KR raid table · stats"
+    },
+    {
+      "key": "item:278409",
+      "en": "Ashleaf Treads",
+      "ko": "잿빛잎 발보호대",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278409,
+      "method": "Forever 1.0.68 + KR raid table · stats"
+    },
+    {
+      "key": "item:278394",
+      "en": "Drake Root Pauldrons",
+      "ko": "비룡뿌리 견갑",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278394,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278429",
+      "en": "Dreambound Husk",
+      "ko": "꿈결속 껍질",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278429,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278473",
+      "en": "Sky-Shorn Bracers",
+      "ko": "갈라진 하늘의 팔보호구",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278473,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278464",
+      "en": "Gloves of Bitter Service",
+      "ko": "고된 복무의 장갑",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278464,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278405",
+      "en": "Despair's End",
+      "ko": "절망의 끝",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278405,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:279517",
+      "en": "Frost Giant Belt",
+      "ko": "서리 거인의 허리띠",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 279517,
+      "method": "Forever 1.0.68 + KR raid table · stats"
+    },
+    {
+      "key": "item:278615",
+      "en": "Crown of the Hollow Queen",
+      "ko": "공허한 여왕의 왕관",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278615,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278607",
+      "en": "Auroral Epaulets",
+      "ko": "서광의 견장",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278607,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:18204",
+      "en": "Eskhandar's Pelt",
+      "ko": "에스칸다르의 모피",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 18204,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278657",
+      "en": "Deepwell Armguards",
+      "ko": "깊은우물 손목보호대",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278657,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278616",
+      "en": "Winterhide Cinch",
+      "ko": "겨울가죽 허리끈",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278616,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278936",
+      "en": "Mask of the Dreadmother",
+      "ko": "공포어미의 복면",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278936,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278660",
+      "en": "Twin Fang Mantle",
+      "ko": "쌍송곳니 어깨덧옷",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278660,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278942",
+      "en": "Gravesilk Mantle",
+      "ko": "무덤비단 어깨덧옷",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278942,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278935",
+      "en": "Scarletfang Vest",
+      "ko": "진홍빛 송곳니 조끼",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278935,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278938",
+      "en": "Venomclasp Gauntlets",
+      "ko": "맹독죔쇠 건틀릿",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278938,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278659",
+      "en": "Webwoven Sash",
+      "ko": "그물엮음 장식띠",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278659,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278934",
+      "en": "Dreadspun Legwraps",
+      "ko": "공포로 자아낸 다리싸개",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278934,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278939",
+      "en": "The Hanging Thread",
+      "ko": "매달린 실",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278939,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278959",
+      "en": "Skyhowl Spaulder",
+      "ko": "하늘울음 어깨덮개",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278959,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278962",
+      "en": "Omenfur Pelt",
+      "ko": "불길털 모피",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278962,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:279497",
+      "en": "Warbelt of the Wildlord",
+      "ko": "야생군주의 전쟁허리띠",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 279497,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278929",
+      "en": "Moonmist Mask",
+      "ko": "달안개 복면",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278929,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278933",
+      "en": "Riptide Pendant",
+      "ko": "성난 해일 펜던트",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278933,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278931",
+      "en": "Breastplate of the Drowned Moon",
+      "ko": "물에 잠긴 달의 가슴보호갑",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278931,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278928",
+      "en": "Manaflow Bracers",
+      "ko": "마나흐름 팔보호구",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278928,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:279495",
+      "en": "Leggings of Overwhelming Power",
+      "ko": "압도적인 힘의 다리보호구",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 279495,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278932",
+      "en": "Undertow Legplates",
+      "ko": "역류의 다리갑옷",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278932,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278930",
+      "en": "Stillwater Striders",
+      "ko": "고요한 수면의 성큼장화",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278930,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278662",
+      "en": "Garb of Endless Gleam",
+      "ko": "끝없는 광채의 의복",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278662,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:279494",
+      "en": "Vambraces of Echoing Stone",
+      "ko": "메아리치는 돌의 완갑",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 279494,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278918",
+      "en": "Gemcutter's Grips",
+      "ko": "보석세공인의 손장갑",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278918,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278663",
+      "en": "Cabochon-Stitched Leggings",
+      "ko": "둥근 보석을 박은 다리보호구",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278663,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278920",
+      "en": "Talusguard Legplates",
+      "ko": "산비탈 경계 다리갑옷",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278920,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278919",
+      "en": "Pulsewalker Boots",
+      "ko": "파동방랑자 장화",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278919,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278921",
+      "en": "Ring of Violet Diamonds",
+      "ko": "보랏빛 다이아몬드 반지",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278921,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278658",
+      "en": "Crystalline Rampart",
+      "ko": "수정 방벽 방패",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278658,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:18205",
+      "en": "Eskhandar's Collar",
+      "ko": "에스칸다르의 목줄",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 18205,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:17078",
+      "en": "Sapphiron Drape",
+      "ko": "사피론 망토",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 17078,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:18813",
+      "en": "Ring of Binding",
+      "ko": "결속의 반지",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 18813,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:17064",
+      "en": "Shard of the Scale",
+      "ko": "비늘의 파편",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 17064,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:17067",
+      "en": "Ancient Cornerstone Grimoire",
+      "ko": "고대의 흑마법서",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 17067,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278202",
+      "en": "Dreampiercer",
+      "ko": "꿈관통창",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278202,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278217",
+      "en": "Wyr'raendor, the Rotcleaver",
+      "ko": "위르라엔도르 - 부패의 분쇄기",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278217,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:280206",
+      "en": "Abysswalker Greathammer",
+      "ko": "심연방랑자 거대망치",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280206,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278228",
+      "en": "Halberd of Regret",
+      "ko": "후회의 미늘창",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278228,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278229",
+      "en": "Soulrip Staff",
+      "ko": "영혼 해체의 지팡이",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278229,
+      "method": "Forever 1.0.68 + KR raid table · stats"
+    },
+    {
+      "key": "item:278664",
+      "en": "Gallowsbough",
+      "ko": "교수대 가지",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278664,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278669",
+      "en": "Blackmaw Chopper",
+      "ko": "검은아귀 절단도끼",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278669,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278661",
+      "en": "Hexcalibur",
+      "ko": "헥스칼리버",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278661,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278614",
+      "en": "Strataspike",
+      "ko": "지층쐐기",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278614,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278209",
+      "en": "Bandalar's Grasp",
+      "ko": "반달라의 손아귀",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278209,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:18202",
+      "en": "Eskhandar's Left Claw",
+      "ko": "에스칸다르의 왼발톱",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 18202,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278218",
+      "en": "Rumination",
+      "ko": "묵상",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278218,
+      "method": "Forever 1.0.68 + KR raid table · stats"
+    },
+    {
+      "key": "item:278220",
+      "en": "Stormwraith's Talon",
+      "ko": "폭풍망령의 갈퀴발톱",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278220,
+      "method": "Forever 1.0.68 + KR raid table · stats"
+    },
+    {
+      "key": "item:278227",
+      "en": "Dreadmire Hatchet",
+      "ko": "공포수렁 손도끼",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278227,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278222",
+      "en": "Beastbreaker",
+      "ko": "야수파괴자",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278222,
+      "method": "Forever 1.0.68 + KR raid table · stats"
+    },
+    {
+      "key": "item:278221",
+      "en": "Eventide Blade",
+      "ko": "어스름 칼날",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278221,
+      "method": "Forever 1.0.68 + KR raid table · stats"
+    },
+    {
+      "key": "item:278447",
+      "en": "Sacred Glade Talwar",
+      "ko": "신성한 숲 탈와르",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278447,
+      "method": "Forever 1.0.68 + KR raid table · stats"
+    },
+    {
+      "key": "item:278454",
+      "en": "Astralthorn Dagger",
+      "ko": "천공가시 단검",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278454,
+      "method": "Forever 1.0.68 + KR raid table · stats"
+    },
+    {
+      "key": "item:278555",
+      "en": "Deepscar Knucklebreaker",
+      "ko": "깊은흉터 손마디분쇄기",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278555,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278668",
+      "en": "The Tangleclaw",
+      "ko": "덩굴발톱",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278668,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:17068",
+      "en": "Deathbringer",
+      "ko": "죽음의 인도자",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 17068,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:17075",
+      "en": "Vis'kag the Bloodletter",
+      "ko": "혈문도 비스카그",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 17075,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278260",
+      "en": "Wraithfang Knives",
+      "ko": "망령송곳니 단검",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278260,
+      "method": "Forever 1.0.68 + KR raid table · stats"
+    },
+    {
+      "key": "item:278219",
+      "en": "Featherstorm Longbow",
+      "ko": "깃털폭풍 장궁",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278219,
+      "method": "Forever 1.0.68 + KR raid table · stats"
+    },
+    {
+      "key": "item:278226",
+      "en": "Wand of Forgotten Wails",
+      "ko": "잊힌 통곡의 마법봉",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278226,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278305",
+      "en": "Wand of Pale Light",
+      "ko": "창백한 빛의 마법봉",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278305,
+      "method": "Forever 1.0.68 + KR raid table · stats"
+    },
+    {
+      "key": "item:278666",
+      "en": "Crystalstring Hornbow",
+      "ko": "수정시위 뿔활",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278666,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:278667",
+      "en": "Sorrow's Reflection",
+      "ko": "슬픔의 반영",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278667,
+      "method": "Forever 1.0.68 + KR raid table · boss"
+    },
+    {
+      "key": "item:280877",
+      "en": "Grimstitch Mask",
+      "ko": "섬뜩하게 꿰맨 복면",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280877,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280876",
+      "en": "Grimstitch Spaulders",
+      "ko": "섬뜩하게 꿰맨 어깨덮개",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280876,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280879",
+      "en": "Grimstitch Chestpiece",
+      "ko": "섬뜩하게 꿰맨 가슴보호구",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280879,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280875",
+      "en": "Grimstitch Gloves",
+      "ko": "섬뜩하게 꿰맨 장갑",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280875,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280872",
+      "en": "Grimstitch Pants",
+      "ko": "섬뜩하게 꿰맨 바지",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280872,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280878",
+      "en": "Grimstitch Boots",
+      "ko": "섬뜩하게 꿰맨 장화",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280878,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280986",
+      "en": "Grovekeeper Headdress",
+      "ko": "숲지기 머리장식",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280986,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280987",
+      "en": "Grovekeeper Spaulders",
+      "ko": "숲지기 어깨덮개",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280987,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280988",
+      "en": "Grovekeeper Armor",
+      "ko": "숲지기 갑옷",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280988,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280991",
+      "en": "Grovekeeper Gauntlets",
+      "ko": "숲지기 건틀릿",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280991,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280989",
+      "en": "Grovekeeper Leggings",
+      "ko": "숲지기 다리보호구",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280989,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280990",
+      "en": "Grovekeeper Treads",
+      "ko": "숲지기 발보호대",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280990,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280992",
+      "en": "Grovekeeper Antlers",
+      "ko": "숲지기 뿔투구",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280992,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280993",
+      "en": "Grovekeeper Mantle",
+      "ko": "숲지기 어깨덧옷",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280993,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280994",
+      "en": "Grovekeeper Leathers",
+      "ko": "숲지기 가죽옷",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280994,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280997",
+      "en": "Grovekeeper Mitts",
+      "ko": "숲지기 반장갑",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280997,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280995",
+      "en": "Grovekeeper Kilt",
+      "ko": "숲지기 킬트",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280995,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280996",
+      "en": "Grovekeeper Sandals",
+      "ko": "숲지기 덧신",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280996,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280977",
+      "en": "Grovekeeper Cover",
+      "ko": "숲지기 머리덮개",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280977,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280976",
+      "en": "Grovekeeper Pauldrons",
+      "ko": "숲지기 견갑",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280976,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280974",
+      "en": "Grovekeeper Chestguard",
+      "ko": "숲지기 가슴보호대",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280974,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280965",
+      "en": "Grovekeeper Handguards",
+      "ko": "숲지기 손보호대",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280965,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280971",
+      "en": "Grovekeeper Legguards",
+      "ko": "숲지기 다리보호대",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280971,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280967",
+      "en": "Grovekeeper Boots",
+      "ko": "숲지기 장화",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280967,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280998",
+      "en": "Grovekeeper Cowl",
+      "ko": "숲지기 수도두건",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280998,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280999",
+      "en": "Grovekeeper Shoulderpads",
+      "ko": "숲지기 어깨덧대",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280999,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:281000",
+      "en": "Grovekeeper Vest",
+      "ko": "숲지기 조끼",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 281000,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:281003",
+      "en": "Grovekeeper Grips",
+      "ko": "숲지기 손장갑",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 281003,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:281001",
+      "en": "Grovekeeper Trousers",
+      "ko": "숲지기 긴바지",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 281001,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:281002",
+      "en": "Grovekeeper Stompers",
+      "ko": "숲지기 디딤장화",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 281002,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280455",
+      "en": "Manaflare Crown",
+      "ko": "마나섬광 왕관",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280455,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280454",
+      "en": "Manaflare Mantle",
+      "ko": "마나섬광 어깨덧옷",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280454,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280451",
+      "en": "Manaflare Gloves",
+      "ko": "마나섬광 장갑",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280451,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280453",
+      "en": "Manaflare Pants",
+      "ko": "마나섬광 바지",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280453,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280452",
+      "en": "Manaflare Boots",
+      "ko": "마나섬광 장화",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280452,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280898",
+      "en": "Wildstalker's Helm",
+      "ko": "야생추적자 투구",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280898,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280897",
+      "en": "Wildstalker's Spaulders",
+      "ko": "야생추적자 어깨덮개",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280897,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280896",
+      "en": "Wildstalker's Breastplate",
+      "ko": "야생추적자 가슴보호갑",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280896,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280893",
+      "en": "Wildstalker's Gauntlets",
+      "ko": "야생추적자 건틀릿",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280893,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280895",
+      "en": "Wildstalker's Legguards",
+      "ko": "야생추적자 다리보호대",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280895,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280894",
+      "en": "Wildstalker's Greaves",
+      "ko": "야생추적자 경갑",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280894,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280918",
+      "en": "Halo of Conviction",
+      "ko": "신념의 후광",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280918,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280917",
+      "en": "Pauldrons of Conviction",
+      "ko": "신념의 견갑",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280917,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280913",
+      "en": "Handguards of Conviction",
+      "ko": "신념의 손보호대",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280913,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280915",
+      "en": "Leggings of Conviction",
+      "ko": "신념의 다리보호구",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280915,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280914",
+      "en": "Boots of Conviction",
+      "ko": "신념의 장화",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280914,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280924",
+      "en": "Crown of Conviction",
+      "ko": "신념의 왕관",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280924,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280923",
+      "en": "Mantle of Conviction",
+      "ko": "신념의 어깨덧옷",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280923,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280920",
+      "en": "Gloves of Conviction",
+      "ko": "신념의 장갑",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280920,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280922",
+      "en": "Pants of Conviction",
+      "ko": "신념의 바지",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280922,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280921",
+      "en": "Treads of Conviction",
+      "ko": "신념의 발보호대",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280921,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280936",
+      "en": "Justice Headpiece",
+      "ko": "정의의 머리장식",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280936,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280935",
+      "en": "Justice Epaulets",
+      "ko": "정의의 견장",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280935,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280934",
+      "en": "Justice Tunic",
+      "ko": "정의의 튜닉",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280934,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280931",
+      "en": "Justice Gloves",
+      "ko": "정의의 장갑",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280931,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280933",
+      "en": "Justice Legplates",
+      "ko": "정의의 다리갑옷",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280933,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280932",
+      "en": "Justice Treads",
+      "ko": "정의의 발보호대",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280932,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280930",
+      "en": "Justice Crown",
+      "ko": "정의의 왕관",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280930,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280929",
+      "en": "Justice Spaulders",
+      "ko": "정의의 어깨덮개",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280929,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280928",
+      "en": "Justice Breastplate",
+      "ko": "정의의 가슴보호갑",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280928,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280925",
+      "en": "Justice Gauntlets",
+      "ko": "정의의 건틀릿",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280925,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280927",
+      "en": "Justice Leggings",
+      "ko": "정의의 다리보호구",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280927,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280926",
+      "en": "Justice Greaves",
+      "ko": "정의의 경갑",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280926,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280937",
+      "en": "Justice Greathelm",
+      "ko": "정의의 철갑투구",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280937,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280942",
+      "en": "Justice Pauldrons",
+      "ko": "정의의 견갑",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280942,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280941",
+      "en": "Justice Chestguard",
+      "ko": "정의의 가슴보호대",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280941,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280938",
+      "en": "Justice Handguards",
+      "ko": "정의의 손보호대",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280938,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280940",
+      "en": "Justice Legguards",
+      "ko": "정의의 다리보호대",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280940,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280939",
+      "en": "Justice Sabatons",
+      "ko": "정의의 발덮개",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280939,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280904",
+      "en": "Helm of Glory",
+      "ko": "영광의 투구",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280904,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280903",
+      "en": "Shoulders of Glory",
+      "ko": "영광의 어깨보호구",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280903,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280902",
+      "en": "Breastplate of Glory",
+      "ko": "영광의 가슴보호갑",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280902,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280899",
+      "en": "Gauntlets of Glory",
+      "ko": "영광의 건틀릿",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280899,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280901",
+      "en": "Legplates of Glory",
+      "ko": "영광의 다리갑옷",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280901,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280900",
+      "en": "Greaves of Glory",
+      "ko": "영광의 경갑",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280900,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280910",
+      "en": "Greathelm of Glory",
+      "ko": "영광의 철갑투구",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280910,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280909",
+      "en": "Pauldrons of Glory",
+      "ko": "영광의 견갑",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280909,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280908",
+      "en": "Chestguard of Glory",
+      "ko": "영광의 가슴보호대",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280908,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280905",
+      "en": "Handguards of Glory",
+      "ko": "영광의 손보호대",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280905,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280907",
+      "en": "Legguards of Glory",
+      "ko": "영광의 다리보호대",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280907,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280906",
+      "en": "Sabatons of Glory",
+      "ko": "영광의 발덮개",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280906,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280951",
+      "en": "Spiritcaller Helmet",
+      "ko": "영혼소환사의 보호모",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280951,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280944",
+      "en": "Spiritcaller Epaulets",
+      "ko": "영혼소환사의 견장",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280944,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280950",
+      "en": "Spiritcaller Breastplate",
+      "ko": "영혼소환사의 가슴보호갑",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280950,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280949",
+      "en": "Spiritcaller Gauntlets",
+      "ko": "영혼소환사의 건틀릿",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280949,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280947",
+      "en": "Spiritcaller Pants",
+      "ko": "영혼소환사의 바지",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280947,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280945",
+      "en": "Spiritcaller Greaves",
+      "ko": "영혼소환사의 경갑",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280945,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280957",
+      "en": "Spiritcaller Crown",
+      "ko": "영혼소환사의 왕관",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280957,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280956",
+      "en": "Spiritcaller Spaulders",
+      "ko": "영혼소환사의 어깨덮개",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280956,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280955",
+      "en": "Spiritcaller Armor",
+      "ko": "영혼소환사의 갑옷",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280955,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280952",
+      "en": "Spiritcaller Grips",
+      "ko": "영혼소환사의 손장갑",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280952,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280954",
+      "en": "Spiritcaller Leggings",
+      "ko": "영혼소환사의 다리보호구",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280954,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280953",
+      "en": "Spiritcaller Treads",
+      "ko": "영혼소환사의 발보호대",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280953,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280963",
+      "en": "Spiritcaller Headdress",
+      "ko": "영혼소환사의 머리장식",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280963,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280962",
+      "en": "Spiritcaller Mantle",
+      "ko": "영혼소환사의 어깨덧옷",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280962,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280961",
+      "en": "Spiritcaller Embrace",
+      "ko": "영혼소환사의 포옹",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280961,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280958",
+      "en": "Spiritcaller Gloves",
+      "ko": "영혼소환사의 장갑",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280958,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280960",
+      "en": "Spiritcaller Kilt",
+      "ko": "영혼소환사의 킬트",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280960,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280959",
+      "en": "Spiritcaller Boots",
+      "ko": "영혼소환사의 장화",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280959,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280887",
+      "en": "Demonheart Skullcap",
+      "ko": "악마심장 해골모자",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280887,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280882",
+      "en": "Demonheart Spaulders",
+      "ko": "악마심장 어깨갑옷",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280882,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280888",
+      "en": "Demonheart Gloves",
+      "ko": "악마심장 장갑",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280888,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280886",
+      "en": "Demonheart Leggings",
+      "ko": "악마심장 다리보호구",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280886,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:280889",
+      "en": "Demonheart Boots",
+      "ko": "악마심장 장화",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 280889,
+      "method": "Forever 1.0.68 + KR raid table · set"
+    },
+    {
+      "key": "item:278278",
+      "en": "Libram of the Wild Sky",
+      "ko": "야생 하늘의 성서",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278278,
+      "method": "Forever 1.0.68 + KR raid table · name+slot+level"
+    },
+    {
+      "key": "item:278440",
+      "en": "Totem of The Undergrove",
+      "ko": "아랫숲의 토템",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278440,
+      "method": "Forever 1.0.68 + KR raid table · name+slot+level"
+    },
+    {
+      "key": "item:278421",
+      "en": "Spaulders of Lost Paths",
+      "ko": "잃어버린 길의 어깨덮개",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278421,
+      "method": "Forever 1.0.68 + KR raid table · name+slot+level"
+    },
+    {
+      "key": "item:278504",
+      "en": "Gharalis' Nightmare",
+      "ko": "가랄리스의 악몽",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278504,
+      "method": "Forever 1.0.68 + KR raid table · name+slot+level"
+    },
+    {
+      "key": "item:278475",
+      "en": "Gorget of Remorse",
+      "ko": "회한의 목가리개",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278475,
+      "method": "Forever 1.0.68 + KR raid table · name+slot+level"
+    },
+    {
+      "key": "item:278927",
+      "en": "Purified Loop",
+      "ko": "정화된 실반지",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278927,
+      "method": "Forever 1.0.68 + KR raid table · name+slot+level"
+    },
+    {
+      "key": "item:278960",
+      "en": "Crown of the Blackmaw",
+      "ko": "검은아귀의 왕관",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278960,
+      "method": "Forever 1.0.68 + KR raid table · name+slot+level"
+    },
+    {
+      "key": "item:278961",
+      "en": "Earthshaker Sabatons",
+      "ko": "대지진의 발덮개",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 278961,
+      "method": "Forever 1.0.68 + KR raid table · name+slot+level"
+    },
+    {
+      "key": "item:18203",
+      "en": "Eskhandar's Right Claw",
+      "ko": "에스칸다르의 오른발톱",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 18203,
+      "method": "Forever 1.0.68 + KR raid table · name+slot+level"
+    },
+    {
+      "key": "item:291869",
+      "en": "Wild God's Blessing",
+      "ko": "야생 신의 축복",
+      "category": "raid-gear",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 291869,
+      "method": "Forever 1.0.68 + KR raid table · name+slot+level"
+    },
+    {
+      "key": "item:17721",
+      "en": "Gloves of the Greatfather",
+      "ko": "겨울 할아버지 장갑",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 17721,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:210781",
+      "en": "Phoenix Bindings",
+      "ko": "불사조 손목띠",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 210781,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:219345",
+      "en": "Infernal Lasso",
+      "ko": "불지옥 올가미",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 219345,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:263411",
+      "en": "Idol of Shifting Tides",
+      "ko": "변덕스러운 조류의 우상",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 263411,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:263412",
+      "en": "Totem of Charged Flames",
+      "ko": "충전된 불길의 토템",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 263412,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:266151",
+      "en": "Twisted Bough of the World Tree",
+      "ko": "뒤틀린 세계수의 가지",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 266151,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:266152",
+      "en": "Bough of the World Tree",
+      "ko": "세계수의 가지",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 266152,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:266153",
+      "en": "Taldramir, the Whispering Wood",
+      "ko": "탈드라미르 - 속삭이는 나무",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 266153,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:8956",
+      "en": "Oil of Immolation",
+      "ko": "제물의 오일",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 8956,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "spell:8177",
+      "en": "Grounding Totem",
+      "ko": "마법흡수 토템",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 8177,
+      "category": "spell",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "spell:10405",
+      "en": "Stoneskin",
+      "ko": "돌가죽",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 10405,
+      "category": "spell",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "spell:15110",
+      "en": "Windwall",
+      "ko": "바람막이",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 15110,
+      "category": "spell",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "spell:15112",
+      "en": "Windwall Totem",
+      "ko": "바람막이 토템",
+      "source": "https://wago.tools/db2/SpellName/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 15112,
+      "category": "spell",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:7948",
+      "en": "Girdle of Thero-shan",
+      "ko": "테로샨의 벨트",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 7948,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:7949",
+      "en": "Leggings of Thero-shan",
+      "ko": "테로샨의 다리보호구",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 7949,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:7951",
+      "en": "Hands of Thero-shan",
+      "ko": "테로샨의 장갑",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 7951,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:7952",
+      "en": "Boots of Thero-shan",
+      "ko": "테로샨의 장화",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 7952,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:226815",
+      "en": "Feralheart Wrists",
+      "ko": "야생의정수 손목보호구",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 226815,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:226816",
+      "en": "Feralheart Waist",
+      "ko": "야생의정수 허리보호구",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 226816,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:226817",
+      "en": "Feralheart Shoulders",
+      "ko": "야생의정수 어깨보호구",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 226817,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:226818",
+      "en": "Feralheart Legs",
+      "ko": "야생의정수 다리보호구",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 226818,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:226819",
+      "en": "Feralheart Helm",
+      "ko": "야생의정수 투구",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 226819,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:226820",
+      "en": "Feralheart Gloves",
+      "ko": "야생의정수 장갑",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 226820,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:226821",
+      "en": "Feralheart Boots",
+      "ko": "야생의정수 장화",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 226821,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:226822",
+      "en": "Feralheart Chest",
+      "ko": "야생의정수 가슴보호구",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 226822,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:226845",
+      "en": "Darkmantle Wrists",
+      "ko": "검은장막의 손목보호구",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 226845,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:226846",
+      "en": "Darkmantle Waist",
+      "ko": "검은장막의 허리보호구",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 226846,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:226847",
+      "en": "Darkmantle Shoulders",
+      "ko": "검은장막의 어깨보호구",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 226847,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:226848",
+      "en": "Darkmantle Legs",
+      "ko": "검은장막의 다리보호구",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 226848,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:226849",
+      "en": "Darkmantle Helm",
+      "ko": "검은장막의 투구",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 226849,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:226850",
+      "en": "Darkmantle Gloves",
+      "ko": "검은장막의 장갑",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 226850,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:226851",
+      "en": "Darkmantle Boots",
+      "ko": "검은장막의 장화",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 226851,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:226852",
+      "en": "Darkmantle Chest",
+      "ko": "검은장막의 가슴보호구",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 226852,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:226873",
+      "en": "Wrists of Heroism",
+      "ko": "무용의 손목보호구",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 226873,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:226874",
+      "en": "Waist of Heroism",
+      "ko": "무용의 허리보호구",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 226874,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:226875",
+      "en": "Shoulders of Heroism",
+      "ko": "무용의 어깨보호구",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 226875,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:226876",
+      "en": "Legs of Heroism",
+      "ko": "무용의 다리보호구",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 226876,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:226877",
+      "en": "Helm of Heroism",
+      "ko": "무용의 투구",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 226877,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:226878",
+      "en": "Gloves of Heroism",
+      "ko": "무용의 장갑",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 226878,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:226879",
+      "en": "Boots of Heroism",
+      "ko": "무용의 장화",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 226879,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:226880",
+      "en": "Chest of Heroism",
+      "ko": "무용의 가슴보호구",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 226880,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:226897",
+      "en": "Beastmaster's Wrists",
+      "ko": "야수왕의 손목보호구",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 226897,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:226898",
+      "en": "Beastmaster's Waist",
+      "ko": "야수왕의 허리보호구",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 226898,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:226899",
+      "en": "Beastmaster's Shoulders",
+      "ko": "야수왕의 어깨보호구",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 226899,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:226900",
+      "en": "Beastmaster's Legs",
+      "ko": "야수왕의 다리보호구",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 226900,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:226901",
+      "en": "Beastmaster's Helm",
+      "ko": "야수왕의 투구",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 226901,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:226902",
+      "en": "Beastmaster's Gloves",
+      "ko": "야수왕의 장갑",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 226902,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:226903",
+      "en": "Beastmaster's Boots",
+      "ko": "야수왕의 장화",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 226903,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:226904",
+      "en": "Beastmaster's Chest",
+      "ko": "야수왕의 가슴보호구",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 226904,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:226921",
+      "en": "Deathmist Wrists",
+      "ko": "죽음의 안개 손목보호구",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 226921,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:226922",
+      "en": "Deathmist Waist",
+      "ko": "죽음의 안개 허리보호구",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 226922,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:226923",
+      "en": "Deathmist Shoulders",
+      "ko": "죽음의 안개 어깨보호구",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 226923,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:226924",
+      "en": "Deathmist Legs",
+      "ko": "죽음의 안개 다리보호구",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 226924,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:226925",
+      "en": "Deathmist Helm",
+      "ko": "죽음의 안개 투구",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 226925,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:226926",
+      "en": "Deathmist Gloves",
+      "ko": "죽음의 안개 장갑",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 226926,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:226927",
+      "en": "Deathmist Boots",
+      "ko": "죽음의 안개 장화",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 226927,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:226928",
+      "en": "Deathmist Chest",
+      "ko": "죽음의 안개 가슴보호구",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 226928,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:226937",
+      "en": "Sorcerer's Wrists",
+      "ko": "마술사의 손목보호구",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 226937,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:226938",
+      "en": "Sorcerer's Waist",
+      "ko": "마술사의 허리보호구",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 226938,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:226939",
+      "en": "Sorcerer's Shoulders",
+      "ko": "마술사의 어깨보호구",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 226939,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:226940",
+      "en": "Sorcerer's Legs",
+      "ko": "마술사의 다리보호구",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 226940,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:226941",
+      "en": "Sorcerer's Helm",
+      "ko": "마술사의 투구",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 226941,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:226942",
+      "en": "Sorcerer's Gloves",
+      "ko": "마술사의 장갑",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 226942,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:226943",
+      "en": "Sorcerer's Boots",
+      "ko": "마술사의 장화",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 226943,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:226944",
+      "en": "Sorcerer's Chest",
+      "ko": "마술사의 가슴보호구",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 226944,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:226961",
+      "en": "Virtuous Wrists",
+      "ko": "고결의 손목보호구",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 226961,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:226962",
+      "en": "Virtuous Waist",
+      "ko": "고결의 허리보호구",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 226962,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:226963",
+      "en": "Virtuous Shoulders",
+      "ko": "고결의 어깨보호구",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 226963,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:226964",
+      "en": "Virtuous Legs",
+      "ko": "고결의 다리보호구",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 226964,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:226965",
+      "en": "Virtuous Helm",
+      "ko": "고결의 투구",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 226965,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:226966",
+      "en": "Virtuous Gloves",
+      "ko": "고결의 장갑",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 226966,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:226967",
+      "en": "Virtuous Boots",
+      "ko": "고결의 장화",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 226967,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:226968",
+      "en": "Virtuous Chest",
+      "ko": "고결의 가슴보호구",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 226968,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:226993",
+      "en": "Soulforge Wrists",
+      "ko": "성령의 손목보호구",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 226993,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:226994",
+      "en": "Soulforge Waist",
+      "ko": "성령의 허리보호구",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 226994,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:226995",
+      "en": "Soulforge Shoulders",
+      "ko": "성령의 어깨보호구",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 226995,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:226996",
+      "en": "Soulforge Legs",
+      "ko": "성령의 다리보호구",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 226996,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:226997",
+      "en": "Soulforge Helm",
+      "ko": "성령의 투구",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 226997,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:226998",
+      "en": "Soulforge Gloves",
+      "ko": "성령의 장갑",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 226998,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:226999",
+      "en": "Soulforge Boots",
+      "ko": "성령의 장화",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 226999,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:227000",
+      "en": "Soulforge Chest",
+      "ko": "성령의 가슴보호구",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 227000,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:227033",
+      "en": "Wrists of The Five Thunders",
+      "ko": "우레의 손목보호구",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 227033,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:227034",
+      "en": "Waist of The Five Thunders",
+      "ko": "우레의 허리보호구",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 227034,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:227035",
+      "en": "Shoulders of The Five Thunders",
+      "ko": "우레의 어깨보호구",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 227035,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:227036",
+      "en": "Legs of The Five Thunders",
+      "ko": "우레의 다리보호구",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 227036,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:227037",
+      "en": "Helm of The Five Thunders",
+      "ko": "우레의 투구",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 227037,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:227038",
+      "en": "Gloves of The Five Thunders",
+      "ko": "우레의 장갑",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 227038,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:227039",
+      "en": "Boots of The Five Thunders",
+      "ko": "우레의 장화",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 227039,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:227040",
+      "en": "Chest of The Five Thunders",
+      "ko": "우레의 가슴보호구",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 227040,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:274391",
+      "en": "Formula: Enchant Off Hand - Superior Intellect",
+      "ko": "주문식: 보조 장비 마법부여 - 최상급 지능",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 274391,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:274392",
+      "en": "Formula: Enchant Off Hand - Excellent Spirit",
+      "ko": "주문식: 보조 장비 마법부여 - 탁월한 정신력",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 274392,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:274393",
+      "en": "Formula: Enchant Off Hand - Wisdom",
+      "ko": "주문식: 보조 장비 마법부여 - 지혜",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 274393,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:274395",
+      "en": "Formula: Enchant Shield - Excellent Stamina",
+      "ko": "주문식: 방패 마법부여 - 탁월한 체력",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 274395,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:274398",
+      "en": "Formula: Enchant Gloves - Superior Strength",
+      "ko": "주문식: 장갑 마법부여 - 최상급 힘",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 274398,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:274399",
+      "en": "Formula: Enchant Cloak - Agility",
+      "ko": "주문식: 망토 마법부여 - 민첩성",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 274399,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:274400",
+      "en": "Formula: Enchant Shield - Critical Strike",
+      "ko": "주문식: 방패 마법부여 - 치명타 및 극대화",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 274400,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:274401",
+      "en": "Formula: Enchant Bracer - Greater Spellpower",
+      "ko": "주문식: 손목보호구 마법부여 - 상급 주문력",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 274401,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:289560",
+      "en": "Formula: Enchant Boots - Speed",
+      "ko": "주문식: 장화 마법부여 - 이동 속도",
+      "source": "https://wago.tools/db2/ItemSparse/csv?build=1.60.1.71427&locale=koKR",
+      "sourceId": 289560,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:18538",
+      "en": "Treant's Bane",
+      "ko": "나무정령 파멸의 도끼",
+      "source": "https://endgametools.com/ko/wow-forever/items/18538",
+      "sourceId": 18538,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
+    },
+    {
+      "key": "item:228166",
+      "en": "Key to the Kingdom",
+      "ko": "왕국의 열쇠",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883",
+      "sourceId": 228166,
+      "category": "item",
+      "method": "Forever v1.0.85 + Korean source"
     }
   ],
   "enchantTooltipSources": [
@@ -127563,10 +131919,6 @@
     [
       18348,
       "Quel'Serrar"
-    ],
-    [
-      18538,
-      "Treant's Bane"
     ],
     [
       20133,
@@ -163924,6 +168276,118 @@
       "source": "https://www.wowhead.com/forever/ko/quest=8282"
     },
     {
+      "kind": "zone",
+      "id": 16597,
+      "en": "Hyjal Summit",
+      "ko": "하이잘 정상",
+      "source": "https://wago.tools/db2/AreaTable/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "kind": "zone",
+      "id": 16871,
+      "en": "The Barrow Deeps",
+      "ko": "지하굴",
+      "source": "https://wago.tools/db2/AreaTable/csv?build=1.60.1.71427&locale=koKR"
+    },
+    {
+      "kind": "npc",
+      "id": 249790,
+      "en": "Bandalar, Summit Guardian",
+      "ko": "정상의 수호자 반달라",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883"
+    },
+    {
+      "kind": "npc",
+      "id": 250070,
+      "en": "Old Gloomlurker",
+      "ko": "늙은 암울잠복자",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883"
+    },
+    {
+      "kind": "npc",
+      "id": 250074,
+      "en": "Tracker Stillwind",
+      "ko": "추적자 스틸윈드",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883"
+    },
+    {
+      "kind": "npc",
+      "id": 250075,
+      "en": "Gharalis the Abyssal",
+      "ko": "심연의 가랄리스",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883"
+    },
+    {
+      "kind": "npc",
+      "id": 250076,
+      "en": "Ancient of Decay",
+      "ko": "부패의 고대정령",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883"
+    },
+    {
+      "kind": "npc",
+      "id": 250078,
+      "en": "Nythus the Dreambound",
+      "ko": "꿈결속자 니투스",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883"
+    },
+    {
+      "kind": "npc",
+      "id": 259866,
+      "en": "Well of Sorrow",
+      "ko": "슬픔의 샘",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883"
+    },
+    {
+      "kind": "npc",
+      "id": 259867,
+      "en": "Chillhowl",
+      "ko": "한기포효",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883"
+    },
+    {
+      "kind": "npc",
+      "id": 259902,
+      "en": "Khalith the Dreadspinner",
+      "ko": "공포직공 칼리스",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883"
+    },
+    {
+      "kind": "npc",
+      "id": 259904,
+      "en": "Elder Tangleclaw",
+      "ko": "장로 얽힌발톱",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883"
+    },
+    {
+      "kind": "npc",
+      "id": 259907,
+      "en": "Amethrax",
+      "ko": "아메스랙스",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883"
+    },
+    {
+      "kind": "npc",
+      "id": 257638,
+      "en": "Sylvestris Dusksong",
+      "ko": "실베스트리스 더스크송",
+      "source": "https://forg.gg/forever/raids/hyjal-summit/sylvestris-dusksong"
+    },
+    {
+      "kind": "npc",
+      "id": 250077,
+      "en": "Kathris",
+      "ko": "귀신 들린 카스리스",
+      "source": "https://www.inven.co.kr/board/wow/6567/37883"
+    },
+    {
+      "kind": "npc",
+      "id": 10813,
+      "en": "Balnazzar",
+      "ko": "발나자르",
+      "source": "https://nether.wowhead.com/forever/tooltip/npc/10813?locale=1"
+    },
+    {
       "kind": "quest",
       "id": 8283,
       "en": "Wanted - Deathclasp, Terror of the Sands",
@@ -166072,10 +170536,6 @@
     [
       18348,
       "Quel'Serrar"
-    ],
-    [
-      18538,
-      "Treant's Bane"
     ],
     [
       20133,
